@@ -1,0 +1,337 @@
+cod_str,concelho,indice_envelhecimento,regiao,litoral_interior
+0101,Águeda,213.43,Centro,Litoral
+0102,Albergaria-a-Velha,177.56,Centro,Litoral
+0103,Anadia,273.96,Centro,Litoral
+0104,Arouca,188.15,Centro,Litoral
+0105,Aveiro,162.16,Centro,Litoral
+0106,Castelo de Paiva,177.75,Centro,Litoral
+0107,Espinho,265.88,Centro,Litoral
+0108,Estarreja,194.05,Centro,Litoral
+0109,Santa Maria da Feira,166.77,Centro,Litoral
+0110,Ílhavo,160.03,Centro,Litoral
+0111,Mealhada,226.38,Centro,Litoral
+0112,Murtosa,184.11,Centro,Litoral
+0113,Oliveira de Azeméis,198.84,Centro,Litoral
+0114,Oliveira do Bairro,169.14,Centro,Litoral
+0115,Ovar,173.22,Centro,Litoral
+0116,São João da Madeira,183.06,Centro,Litoral
+0117,Sever do Vouga,289.95,Centro,Litoral
+0118,Vagos,180.24,Centro,Litoral
+0119,Vale de Cambra,264.52,Centro,Litoral
+0201,Aljustrel,239.94,Alentejo,Interior
+0202,Almodôvar,299.59,Alentejo,Interior
+0203,Alvito,233.79,Alentejo,Interior
+0204,Barrancos,224.43,Alentejo,Interior
+0205,Beja,166.53,Alentejo,Interior
+0206,Castro Verde,222.57,Alentejo,Interior
+0207,Cuba,202.43,Alentejo,Interior
+0208,Ferreira do Alentejo,247.29,Alentejo,Interior
+0209,Mértola,418.32,Alentejo,Interior
+0210,Moura,177.0,Alentejo,Interior
+0211,Odemira,226.36,Alentejo,Interior
+0212,Ourique,342.59,Alentejo,Interior
+0213,Serpa,244.96,Alentejo,Interior
+0214,Vidigueira,217.8,Alentejo,Interior
+0301,Amares,166.17,Norte,Litoral
+0302,Barcelos,156.41,Norte,Litoral
+0303,Braga,131.47,Norte,Litoral
+0304,Cabeceiras de Basto,183.83,Norte,Litoral
+0305,Celorico de Basto,200.52,Norte,Litoral
+0306,Esposende,147.42,Norte,Litoral
+0307,Fafe,196.83,Norte,Litoral
+0308,Guimarães,159.95,Norte,Litoral
+0309,Póvoa de Lanhoso,183.38,Norte,Litoral
+0310,Terras de Bouro,286.67,Norte,Litoral
+0311,Vieira do Minho,306.69,Norte,Litoral
+0312,Vila Nova de Famalicão,153.63,Norte,Litoral
+0313,Vila Verde,165.44,Norte,Litoral
+0314,Vizela,136.43,Norte,Litoral
+0401,Alfândega da Fé,464.02,Norte,Interior
+0402,Bragança,260.36,Norte,Interior
+0403,Carrazeda de Ansiães,417.55,Norte,Interior
+0404,Freixo de Espada à Cinta,372.67,Norte,Interior
+0405,Macedo de Cavaleiros,384.21,Norte,Interior
+0406,Miranda do Douro,447.24,Norte,Interior
+0407,Mirandela,318.16,Norte,Interior
+0408,Mogadouro,471.06,Norte,Interior
+0409,Torre de Moncorvo,513.31,Norte,Interior
+0410,Vila Flor,400.0,Norte,Interior
+0411,Vimioso,614.53,Norte,Interior
+0412,Vinhais,692.77,Norte,Interior
+0501,Belmonte,303.96,Centro,Interior
+0502,Castelo Branco,249.61,Centro,Interior
+0503,Covilhã,286.78,Centro,Interior
+0504,Fundão,321.54,Centro,Interior
+0505,Idanha-a-Nova,493.38,Centro,Interior
+0506,Oleiros,779.79,Centro,Interior
+0507,Penamacor,659.81,Centro,Interior
+0508,Proença-a-Nova,464.64,Centro,Interior
+0509,Sertã,290.03,Centro,Interior
+0510,Vila de Rei,452.7,Centro,Interior
+0511,Vila Velha de Ródão,517.59,Centro,Interior
+0601,Arganil,330.22,Centro,Litoral
+0602,Cantanhede,267.68,Centro,Litoral
+0603,Coimbra,215.1,Centro,Litoral
+0604,Condeixa-a-Nova,167.02,Centro,Litoral
+0605,Figueira da Foz,252.97,Centro,Litoral
+0606,Góis,455.06,Centro,Litoral
+0607,Lousã,172.26,Centro,Litoral
+0608,Mira,266.74,Centro,Litoral
+0609,Miranda do Corvo,250.93,Centro,Litoral
+0610,Montemor-o-Velho,212.77,Centro,Litoral
+0611,Oliveira do Hospital,260.55,Centro,Litoral
+0612,Pampilhosa da Serra,693.33,Centro,Litoral
+0613,Penacova,345.57,Centro,Litoral
+0614,Penela,306.16,Centro,Litoral
+0615,Soure,328.11,Centro,Litoral
+0616,Tábua,267.34,Centro,Litoral
+0617,Vila Nova de Poiares,232.45,Centro,Litoral
+0701,Alandroal,315.29,Alentejo,Interior
+0702,Arraiolos,258.56,Alentejo,Interior
+0703,Borba,248.8,Alentejo,Interior
+0704,Estremoz,254.35,Alentejo,Interior
+0705,Évora,178.27,Alentejo,Interior
+0706,Montemor-o-Novo,262.87,Alentejo,Interior
+0707,Mora,435.6,Alentejo,Interior
+0708,Mourão,204.98,Alentejo,Interior
+0709,Portel,248.8,Alentejo,Interior
+0710,Redondo,244.92,Alentejo,Interior
+0711,Reguengos de Monsaraz,216.21,Alentejo,Interior
+0712,Vendas Novas,243.05,Alentejo,Interior
+0713,Viana do Alentejo,203.22,Alentejo,Interior
+0714,Vila Viçosa,240.84,Alentejo,Interior
+0801,Albufeira,131.4,Algarve,Litoral
+0802,Alcoutim,758.86,Algarve,Litoral
+0803,Aljezur,210.08,Algarve,Litoral
+0804,Castro Marim,296.88,Algarve,Litoral
+0805,Faro,161.38,Algarve,Litoral
+0806,Lagoa,172.45,Algarve,Litoral
+0807,Lagos,192.9,Algarve,Litoral
+0808,Loulé,173.01,Algarve,Litoral
+0809,Monchique,334.36,Algarve,Litoral
+0810,Olhão,160.31,Algarve,Litoral
+0811,Portimão,156.78,Algarve,Litoral
+0812,São Brás de Alportel,194.68,Algarve,Litoral
+0813,Silves,184.77,Algarve,Litoral
+0814,Tavira,252.08,Algarve,Litoral
+0815,Vila do Bispo,216.46,Algarve,Litoral
+0816,Vila Real de Santo António,195.12,Algarve,Litoral
+0901,Aguiar da Beira,462.53,Centro,Interior
+0902,Almeida,721.67,Centro,Interior
+0903,Celorico da Beira,373.34,Centro,Interior
+0904,Figueira de Castelo Rodrigo,385.04,Centro,Interior
+0905,Fornos de Algodres,399.5,Centro,Interior
+0906,Gouveia,417.62,Centro,Interior
+0907,Guarda,225.9,Centro,Interior
+0908,Manteigas,514.02,Centro,Interior
+0909,Mêda,452.16,Centro,Interior
+0910,Pinhel,495.09,Centro,Interior
+0911,Sabugal,625.52,Centro,Interior
+0912,Seia,361.1,Centro,Interior
+0913,Trancoso,407.8,Centro,Interior
+0914,Vila Nova de Foz Côa,407.39,Centro,Interior
+0001,Continente,184.59,Outro,Outro
+1001,Alcobaça,221.67,Centro,Litoral
+1002,Alvaiázere,415.83,Centro,Litoral
+1003,Ansião,321.38,Centro,Litoral
+1004,Batalha,163.16,Centro,Litoral
+1005,Bombarral,222.54,Centro,Litoral
+1006,Caldas da Rainha,212.31,Centro,Litoral
+1007,Castanheira de Pêra,506.5,Centro,Litoral
+1008,Figueiró dos Vinhos,380.74,Centro,Litoral
+1009,Leiria,168.67,Centro,Litoral
+1010,Marinha Grande,180.0,Centro,Litoral
+1011,Nazaré,209.23,Centro,Litoral
+1012,Óbidos,217.31,Centro,Litoral
+1013,Pedrógão Grande,447.58,Centro,Litoral
+1014,Peniche,195.46,Centro,Litoral
+1015,Pombal,249.4,Centro,Litoral
+1016,Porto de Mós,201.46,Centro,Litoral
+0011,Norte,184.08,Outro,Outro
+1101,Alenquer,134.89,LVT,Litoral
+1102,Arruda dos Vinhos,118.36,LVT,Litoral
+1103,Azambuja,180.19,LVT,Litoral
+1104,Cadaval,262.48,LVT,Litoral
+1105,Cascais,156.14,LVT,Litoral
+1106,Lisboa,179.4,LVT,Litoral
+1107,Loures,149.57,LVT,Litoral
+1108,Lourinhã,189.7,LVT,Litoral
+1109,Mafra,108.45,LVT,Litoral
+0111,Alto Minho,251.94,Centro,Litoral
+1110,Oeiras,169.63,LVT,Litoral
+1111,Sintra,121.06,LVT,Litoral
+1112,Sobral de Monte Agraço,136.16,LVT,Litoral
+1113,Torres Vedras,172.05,LVT,Litoral
+1114,Vila Franca de Xira,121.53,LVT,Litoral
+1115,Amadora,156.41,LVT,Litoral
+1116,Odivelas,138.4,LVT,Litoral
+0112,Cávado,146.53,Centro,Litoral
+0119,Ave,167.31,Centro,Litoral
+011A,Área Metropolitana do Porto,174.71,Centro,Litoral
+011B,Alto Tâmega,383.91,Centro,Litoral
+011C,Tâmega e Sousa,149.51,Centro,Litoral
+011D,Douro,274.44,Centro,Litoral
+011E,Terras de Trás-os-Montes,359.01,Centro,Litoral
+1201,Alter do Chão,323.81,Alentejo,Interior
+1202,Arronches,294.97,Alentejo,Interior
+1203,Avis,292.06,Alentejo,Interior
+1204,Campo Maior,163.03,Alentejo,Interior
+1205,Castelo de Vide,376.95,Alentejo,Interior
+1206,Crato,447.57,Alentejo,Interior
+1207,Elvas,174.76,Alentejo,Interior
+1208,Fronteira,321.14,Alentejo,Interior
+1209,Gavião,538.87,Alentejo,Interior
+1210,Marvão,372.92,Alentejo,Interior
+1211,Monforte,207.97,Alentejo,Interior
+1212,Nisa,532.97,Alentejo,Interior
+1213,Ponte de Sor,259.78,Alentejo,Interior
+1214,Portalegre,224.22,Alentejo,Interior
+1215,Sousel,296.91,Alentejo,Interior
+1301,Amarante,187.62,Norte,Litoral
+1302,Baião,206.67,Norte,Litoral
+1303,Felgueiras,142.02,Norte,Litoral
+1304,Gondomar,171.5,Norte,Litoral
+1305,Lousada,110.36,Norte,Litoral
+1306,Maia,141.42,Norte,Litoral
+1307,Marco de Canaveses,140.08,Norte,Litoral
+1308,Matosinhos,182.59,Norte,Litoral
+1309,Paços de Ferreira,121.09,Norte,Litoral
+1310,Paredes,117.95,Norte,Litoral
+1311,Penafiel,132.46,Norte,Litoral
+1312,Porto,227.77,Norte,Litoral
+1313,Póvoa de Varzim,155.06,Norte,Litoral
+1314,Santo Tirso,226.93,Norte,Litoral
+1315,Valongo,144.4,Norte,Litoral
+1316,Vila do Conde,147.8,Norte,Litoral
+1317,Vila Nova de Gaia,167.07,Norte,Litoral
+1318,Trofa,159.36,Norte,Litoral
+1401,Abrantes,304.13,LVT,Interior
+1402,Alcanena,237.42,LVT,Interior
+1403,Almeirim,193.69,LVT,Interior
+1404,Alpiarça,240.35,LVT,Interior
+1405,Benavente,129.01,LVT,Interior
+1406,Cartaxo,200.82,LVT,Interior
+1407,Chamusca,291.86,LVT,Interior
+1408,Constância,210.21,LVT,Interior
+1409,Coruche,309.96,LVT,Interior
+1410,Entroncamento,142.63,LVT,Interior
+1411,Ferreira do Zêzere,298.36,LVT,Interior
+1412,Golegã,260.36,LVT,Interior
+1413,Mação,548.68,LVT,Interior
+1414,Rio Maior,179.51,LVT,Interior
+1415,Salvaterra de Magos,215.84,LVT,Interior
+1416,Santarém,204.71,LVT,Interior
+1417,Sardoal,371.9,LVT,Interior
+1418,Tomar,293.83,LVT,Interior
+1419,Torres Novas,233.57,LVT,Interior
+1420,Vila Nova da Barquinha,214.03,LVT,Interior
+1421,Ourém,222.09,LVT,Interior
+0015,Algarve,176.72,Outro,Outro
+1501,Alcácer do Sal,280.15,LVT,Litoral
+1502,Alcochete,108.78,LVT,Litoral
+1503,Almada,174.18,LVT,Litoral
+1504,Barreiro,193.98,LVT,Litoral
+1505,Grândola,226.8,LVT,Litoral
+1506,Moita,147.97,LVT,Litoral
+1507,Montijo,115.89,LVT,Litoral
+1508,Palmela,145.73,LVT,Litoral
+1509,Santiago do Cacém,236.58,LVT,Litoral
+1510,Seixal,146.31,LVT,Litoral
+1511,Sesimbra,136.49,LVT,Litoral
+1512,Setúbal,162.67,LVT,Litoral
+1513,Sines,159.09,LVT,Litoral
+0016,Centro,228.62,Outro,Outro
+1601,Arcos de Valdevez,387.83,Norte,Litoral
+1602,Caminha,269.73,Norte,Litoral
+1603,Melgaço,572.15,Norte,Litoral
+1604,Monção,353.73,Norte,Litoral
+1605,Paredes de Coura,280.08,Norte,Litoral
+1606,Ponte da Barca,290.92,Norte,Litoral
+1607,Ponte de Lima,205.83,Norte,Litoral
+1608,Valença,221.72,Norte,Litoral
+1609,Viana do Castelo,210.36,Norte,Litoral
+1610,Vila Nova de Cerveira,229.5,Norte,Litoral
+016B,Oeste,185.45,Centro,Litoral
+016D,Região de Aveiro,185.58,Centro,Litoral
+016E,Região de Coimbra,243.94,Centro,Litoral
+016F,Região de Leiria,201.76,Centro,Litoral
+016G,Viseu Dão Lafões,246.3,Centro,Litoral
+016H,Beira Baixa,331.02,Centro,Litoral
+016I,Médio Tejo,253.8,Centro,Litoral
+016J,Beiras e Serra da Estrela,337.79,Centro,Litoral
+0017,Área Metropolitana de Lisboa,150.92,Outro,Outro
+1701,Alijó,360.92,Norte,Interior
+1702,Boticas,435.45,Norte,Interior
+1703,Chaves,323.55,Norte,Interior
+1704,Mesão Frio,313.8,Norte,Interior
+1705,Mondim de Basto,275.0,Norte,Interior
+1706,Montalegre,535.91,Norte,Interior
+1707,Murça,418.79,Norte,Interior
+1708,Peso da Régua,248.71,Norte,Interior
+1709,Ribeira de Pena,300.33,Norte,Interior
+1710,Sabrosa,331.5,Norte,Interior
+1711,Santa Marta de Penaguião,358.46,Norte,Interior
+1712,Valpaços,495.75,Norte,Interior
+1713,Vila Pouca de Aguiar,400.2,Norte,Interior
+1714,Vila Real,195.33,Norte,Interior
+0018,Alentejo,218.57,Outro,Outro
+1801,Armamar,319.38,Centro,Interior
+1802,Carregal do Sal,284.78,Centro,Interior
+1803,Castro Daire,333.96,Centro,Interior
+1804,Cinfães,223.33,Centro,Interior
+1805,Lamego,249.45,Centro,Interior
+1806,Mangualde,266.49,Centro,Interior
+1807,Moimenta da Beira,259.42,Centro,Interior
+1808,Mortágua,369.93,Centro,Interior
+1809,Nelas,264.19,Centro,Interior
+0181,Alentejo Litoral,223.44,Centro,Litoral
+1810,Oliveira de Frades,203.79,Centro,Interior
+1811,Penalva do Castelo,341.73,Centro,Interior
+1812,Penedono,406.9,Centro,Interior
+1813,Resende,230.36,Centro,Interior
+1814,Santa Comba Dão,295.89,Centro,Interior
+1815,São João da Pesqueira,265.87,Centro,Interior
+1816,São Pedro do Sul,333.58,Centro,Interior
+1817,Sátão,279.82,Centro,Interior
+1818,Sernancelhe,347.24,Centro,Interior
+1819,Tabuaço,347.28,Centro,Interior
+1820,Tarouca,197.27,Centro,Interior
+1821,Tondela,318.72,Centro,Interior
+1822,Vila Nova de Paiva,327.62,Centro,Interior
+1823,Viseu,180.27,Centro,Interior
+1824,Vouzela,315.24,Centro,Interior
+0184,Baixo Alentejo,217.93,Centro,Litoral
+0185,Lezíria do Tejo,199.56,Centro,Litoral
+0186,Alto Alentejo,253.54,Centro,Litoral
+0187,Alentejo Central,224.02,Centro,Litoral
+0002,Região Autónoma dos Açores,113.19,Outro,Outro
+0003,Região Autónoma da Madeira,156.74,Outro,Outro
+3101,Calheta,216.42,RA Madeira,Litoral
+3102,Câmara de Lobos,100.1,RA Madeira,Litoral
+3103,Funchal,180.78,RA Madeira,Litoral
+3104,Machico,181.45,RA Madeira,Litoral
+3105,Ponta do Sol,174.62,RA Madeira,Litoral
+3106,Porto Moniz,318.8,RA Madeira,Litoral
+3107,Ribeira Brava,163.65,RA Madeira,Litoral
+3108,Santa Cruz,98.02,RA Madeira,Litoral
+3109,Santana,286.81,RA Madeira,Litoral
+3110,São Vicente,256.95,RA Madeira,Litoral
+3201,Porto Santo,166.49,RA Madeira,Litoral
+4101,Vila do Porto,122.41,Outro,Outro
+4202,Nordeste,160.42,Outro,Outro
+4203,Ponta Delgada,104.9,Outro,Outro
+4204,Povoação,128.83,Outro,Outro
+4205,Ribeira Grande,56.58,Outro,Outro
+4206,Vila Franca do Campo,100.52,Outro,Outro
+4301,Angra do Heroísmo,144.88,Outro,Outro
+4302,Vila da Praia da Vitória,135.71,Outro,Outro
+4401,Santa Cruz da Graciosa,150.59,Outro,Outro
+4502,Velas,166.83,Outro,Outro
+4601,Lajes do Pico,202.06,Outro,Outro
+4602,Madalena,142.92,Outro,Outro
+4603,São Roque do Pico,160.94,Outro,Outro
+4701,Horta,148.11,Outro,Outro
+4801,Lajes das Flores,185.99,Outro,Outro
+4802,Santa Cruz das Flores,139.21,Outro,Outro
+4901,Corvo,120.41,Outro,Outro
+00PT,Portugal,182.07,Outro,Outro
