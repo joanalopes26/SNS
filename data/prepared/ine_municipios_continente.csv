@@ -1,0 +1,279 @@
+cod_str,concelho,indice_envelhecimento,codigo_distrito
+0101,Águeda,213.43,01
+0102,Albergaria-a-Velha,177.56,01
+0103,Anadia,273.96,01
+0104,Arouca,188.15,01
+0105,Aveiro,162.16,01
+0106,Castelo de Paiva,177.75,01
+0107,Espinho,265.88,01
+0108,Estarreja,194.05,01
+0109,Santa Maria da Feira,166.77,01
+0110,Ílhavo,160.03,01
+0111,Mealhada,226.38,01
+0112,Murtosa,184.11,01
+0113,Oliveira de Azeméis,198.84,01
+0114,Oliveira do Bairro,169.14,01
+0115,Ovar,173.22,01
+0116,São João da Madeira,183.06,01
+0117,Sever do Vouga,289.95,01
+0118,Vagos,180.24,01
+0119,Vale de Cambra,264.52,01
+0201,Aljustrel,239.94,02
+0202,Almodôvar,299.59,02
+0203,Alvito,233.79,02
+0204,Barrancos,224.43,02
+0205,Beja,166.53,02
+0206,Castro Verde,222.57,02
+0207,Cuba,202.43,02
+0208,Ferreira do Alentejo,247.29,02
+0209,Mértola,418.32,02
+0210,Moura,177.0,02
+0211,Odemira,226.36,02
+0212,Ourique,342.59,02
+0213,Serpa,244.96,02
+0214,Vidigueira,217.8,02
+0301,Amares,166.17,03
+0302,Barcelos,156.41,03
+0303,Braga,131.47,03
+0304,Cabeceiras de Basto,183.83,03
+0305,Celorico de Basto,200.52,03
+0306,Esposende,147.42,03
+0307,Fafe,196.83,03
+0308,Guimarães,159.95,03
+0309,Póvoa de Lanhoso,183.38,03
+0310,Terras de Bouro,286.67,03
+0311,Vieira do Minho,306.69,03
+0312,Vila Nova de Famalicão,153.63,03
+0313,Vila Verde,165.44,03
+0314,Vizela,136.43,03
+0401,Alfândega da Fé,464.02,04
+0402,Bragança,260.36,04
+0403,Carrazeda de Ansiães,417.55,04
+0404,Freixo de Espada à Cinta,372.67,04
+0405,Macedo de Cavaleiros,384.21,04
+0406,Miranda do Douro,447.24,04
+0407,Mirandela,318.16,04
+0408,Mogadouro,471.06,04
+0409,Torre de Moncorvo,513.31,04
+0410,Vila Flor,400.0,04
+0411,Vimioso,614.53,04
+0412,Vinhais,692.77,04
+0501,Belmonte,303.96,05
+0502,Castelo Branco,249.61,05
+0503,Covilhã,286.78,05
+0504,Fundão,321.54,05
+0505,Idanha-a-Nova,493.38,05
+0506,Oleiros,779.79,05
+0507,Penamacor,659.81,05
+0508,Proença-a-Nova,464.64,05
+0509,Sertã,290.03,05
+0510,Vila de Rei,452.7,05
+0511,Vila Velha de Ródão,517.59,05
+0601,Arganil,330.22,06
+0602,Cantanhede,267.68,06
+0603,Coimbra,215.1,06
+0604,Condeixa-a-Nova,167.02,06
+0605,Figueira da Foz,252.97,06
+0606,Góis,455.06,06
+0607,Lousã,172.26,06
+0608,Mira,266.74,06
+0609,Miranda do Corvo,250.93,06
+0610,Montemor-o-Velho,212.77,06
+0611,Oliveira do Hospital,260.55,06
+0612,Pampilhosa da Serra,693.33,06
+0613,Penacova,345.57,06
+0614,Penela,306.16,06
+0615,Soure,328.11,06
+0616,Tábua,267.34,06
+0617,Vila Nova de Poiares,232.45,06
+0701,Alandroal,315.29,07
+0702,Arraiolos,258.56,07
+0703,Borba,248.8,07
+0704,Estremoz,254.35,07
+0705,Évora,178.27,07
+0706,Montemor-o-Novo,262.87,07
+0707,Mora,435.6,07
+0708,Mourão,204.98,07
+0709,Portel,248.8,07
+0710,Redondo,244.92,07
+0711,Reguengos de Monsaraz,216.21,07
+0712,Vendas Novas,243.05,07
+0713,Viana do Alentejo,203.22,07
+0714,Vila Viçosa,240.84,07
+0801,Albufeira,131.4,08
+0802,Alcoutim,758.86,08
+0803,Aljezur,210.08,08
+0804,Castro Marim,296.88,08
+0805,Faro,161.38,08
+0806,Lagoa,172.45,08
+0807,Lagos,192.9,08
+0808,Loulé,173.01,08
+0809,Monchique,334.36,08
+0810,Olhão,160.31,08
+0811,Portimão,156.78,08
+0812,São Brás de Alportel,194.68,08
+0813,Silves,184.77,08
+0814,Tavira,252.08,08
+0815,Vila do Bispo,216.46,08
+0816,Vila Real de Santo António,195.12,08
+0901,Aguiar da Beira,462.53,09
+0902,Almeida,721.67,09
+0903,Celorico da Beira,373.34,09
+0904,Figueira de Castelo Rodrigo,385.04,09
+0905,Fornos de Algodres,399.5,09
+0906,Gouveia,417.62,09
+0907,Guarda,225.9,09
+0908,Manteigas,514.02,09
+0909,Mêda,452.16,09
+0910,Pinhel,495.09,09
+0911,Sabugal,625.52,09
+0912,Seia,361.1,09
+0913,Trancoso,407.8,09
+0914,Vila Nova de Foz Côa,407.39,09
+1001,Alcobaça,221.67,10
+1002,Alvaiázere,415.83,10
+1003,Ansião,321.38,10
+1004,Batalha,163.16,10
+1005,Bombarral,222.54,10
+1006,Caldas da Rainha,212.31,10
+1007,Castanheira de Pêra,506.5,10
+1008,Figueiró dos Vinhos,380.74,10
+1009,Leiria,168.67,10
+1010,Marinha Grande,180.0,10
+1011,Nazaré,209.23,10
+1012,Óbidos,217.31,10
+1013,Pedrógão Grande,447.58,10
+1014,Peniche,195.46,10
+1015,Pombal,249.4,10
+1016,Porto de Mós,201.46,10
+1101,Alenquer,134.89,11
+1102,Arruda dos Vinhos,118.36,11
+1103,Azambuja,180.19,11
+1104,Cadaval,262.48,11
+1105,Cascais,156.14,11
+1106,Lisboa,179.4,11
+1107,Loures,149.57,11
+1108,Lourinhã,189.7,11
+1109,Mafra,108.45,11
+1110,Oeiras,169.63,11
+1111,Sintra,121.06,11
+1112,Sobral de Monte Agraço,136.16,11
+1113,Torres Vedras,172.05,11
+1114,Vila Franca de Xira,121.53,11
+1115,Amadora,156.41,11
+1116,Odivelas,138.4,11
+1201,Alter do Chão,323.81,12
+1202,Arronches,294.97,12
+1203,Avis,292.06,12
+1204,Campo Maior,163.03,12
+1205,Castelo de Vide,376.95,12
+1206,Crato,447.57,12
+1207,Elvas,174.76,12
+1208,Fronteira,321.14,12
+1209,Gavião,538.87,12
+1210,Marvão,372.92,12
+1211,Monforte,207.97,12
+1212,Nisa,532.97,12
+1213,Ponte de Sor,259.78,12
+1214,Portalegre,224.22,12
+1215,Sousel,296.91,12
+1301,Amarante,187.62,13
+1302,Baião,206.67,13
+1303,Felgueiras,142.02,13
+1304,Gondomar,171.5,13
+1305,Lousada,110.36,13
+1306,Maia,141.42,13
+1307,Marco de Canaveses,140.08,13
+1308,Matosinhos,182.59,13
+1309,Paços de Ferreira,121.09,13
+1310,Paredes,117.95,13
+1311,Penafiel,132.46,13
+1312,Porto,227.77,13
+1313,Póvoa de Varzim,155.06,13
+1314,Santo Tirso,226.93,13
+1315,Valongo,144.4,13
+1316,Vila do Conde,147.8,13
+1317,Vila Nova de Gaia,167.07,13
+1318,Trofa,159.36,13
+1401,Abrantes,304.13,14
+1402,Alcanena,237.42,14
+1403,Almeirim,193.69,14
+1404,Alpiarça,240.35,14
+1405,Benavente,129.01,14
+1406,Cartaxo,200.82,14
+1407,Chamusca,291.86,14
+1408,Constância,210.21,14
+1409,Coruche,309.96,14
+1410,Entroncamento,142.63,14
+1411,Ferreira do Zêzere,298.36,14
+1412,Golegã,260.36,14
+1413,Mação,548.68,14
+1414,Rio Maior,179.51,14
+1415,Salvaterra de Magos,215.84,14
+1416,Santarém,204.71,14
+1417,Sardoal,371.9,14
+1418,Tomar,293.83,14
+1419,Torres Novas,233.57,14
+1420,Vila Nova da Barquinha,214.03,14
+1421,Ourém,222.09,14
+1501,Alcácer do Sal,280.15,15
+1502,Alcochete,108.78,15
+1503,Almada,174.18,15
+1504,Barreiro,193.98,15
+1505,Grândola,226.8,15
+1506,Moita,147.97,15
+1507,Montijo,115.89,15
+1508,Palmela,145.73,15
+1509,Santiago do Cacém,236.58,15
+1510,Seixal,146.31,15
+1511,Sesimbra,136.49,15
+1512,Setúbal,162.67,15
+1513,Sines,159.09,15
+1601,Arcos de Valdevez,387.83,16
+1602,Caminha,269.73,16
+1603,Melgaço,572.15,16
+1604,Monção,353.73,16
+1605,Paredes de Coura,280.08,16
+1606,Ponte da Barca,290.92,16
+1607,Ponte de Lima,205.83,16
+1608,Valença,221.72,16
+1609,Viana do Castelo,210.36,16
+1610,Vila Nova de Cerveira,229.5,16
+1701,Alijó,360.92,17
+1702,Boticas,435.45,17
+1703,Chaves,323.55,17
+1704,Mesão Frio,313.8,17
+1705,Mondim de Basto,275.0,17
+1706,Montalegre,535.91,17
+1707,Murça,418.79,17
+1708,Peso da Régua,248.71,17
+1709,Ribeira de Pena,300.33,17
+1710,Sabrosa,331.5,17
+1711,Santa Marta de Penaguião,358.46,17
+1712,Valpaços,495.75,17
+1713,Vila Pouca de Aguiar,400.2,17
+1714,Vila Real,195.33,17
+1801,Armamar,319.38,18
+1802,Carregal do Sal,284.78,18
+1803,Castro Daire,333.96,18
+1804,Cinfães,223.33,18
+1805,Lamego,249.45,18
+1806,Mangualde,266.49,18
+1807,Moimenta da Beira,259.42,18
+1808,Mortágua,369.93,18
+1809,Nelas,264.19,18
+1810,Oliveira de Frades,203.79,18
+1811,Penalva do Castelo,341.73,18
+1812,Penedono,406.9,18
+1813,Resende,230.36,18
+1814,Santa Comba Dão,295.89,18
+1815,São João da Pesqueira,265.87,18
+1816,São Pedro do Sul,333.58,18
+1817,Sátão,279.82,18
+1818,Sernancelhe,347.24,18
+1819,Tabuaço,347.28,18
+1820,Tarouca,197.27,18
+1821,Tondela,318.72,18
+1822,Vila Nova de Paiva,327.62,18
+1823,Viseu,180.27,18
+1824,Vouzela,315.24,18
