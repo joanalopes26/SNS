@@ -1,0 +1,151 @@
+"""Preparação e visualizações partilhadas pelo notebook e pelo dashboard."""
+
+import pandas as pd
+import plotly.express as px
+from plotly.subplots import make_subplots
+import plotly.graph_objects as go
+
+MESES_FLUXOS = pd.date_range("2025-09-01", "2026-08-01", freq="MS")
+INICIO_ESPERA = pd.Timestamp("2025-12-01")
+FIM_ESPERA = pd.Timestamp("2026-12-01")  # Limite exclusivo.
+MES_CIRURGIA = pd.Timestamp("2026-08-01")
+TIPOS_URGENCIA = {
+    "urgencias_geral": "Geral",
+    "urgencias_pediatricas": "Pediátrica",
+    "urgencia_obstetricia": "Obstétrica",
+    "urgencia_psiquiatrica": "Psiquiátrica",
+}
+REGIOES = ["Norte", "Centro", "Lisboa e Vale do Tejo", "Alentejo", "Algarve"]
+COORDENADAS = dict(zip(REGIOES, [(41.3, -8.2), (40.2, -8.0), (38.8, -9.0),
+                                 (38.3, -7.8), (37.1, -8.0)]))
+
+
+def normalizar_regiao(regiao):
+    return (regiao.str.replace(r"^(ARS |Região de Saúde (?:do |de )?)", "", regex=True)
+            .replace("LVT", "Lisboa e Vale do Tejo"))
+
+
+def preparar_registos(df, data, indicadores, *, institucional=False):
+    df = df.rename(columns=indicadores).copy()
+    df["data_parsed"] = pd.to_datetime(df[data], errors="raise").dt.to_period("M").dt.to_timestamp()
+    colunas = ["data_parsed", *indicadores.values()]
+    if institucional:
+        df["regiao_norm"] = normalizar_regiao(df["regiao"])
+        df = df[df["regiao_norm"].isin(REGIOES)]
+        colunas += ["instituicao", "regiao_norm"]
+    df = df[colunas].drop_duplicates()
+    chave = ["data_parsed", "instituicao"] if institucional else ["data_parsed"]
+    if df[chave].isna().any().any() or df.duplicated(chave).any():
+        raise ValueError(f"Chaves mensais em falta ou em conflito: {chave}")
+    for coluna in indicadores.values():
+        df[coluna] = pd.to_numeric(df[coluna], errors="raise")
+        if df[coluna].lt(0).any():
+            raise ValueError(f"Valores negativos em {coluna}")
+    return df.sort_values(chave).reset_index(drop=True)
+
+
+def fluxos_mensais(sns24, urgencias):
+    chamadas = sns24.set_index("data_parsed")["chamadas_transferidas"]
+    por_mes = urgencias.groupby("data_parsed")["total_urgencias"]
+    cobertura_completa = por_mes.count().eq(urgencias["instituicao"].nunique())
+    atendimentos = por_mes.sum(min_count=1).where(cobertura_completa)
+    return pd.concat([chamadas, atendimentos], axis=1).reindex(MESES_FLUXOS).rename_axis("Mês")
+
+
+def mensalizar_urgencias(acumulados):
+    """Em janeiro usar o valor publicado. Nos outros meses subtrair o mês anterior."""
+    primeiro = MESES_FLUXOS[0] - pd.offsets.MonthBegin()
+    dados = acumulados[acumulados["data_parsed"].between(primeiro, MESES_FLUXOS[-1])]
+    colunas = [*TIPOS_URGENCIA, "total_urgencias"]
+    anterior = dados[["instituicao", "data_parsed", *colunas]].copy()
+    anterior["data_parsed"] += pd.offsets.MonthBegin()
+    mensal = dados[dados["data_parsed"].isin(MESES_FLUXOS)].merge(
+        anterior, on=["instituicao", "data_parsed"], how="left", suffixes=("", "_anterior"),
+        validate="one_to_one")
+    janeiro = mensal["data_parsed"].dt.month.eq(1)
+    for coluna in colunas:
+        diferenca = mensal[coluna].sub(mensal.pop(f"{coluna}_anterior"))
+        mensal[coluna] = mensal[coluna].where(janeiro, diferenca).where(
+            janeiro | diferenca.ge(0))
+    return mensal
+
+
+def grafico_fluxos(fluxos):
+    fig = make_subplots(rows=2, cols=1, shared_xaxes=True, vertical_spacing=0.1,
+                        subplot_titles=("Transferências CODU → SNS 24", "Atendimentos nas urgências"))
+    for linha, (nome, cor) in enumerate(zip(fluxos, ["#6B21A8", "#A855F7"]), 1):
+        fig.add_trace(go.Scatter(x=fluxos.index, y=fluxos[nome], mode="lines+markers",
+                                 line_color=cor), row=linha, col=1)
+        fig.update_yaxes(title_text="Número", row=linha, col=1)
+    return fig.update_layout(template="plotly_white", showlegend=False, hovermode="x unified",
+                             height=440)
+
+
+def grafico_bimestres(urgencias, tipos):
+    meses = MESES_FLUXOS[::2]
+    regioes = [regiao for regiao in REGIOES if regiao in urgencias["regiao_norm"].unique()]
+    dados = urgencias.assign(bimestre=urgencias["data_parsed"].dt.month.map(
+        lambda mes: mes if mes % 2 else mes - 1))
+    dados["bimestre"] = pd.to_datetime({"year": dados["data_parsed"].dt.year,
+                                       "month": dados["bimestre"], "day": 1})
+    mensais = dados.groupby(["regiao_norm", "bimestre", "data_parsed"])[list(tipos)].sum(min_count=1)
+    grupos = mensais.groupby(level=["regiao_norm", "bimestre"])
+    totais = grupos.sum(min_count=2)
+    maximo = totais.max().max()
+    colunas = min(2, len(tipos))
+    fig = make_subplots(rows=(len(tipos) + 1) // 2, cols=colunas,
+                        subplot_titles=list(tipos.values()))
+    for i, tipo in enumerate(tipos):
+        matriz = totais[tipo].unstack().reindex(index=regioes, columns=meses)
+        fig.add_trace(go.Heatmap(z=matriz.to_numpy(dtype=float), y=matriz.index,
+                                 x=meses.strftime("%Y-%m"), coloraxis="coloraxis",
+                                 hoverongaps=False), row=i // colunas + 1, col=i % colunas + 1)
+    return fig.update_layout(template="plotly_white", height=310 if len(tipos) <= 2 else 540,
+                             coloraxis=dict(colorscale="Purples", cmin=0,
+                                            cmax=maximo if pd.notna(maximo) and maximo > 0 else 1,
+                                            colorbar=dict(title="Atendimentos")))
+
+
+def grafico_demografia(dados):
+    dados = dados.assign(regiao=normalizar_regiao(dados["ars"]))
+    fig = px.scatter(dados, x="indice_envelhecimento_medio", y="tempo_espera_min",
+                     color="regiao", hover_name="regiao", template="plotly_white",
+                     hover_data={"n_municipios": True, "dias_disponiveis": True, "regiao": False},
+                     labels={"indice_envelhecimento_medio": "Índice médio municipal (Censos 2021)",
+                             "tempo_espera_min": "Espera média (min)", "regiao": "Região de saúde",
+                             "n_municipios": "Municípios", "dias_disponiveis": "Dias observados"})
+    return fig.update_traces(marker_size=13).update_layout(
+        legend=dict(orientation="h", y=-0.26), margin=dict(b=115), height=440)
+
+
+def mapa_regional(dados, valor, rotulo, *, hover=None):
+    dados = dados.assign(lat=dados["regiao_norm"].map({r: p[0] for r, p in COORDENADAS.items()}),
+                         lon=dados["regiao_norm"].map({r: p[1] for r, p in COORDENADAS.items()}))
+    kwargs = dict(lat="lat", lon="lon", color=valor, hover_name="regiao_norm",
+                  hover_data={"lat": False, "lon": False, "regiao_norm": False, **(hover or {})},
+                  color_continuous_scale="Purples", zoom=5.1, center={"lat": 39.5, "lon": -8},
+                  labels={valor: rotulo, "indice_envelhecimento_medio": "Índice médio"})
+    if hasattr(px, "scatter_map"):
+        fig = px.scatter_map(dados, map_style="carto-positron", **kwargs)
+    else:
+        fig = px.scatter_mapbox(dados, mapbox_style="carto-positron", **kwargs)
+    return fig.update_traces(marker_size=16).update_layout(height=440, margin=dict(t=10, b=0))
+
+
+def demora_agregada(dados, grupos):
+    """Total de dias dividido pelo total de episódios do mesmo período."""
+    totais = dados.groupby(grupos, as_index=False)[["n_dias", "n_episodios"]].sum(min_count=1)
+    totais["demora_media"] = totais["n_dias"].div(totais["n_episodios"].where(
+        totais["n_episodios"].gt(0)))
+    return totais
+
+
+def evolucao_cirurgia(dados):
+    comparaveis = dados[dados["data_parsed"].dt.month.le(MES_CIRURGIA.month)]
+    evolucao = demora_agregada(comparaveis, ["data_parsed", "regiao_norm"])
+    evolucao["Ano"] = evolucao["data_parsed"].dt.year.astype(str)
+    evolucao["Mês"] = evolucao["data_parsed"].dt.month
+    fig = px.line(evolucao, x="Mês", y="demora_media", color="regiao_norm", line_dash="Ano",
+                  markers=True, template="plotly_white",
+                  labels={"demora_media": "Demora acumulada (dias)", "regiao_norm": "Região"})
+    return fig.update_xaxes(dtick=1)

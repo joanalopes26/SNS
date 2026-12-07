@@ -1,0 +1,861 @@
+data_parsed,n_dias,n_episodios,demora_publicada,instituicao,regiao_norm,demora_media
+2025-01-01,32,194,0.16,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.16494845360824742
+2025-01-01,109,215,0.51,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.5069767441860465
+2025-01-01,393,453,0.87,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.8675496688741722
+2025-01-01,355,467,0.76,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7601713062098501
+2025-01-01,84,117,0.72,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.717948717948718
+2025-01-01,155,193,0.8,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8031088082901554
+2025-01-01,71,143,0.5,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.4965034965034965
+2025-01-01,65,84,0.77,"Unidade Local de Saúde da Guarda, EPE",Centro,0.7738095238095238
+2025-01-01,96,69,1.39,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.391304347826087
+2025-01-01,65,151,0.43,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.4304635761589404
+2025-01-01,53,141,0.38,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.375886524822695
+2025-01-01,126,272,0.46,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.4632352941176471
+2025-01-01,191,220,0.87,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.8681818181818182
+2025-01-01,194,232,0.84,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.8362068965517241
+2025-01-01,14,22,0.64,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.6363636363636364
+2025-01-01,218,502,0.43,"Unidade Local de Saúde de Braga, EPE",Norte,0.4342629482071713
+2025-01-01,879,902,0.97,"Unidade Local de Saúde de Coimbra, EPE",Centro,0.9745011086474501
+2025-01-01,303,262,1.16,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.1564885496183206
+2025-01-01,287,380,0.76,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.7552631578947369
+2025-01-01,426,451,0.94,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.9445676274944568
+2025-01-01,61,205,0.3,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.2975609756097561
+2025-01-01,98,269,0.36,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.3643122676579926
+2025-01-01,674,660,1.02,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,1.0212121212121212
+2025-01-01,472,800,0.59,"Unidade Local de Saúde de Santo António, EPE",Norte,0.59
+2025-01-01,339,444,0.76,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.7635135135135135
+2025-01-01,1092,1485,0.74,"Unidade Local de Saúde de São João, EPE",Norte,0.7353535353535353
+2025-01-01,226,249,0.91,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9076305220883534
+2025-01-01,249,871,0.29,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.28587830080367393
+2025-01-01,70,223,0.31,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.31390134529147984
+2025-01-01,302,310,0.97,"Unidade Local de Saúde do Algarve, EPE",Algarve,0.9741935483870968
+2025-01-01,60,46,1.3,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.3043478260869565
+2025-01-01,219,504,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.43452380952380953
+2025-01-01,164,306,0.54,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.5359477124183006
+2025-01-01,113,110,1.03,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0272727272727273
+2025-01-01,96,124,0.77,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7741935483870968
+2025-01-01,38,41,0.93,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.926829268292683
+2025-01-01,74,214,0.35,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.34579439252336447
+2025-01-01,98,81,1.21,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,1.2098765432098766
+2025-01-01,95,159,0.6,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5974842767295597
+2025-01-01,139,233,0.6,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.5965665236051502
+2025-01-01,111,166,0.67,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6686746987951807
+2025-01-01,80,142,0.56,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5633802816901409
+2025-01-01,87,355,0.25,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.24507042253521127
+2025-02-01,63,388,0.16,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.16237113402061856
+2025-02-01,235,430,0.55,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.5465116279069767
+2025-02-01,733,870,0.84,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.8425287356321839
+2025-02-01,727,905,0.8,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8033149171270718
+2025-02-01,166,241,0.69,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.6887966804979253
+2025-02-01,299,392,0.76,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.7627551020408163
+2025-02-01,166,339,0.49,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.4896755162241888
+2025-02-01,123,157,0.78,"Unidade Local de Saúde da Guarda, EPE",Centro,0.7834394904458599
+2025-02-01,270,150,1.8,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.8
+2025-02-01,152,320,0.48,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.475
+2025-02-01,176,381,0.46,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.46194225721784776
+2025-02-01,341,573,0.6,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5951134380453752
+2025-02-01,375,463,0.81,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.8099352051835853
+2025-02-01,371,531,0.7,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.6986817325800376
+2025-02-01,29,53,0.55,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.5471698113207547
+2025-02-01,337,1028,0.33,"Unidade Local de Saúde de Braga, EPE",Norte,0.32782101167315175
+2025-02-01,1919,1865,1.03,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0289544235924932
+2025-02-01,648,507,1.28,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2781065088757397
+2025-02-01,502,779,0.64,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6444159178433889
+2025-02-01,856,910,0.94,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.9406593406593406
+2025-02-01,149,410,0.36,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.36341463414634145
+2025-02-01,169,509,0.33,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.3320235756385069
+2025-02-01,1141,1295,0.88,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8810810810810811
+2025-02-01,866,1639,0.53,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5283709579011593
+2025-02-01,737,944,0.78,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.7807203389830508
+2025-02-01,1913,2903,0.66,"Unidade Local de Saúde de São João, EPE",Norte,0.6589734757147778
+2025-02-01,486,527,0.92,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9222011385199241
+2025-02-01,471,1719,0.27,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.27399650959860383
+2025-02-01,143,419,0.34,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3412887828162291
+2025-02-01,665,658,1.01,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.0106382978723405
+2025-02-01,148,133,1.11,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.112781954887218
+2025-02-01,465,1072,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4337686567164179
+2025-02-01,474,693,0.68,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.683982683982684
+2025-02-01,232,234,0.99,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,0.9914529914529915
+2025-02-01,195,270,0.72,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7222222222222222
+2025-02-01,75,83,0.9,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.9036144578313253
+2025-02-01,134,398,0.34,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.33668341708542715
+2025-02-01,185,176,1.05,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,1.0511363636363635
+2025-02-01,184,311,0.59,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5916398713826366
+2025-02-01,265,470,0.56,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.5638297872340425
+2025-02-01,233,325,0.72,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7169230769230769
+2025-02-01,152,260,0.58,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5846153846153846
+2025-02-01,169,733,0.23,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.2305593451568895
+2025-03-01,138,606,0.23,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.22772277227722773
+2025-03-01,408,661,0.62,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6172465960665658
+2025-03-01,1263,1279,0.99,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9874902267396404
+2025-03-01,1104,1359,0.81,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8123620309050773
+2025-03-01,240,345,0.7,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.6956521739130435
+2025-03-01,457,558,0.82,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8189964157706093
+2025-03-01,288,522,0.55,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.5517241379310345
+2025-03-01,185,242,0.76,"Unidade Local de Saúde da Guarda, EPE",Centro,0.7644628099173554
+2025-03-01,368,265,1.39,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.3886792452830188
+2025-03-01,239,475,0.5,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5031578947368421
+2025-03-01,303,660,0.46,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4590909090909091
+2025-03-01,507,881,0.58,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5754824063564131
+2025-03-01,663,730,0.91,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.9082191780821918
+2025-03-01,497,790,0.63,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.6291139240506329
+2025-03-01,60,115,0.52,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.5217391304347826
+2025-03-01,552,1595,0.35,"Unidade Local de Saúde de Braga, EPE",Norte,0.34608150470219434
+2025-03-01,2959,2809,1.05,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0533997864008544
+2025-03-01,992,785,1.26,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2636942675159235
+2025-03-01,789,1212,0.65,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.650990099009901
+2025-03-01,1248,1339,0.93,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.9320388349514563
+2025-03-01,241,641,0.38,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.37597503900156004
+2025-03-01,264,778,0.34,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.3393316195372751
+2025-03-01,1719,1959,0.88,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.877488514548239
+2025-03-01,1311,2426,0.54,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5403957131079967
+2025-03-01,1188,1383,0.86,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.8590021691973969
+2025-03-01,2984,4397,0.68,"Unidade Local de Saúde de São João, EPE",Norte,0.6786445303616102
+2025-03-01,767,786,0.98,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9758269720101781
+2025-03-01,768,2585,0.3,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.2970986460348162
+2025-03-01,218,604,0.36,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3609271523178808
+2025-03-01,1006,938,1.07,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.072494669509595
+2025-03-01,238,205,1.16,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1609756097560975
+2025-03-01,738,1724,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4280742459396752
+2025-03-01,655,1031,0.64,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.635305528612997
+2025-03-01,309,328,0.94,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,0.9420731707317073
+2025-03-01,348,425,0.82,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.8188235294117647
+2025-03-01,141,176,0.8,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.8011363636363636
+2025-03-01,232,559,0.42,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.4150268336314848
+2025-03-01,298,278,1.07,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,1.0719424460431655
+2025-03-01,282,511,0.55,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5518590998043053
+2025-03-01,472,668,0.71,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.7065868263473054
+2025-03-01,339,472,0.72,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7182203389830508
+2025-03-01,219,390,0.56,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5615384615384615
+2025-03-01,392,1125,0.35,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.34844444444444445
+2025-04-01,172,792,0.22,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.21717171717171718
+2025-04-01,541,888,0.61,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6092342342342343
+2025-04-01,1893,1728,1.1,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,1.0954861111111112
+2025-04-01,1469,1815,0.81,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.809366391184573
+2025-04-01,332,463,0.72,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7170626349892009
+2025-04-01,659,759,0.87,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8682476943346509
+2025-04-01,388,727,0.53,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.5337001375515819
+2025-04-01,237,303,0.78,"Unidade Local de Saúde da Guarda, EPE",Centro,0.7821782178217822
+2025-04-01,481,386,1.25,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.2461139896373057
+2025-04-01,315,606,0.52,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5198019801980198
+2025-04-01,441,994,0.44,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.44366197183098594
+2025-04-01,714,1161,0.61,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.6149870801033591
+2025-04-01,992,990,1.0,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.002020202020202
+2025-04-01,659,1072,0.61,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.6147388059701493
+2025-04-01,83,162,0.51,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.5123456790123457
+2025-04-01,716,2119,0.34,"Unidade Local de Saúde de Braga, EPE",Norte,0.3378952336007551
+2025-04-01,3936,3678,1.07,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0701468189233279
+2025-04-01,1393,1067,1.31,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.3055295220243675
+2025-04-01,1014,1575,0.64,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6438095238095238
+2025-04-01,1596,1738,0.92,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.9182968929804373
+2025-04-01,310,841,0.37,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.3686087990487515
+2025-04-01,301,1055,0.29,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.2853080568720379
+2025-04-01,2403,2618,0.92,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.9178762414056532
+2025-04-01,1752,3144,0.56,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5572519083969466
+2025-04-01,1598,1883,0.85,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.8486457780138078
+2025-04-01,3998,5820,0.69,"Unidade Local de Saúde de São João, EPE",Norte,0.6869415807560137
+2025-04-01,1067,1072,1.0,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9953358208955224
+2025-04-01,1011,3369,0.3,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.30008904719501334
+2025-04-01,372,806,0.46,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.46153846153846156
+2025-04-01,1301,1162,1.12,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.1196213425129087
+2025-04-01,317,272,1.17,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1654411764705883
+2025-04-01,985,2277,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.432586736934563
+2025-04-01,859,1362,0.63,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.630690161527166
+2025-04-01,419,434,0.97,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,0.9654377880184332
+2025-04-01,454,550,0.83,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.8254545454545454
+2025-04-01,193,249,0.78,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.7751004016064257
+2025-04-01,298,708,0.42,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.4209039548022599
+2025-04-01,371,367,1.01,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,1.0108991825613078
+2025-04-01,358,678,0.53,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.528023598820059
+2025-04-01,604,892,0.68,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6771300448430493
+2025-04-01,441,629,0.7,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7011128775834659
+2025-04-01,292,515,0.57,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.566990291262136
+2025-04-01,443,1498,0.3,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.29572763684913217
+2025-05-01,209,976,0.21,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.21413934426229508
+2025-05-01,689,1137,0.61,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6059806508355321
+2025-05-01,2218,2135,1.04,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,1.0388758782201406
+2025-05-01,1907,2293,0.83,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8316615787178369
+2025-05-01,431,578,0.75,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.745674740484429
+2025-05-01,841,938,0.9,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.896588486140725
+2025-05-01,499,950,0.53,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.5252631578947369
+2025-05-01,317,376,0.84,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8430851063829787
+2025-05-01,834,538,1.55,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.550185873605948
+2025-05-01,404,791,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5107458912768648
+2025-05-01,571,1321,0.43,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.43224829674489024
+2025-05-01,893,1446,0.62,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.6175656984785616
+2025-05-01,1302,1271,1.02,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.024390243902439
+2025-05-01,849,1428,0.59,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.5945378151260504
+2025-05-01,103,209,0.49,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.49282296650717705
+2025-05-01,989,2712,0.36,"Unidade Local de Saúde de Braga, EPE",Norte,0.3646755162241888
+2025-05-01,4843,4654,1.04,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0406102277610658
+2025-05-01,1781,1371,1.3,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2990517870167761
+2025-05-01,1285,2005,0.64,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6408977556109726
+2025-05-01,1928,2150,0.9,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8967441860465116
+2025-05-01,326,1047,0.31,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.3113658070678128
+2025-05-01,349,1288,0.27,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.27096273291925466
+2025-05-01,3002,3287,0.91,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.9132947976878613
+2025-05-01,2209,4029,0.55,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5482750062050137
+2025-05-01,2001,2349,0.85,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.8518518518518519
+2025-05-01,5136,7328,0.7,"Unidade Local de Saúde de São João, EPE",Norte,0.7008733624454149
+2025-05-01,1299,1398,0.93,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9291845493562232
+2025-05-01,1256,4239,0.3,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.2962962962962963
+2025-05-01,435,1044,0.42,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.4166666666666667
+2025-05-01,1674,1388,1.21,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2060518731988472
+2025-05-01,386,332,1.16,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1626506024096386
+2025-05-01,1277,2888,0.44,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4421745152354571
+2025-05-01,1097,1707,0.64,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.642647920328061
+2025-05-01,613,587,1.04,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0442930153321976
+2025-05-01,541,677,0.8,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7991137370753324
+2025-05-01,254,350,0.73,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.7257142857142858
+2025-05-01,332,844,0.39,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.3933649289099526
+2025-05-01,439,450,0.98,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.9755555555555555
+2025-05-01,458,848,0.54,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5400943396226415
+2025-05-01,743,1110,0.67,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6693693693693694
+2025-05-01,560,803,0.7,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6973848069738481
+2025-05-01,371,660,0.56,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5621212121212121
+2025-05-01,517,1875,0.28,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.27573333333333333
+2025-06-01,258,1159,0.22,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.22260569456427956
+2025-06-01,877,1364,0.64,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6429618768328446
+2025-06-01,2428,2432,1.0,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9983552631578947
+2025-06-01,2197,2658,0.83,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.826561324303988
+2025-06-01,510,683,0.75,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.746705710102489
+2025-06-01,999,1137,0.88,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8786279683377308
+2025-06-01,603,1150,0.52,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.5243478260869565
+2025-06-01,363,443,0.82,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8194130925507901
+2025-06-01,915,632,1.45,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.4477848101265822
+2025-06-01,490,964,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.508298755186722
+2025-06-01,690,1608,0.43,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4291044776119403
+2025-06-01,1042,1730,0.6,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.6023121387283237
+2025-06-01,1531,1471,1.04,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0407885791978246
+2025-06-01,1044,1687,0.62,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.6188500296384114
+2025-06-01,127,262,0.48,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.4847328244274809
+2025-06-01,1180,3217,0.37,"Unidade Local de Saúde de Braga, EPE",Norte,0.3668013677339136
+2025-06-01,5801,5589,1.04,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0379316514582215
+2025-06-01,2135,1650,1.29,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.293939393939394
+2025-06-01,1554,2420,0.64,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6421487603305785
+2025-06-01,2132,2467,0.86,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8642075395216863
+2025-06-01,396,1248,0.32,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.3173076923076923
+2025-06-01,415,1494,0.28,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.2777777777777778
+2025-06-01,3557,3775,0.94,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.942251655629139
+2025-06-01,2601,4776,0.54,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5445979899497487
+2025-06-01,2359,2737,0.86,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.8618925831202046
+2025-06-01,6241,8651,0.72,"Unidade Local de Saúde de São João, EPE",Norte,0.7214194890764074
+2025-06-01,1529,1646,0.93,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9289185905224787
+2025-06-01,1451,5026,0.29,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.28869876641464387
+2025-06-01,504,1227,0.41,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.41075794621026895
+2025-06-01,1978,1652,1.2,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.1973365617433414
+2025-06-01,445,393,1.13,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1323155216284988
+2025-06-01,1520,3433,0.44,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4427614331488494
+2025-06-01,1381,2030,0.68,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.680295566502463
+2025-06-01,788,711,1.11,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.1082981715893108
+2025-06-01,651,830,0.78,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7843373493975904
+2025-06-01,293,421,0.7,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.6959619952494062
+2025-06-01,402,959,0.42,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.4191866527632951
+2025-06-01,487,509,0.96,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.9567779960707269
+2025-06-01,543,990,0.55,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5484848484848485
+2025-06-01,865,1305,0.66,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6628352490421456
+2025-06-01,678,956,0.71,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7092050209205021
+2025-06-01,432,765,0.56,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5647058823529412
+2025-06-01,587,2199,0.27,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.2669395179627103
+2025-07-01,282,1344,0.21,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.20982142857142858
+2025-07-01,1005,1588,0.63,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6328715365239295
+2025-07-01,2724,2724,1.0,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,1.0
+2025-07-01,2503,3064,0.82,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8169060052219321
+2025-07-01,579,776,0.75,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7461340206185567
+2025-07-01,1154,1324,0.87,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8716012084592145
+2025-07-01,668,1323,0.5,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.5049130763416477
+2025-07-01,413,505,0.82,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8178217821782178
+2025-07-01,1003,756,1.33,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.3267195767195767
+2025-07-01,579,1136,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5096830985915493
+2025-07-01,829,1907,0.43,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.43471421080230727
+2025-07-01,1195,2020,0.59,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5915841584158416
+2025-07-01,1755,1734,1.01,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0121107266435987
+2025-07-01,1404,2060,0.68,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.6815533980582524
+2025-07-01,150,319,0.47,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.4702194357366771
+2025-07-01,1326,3565,0.37,"Unidade Local de Saúde de Braga, EPE",Norte,0.37194950911640956
+2025-07-01,6638,6515,1.02,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0188795088257867
+2025-07-01,2552,2002,1.27,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2747252747252746
+2025-07-01,1803,2864,0.63,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6295391061452514
+2025-07-01,2422,2792,0.87,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8674785100286533
+2025-07-01,463,1487,0.31,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.3113651647612643
+2025-07-01,524,1772,0.3,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.29571106094808125
+2025-07-01,4026,4353,0.92,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.9248793935217091
+2025-07-01,2980,5528,0.54,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5390738060781476
+2025-07-01,2839,3187,0.89,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.890806401004079
+2025-07-01,7244,10071,0.72,"Unidade Local de Saúde de São João, EPE",Norte,0.719293019561116
+2025-07-01,1739,1890,0.92,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9201058201058201
+2025-07-01,1677,5862,0.29,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.28607983623336747
+2025-07-01,566,1424,0.4,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.39747191011235955
+2025-07-01,2380,1979,1.2,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2026275896917635
+2025-07-01,510,454,1.12,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1233480176211454
+2025-07-01,1785,4110,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4343065693430657
+2025-07-01,1575,2326,0.68,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.677128116938951
+2025-07-01,932,881,1.06,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.05788876276958
+2025-07-01,744,971,0.77,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7662203913491246
+2025-07-01,346,503,0.69,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.6878727634194831
+2025-07-01,431,1048,0.41,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.4112595419847328
+2025-07-01,539,573,0.94,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.9406631762652705
+2025-07-01,636,1160,0.55,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5482758620689655
+2025-07-01,1069,1589,0.67,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6727501573316551
+2025-07-01,805,1163,0.69,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6921754084264833
+2025-07-01,507,865,0.59,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5861271676300578
+2025-07-01,640,2583,0.25,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.24777390631049168
+2025-08-01,318,1530,0.21,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.20784313725490197
+2025-08-01,1138,1776,0.64,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6407657657657657
+2025-08-01,2932,3018,0.97,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9715043074884029
+2025-08-01,2712,3321,0.82,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8166214995483289
+2025-08-01,644,842,0.76,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7648456057007126
+2025-08-01,1342,1480,0.91,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.9067567567567567
+2025-08-01,739,1497,0.49,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.49365397461589844
+2025-08-01,459,556,0.83,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8255395683453237
+2025-08-01,1078,843,1.28,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.2787663107947806
+2025-08-01,655,1246,0.53,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5256821829855538
+2025-08-01,940,2062,0.46,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.45586808923375366
+2025-08-01,1355,2261,0.6,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5992923485183547
+2025-08-01,1989,1990,1.0,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.9994974874371859
+2025-08-01,1701,2390,0.71,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7117154811715481
+2025-08-01,168,368,0.46,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.45652173913043476
+2025-08-01,1389,3867,0.36,"Unidade Local de Saúde de Braga, EPE",Norte,0.3591931730023274
+2025-08-01,7502,7397,1.01,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0141949438961742
+2025-08-01,2810,2265,1.24,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2406181015452538
+2025-08-01,1989,3174,0.63,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6266540642722117
+2025-08-01,2648,3044,0.87,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8699080157687253
+2025-08-01,519,1678,0.31,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.30929678188319426
+2025-08-01,583,2000,0.29,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.2915
+2025-08-01,4346,4775,0.91,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.9101570680628273
+2025-08-01,3191,5851,0.55,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5453768586566399
+2025-08-01,3307,3546,0.93,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.9326001128031585
+2025-08-01,8273,11227,0.74,"Unidade Local de Saúde de São João, EPE",Norte,0.7368842967845373
+2025-08-01,1919,2101,0.91,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9133745835316516
+2025-08-01,1814,6450,0.28,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.2812403100775194
+2025-08-01,636,1610,0.4,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3950310559006211
+2025-08-01,2650,2231,1.19,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.1878081577767816
+2025-08-01,577,501,1.15,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1516966067864272
+2025-08-01,2002,4586,0.44,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4365460095944178
+2025-08-01,1684,2534,0.66,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.664561957379637
+2025-08-01,1020,982,1.04,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0386965376782078
+2025-08-01,839,1096,0.77,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7655109489051095
+2025-08-01,411,541,0.76,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.7597042513863216
+2025-08-01,450,1142,0.39,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.39404553415061294
+2025-08-01,584,643,0.91,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.9082426127527217
+2025-08-01,726,1292,0.56,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5619195046439629
+2025-08-01,1182,1775,0.67,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6659154929577464
+2025-08-01,897,1293,0.69,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6937354988399071
+2025-08-01,563,962,0.59,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5852390852390852
+2025-08-01,726,2925,0.25,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.24820512820512822
+2025-09-01,347,1714,0.2,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.20245040840140024
+2025-09-01,1292,2028,0.64,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6370808678500987
+2025-09-01,3198,3371,0.95,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9486799169385939
+2025-09-01,3096,3761,0.82,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8231853230523797
+2025-09-01,714,941,0.76,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7587672688629118
+2025-09-01,1444,1630,0.89,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8858895705521472
+2025-09-01,820,1682,0.49,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.4875148632580262
+2025-09-01,518,635,0.82,"Unidade Local de Saúde da Guarda, EPE",Centro,0.815748031496063
+2025-09-01,1180,960,1.23,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.2291666666666667
+2025-09-01,738,1410,0.52,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5234042553191489
+2025-09-01,1132,2360,0.48,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.47966101694915253
+2025-09-01,1494,2527,0.59,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.591214879303522
+2025-09-01,2212,2252,0.98,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.9822380106571936
+2025-09-01,1907,2719,0.7,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7013607944097094
+2025-09-01,195,417,0.47,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.4676258992805755
+2025-09-01,1445,4337,0.33,"Unidade Local de Saúde de Braga, EPE",Norte,0.3331796172469449
+2025-09-01,8502,8346,1.02,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0186915887850467
+2025-09-01,3316,2635,1.26,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2584440227703986
+2025-09-01,2248,3620,0.62,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6209944751381216
+2025-09-01,2834,3332,0.85,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8505402160864346
+2025-09-01,548,1794,0.31,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.3054626532887402
+2025-09-01,668,2248,0.3,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.297153024911032
+2025-09-01,4752,5254,0.9,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.904453749524172
+2025-09-01,3498,6508,0.54,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5374923171481254
+2025-09-01,3709,3930,0.94,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.943765903307888
+2025-09-01,9499,12707,0.75,"Unidade Local de Saúde de São João, EPE",Norte,0.7475407255843236
+2025-09-01,2161,2378,0.91,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9087468460891506
+2025-09-01,2001,7240,0.28,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.27638121546961325
+2025-09-01,754,1790,0.42,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.4212290502793296
+2025-09-01,2977,2472,1.2,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2042880258899675
+2025-09-01,631,555,1.14,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1369369369369369
+2025-09-01,2245,5205,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.4313160422670509
+2025-09-01,1855,2821,0.66,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6575682382133995
+2025-09-01,1147,1123,1.02,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0213713268032056
+2025-09-01,946,1229,0.77,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7697314890154597
+2025-09-01,449,606,0.74,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.740924092409241
+2025-09-01,467,1234,0.38,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.37844408427876824
+2025-09-01,654,722,0.91,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.9058171745152355
+2025-09-01,825,1455,0.57,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5670103092783505
+2025-09-01,1289,1997,0.65,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6454682023034551
+2025-09-01,998,1466,0.68,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6807639836289222
+2025-09-01,642,1064,0.6,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.6033834586466166
+2025-09-01,871,3264,0.27,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.2668504901960784
+2025-10-01,383,1921,0.2,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.1993753253513795
+2025-10-01,1440,2304,0.63,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.625
+2025-10-01,3375,3647,0.93,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9254181519056759
+2025-10-01,3513,4266,0.82,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8234880450070323
+2025-10-01,817,1072,0.76,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7621268656716418
+2025-10-01,1666,1756,0.95,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.94874715261959
+2025-10-01,899,1859,0.48,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.4835933297471759
+2025-10-01,623,747,0.83,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8340026773761714
+2025-10-01,1365,1105,1.24,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.2352941176470589
+2025-10-01,815,1593,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5116133082234777
+2025-10-01,1268,2697,0.47,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.47015202076381163
+2025-10-01,1674,2835,0.59,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5904761904761905
+2025-10-01,2471,2533,0.98,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.975523095144098
+2025-10-01,2197,3109,0.71,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7066580894178193
+2025-10-01,217,460,0.47,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.4717391304347826
+2025-10-01,1510,4900,0.31,"Unidade Local de Saúde de Braga, EPE",Norte,0.3081632653061224
+2025-10-01,9407,9278,1.01,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0139038585902134
+2025-10-01,3655,2944,1.24,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.241508152173913
+2025-10-01,2474,4049,0.61,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6110150654482588
+2025-10-01,3027,3666,0.83,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.82569558101473
+2025-10-01,578,2011,0.29,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.2874191944306315
+2025-10-01,727,2531,0.29,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.28723824575266693
+2025-10-01,5085,5684,0.89,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8946164672765659
+2025-10-01,3836,7210,0.53,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5320388349514563
+2025-10-01,4254,4355,0.98,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.9768082663605052
+2025-10-01,10637,14166,0.75,"Unidade Local de Saúde de São João, EPE",Norte,0.7508823944656219
+2025-10-01,2485,2680,0.93,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9272388059701493
+2025-10-01,2241,7975,0.28,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.28100313479623823
+2025-10-01,820,1957,0.42,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.4190086867654573
+2025-10-01,3310,2715,1.22,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2191528545119705
+2025-10-01,684,611,1.12,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1194762684124386
+2025-10-01,2479,5791,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.42807805214988776
+2025-10-01,2129,3227,0.66,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6597458940192129
+2025-10-01,1273,1259,1.01,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0111199364575059
+2025-10-01,1035,1357,0.76,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7627118644067796
+2025-10-01,509,704,0.72,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.7230113636363636
+2025-10-01,495,1352,0.37,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.3661242603550296
+2025-10-01,724,798,0.91,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.9072681704260651
+2025-10-01,953,1638,0.58,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5818070818070818
+2025-10-01,1414,2211,0.64,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6395296246042514
+2025-10-01,1092,1628,0.67,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6707616707616708
+2025-10-01,694,1163,0.6,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5967325881341359
+2025-10-01,934,3677,0.25,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.25401142235518087
+2025-11-01,398,2091,0.19,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.19033955045432807
+2025-11-01,1549,2556,0.61,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6060250391236307
+2025-11-01,3581,3936,0.91,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9098069105691057
+2025-11-01,3907,4738,0.82,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8246095398902491
+2025-11-01,901,1188,0.76,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7584175084175084
+2025-11-01,1755,1872,0.94,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.9375
+2025-11-01,984,2059,0.48,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.47790189412336087
+2025-11-01,717,839,0.85,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8545887961859356
+2025-11-01,1480,1251,1.18,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.1830535571542766
+2025-11-01,884,1755,0.5,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5037037037037037
+2025-11-01,1407,3002,0.47,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4686875416389074
+2025-11-01,1822,3090,0.59,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5896440129449838
+2025-11-01,2699,2761,0.98,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.977544367982615
+2025-11-01,2551,3441,0.74,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7413542574832898
+2025-11-01,237,507,0.47,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.46745562130177515
+2025-11-01,1559,5412,0.29,"Unidade Local de Saúde de Braga, EPE",Norte,0.2880635624538064
+2025-11-01,10461,10196,1.03,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.025990584542958
+2025-11-01,4047,3263,1.24,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2402696904688937
+2025-11-01,2691,4450,0.6,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6047191011235955
+2025-11-01,3320,4034,0.82,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8230044620723848
+2025-11-01,618,2211,0.28,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.27951153324287653
+2025-11-01,769,2786,0.28,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.2760229720028715
+2025-11-01,5481,6121,0.9,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8954419212546969
+2025-11-01,4158,7853,0.53,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5294791799312365
+2025-11-01,4642,4798,0.97,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,0.9674864526886202
+2025-11-01,11592,15558,0.75,"Unidade Local de Saúde de São João, EPE",Norte,0.7450829155418435
+2025-11-01,2781,2997,0.93,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9279279279279279
+2025-11-01,2390,8557,0.28,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.27930349421526235
+2025-11-01,876,2120,0.41,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.41320754716981134
+2025-11-01,3592,2997,1.2,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.198531865198532
+2025-11-01,754,672,1.12,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1220238095238095
+2025-11-01,2752,6366,0.43,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.43229657555765
+2025-11-01,2371,3662,0.65,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6474604041507374
+2025-11-01,1398,1389,1.01,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0064794816414686
+2025-11-01,1145,1470,0.78,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.7789115646258503
+2025-11-01,549,779,0.7,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.7047496790757382
+2025-11-01,527,1472,0.36,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.3580163043478261
+2025-11-01,794,883,0.9,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.89920724801812
+2025-11-01,1081,1830,0.59,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5907103825136611
+2025-11-01,1534,2422,0.63,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6333608587943848
+2025-11-01,1195,1753,0.68,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6816885339418141
+2025-11-01,764,1263,0.6,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.6049089469517023
+2025-11-01,961,4063,0.24,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.23652473541717942
+2025-12-01,420,2259,0.19,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.18592297476759628
+2025-12-01,1685,2766,0.61,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.6091829356471439
+2025-12-01,3831,4206,0.91,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.9108416547788873
+2025-12-01,4263,5100,0.84,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.8358823529411765
+2025-12-01,981,1273,0.77,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7706205813040062
+2025-12-01,1819,1966,0.93,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.9252288911495422
+2025-12-01,1034,2170,0.48,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.47649769585253454
+2025-12-01,762,897,0.85,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8494983277591973
+2025-12-01,1569,1352,1.16,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.1605029585798816
+2025-12-01,915,1794,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5100334448160535
+2025-12-01,1469,3124,0.47,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4702304737516005
+2025-12-01,1939,3249,0.6,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5967990150815635
+2025-12-01,2883,2940,0.98,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.9806122448979592
+2025-12-01,2663,3672,0.73,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7252178649237473
+2025-12-01,255,539,0.47,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.47309833024118736
+2025-12-01,1624,5816,0.28,"Unidade Local de Saúde de Braga, EPE",Norte,0.2792297111416781
+2025-12-01,11341,10794,1.05,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0506763016490643
+2025-12-01,4313,3463,1.25,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2454519203003176
+2025-12-01,2840,4662,0.61,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6091806091806092
+2025-12-01,3476,4229,0.82,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.8219437219200757
+2025-12-01,642,2321,0.28,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.2766049116760017
+2025-12-01,850,2967,0.29,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.28648466464442196
+2025-12-01,5741,6444,0.89,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8909062693978895
+2025-12-01,4512,8316,0.54,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5425685425685426
+2025-12-01,5109,5056,1.01,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.0104825949367089
+2025-12-01,12719,16714,0.76,"Unidade Local de Saúde de São João, EPE",Norte,0.7609788201507718
+2025-12-01,2964,3183,0.93,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,0.9311969839773798
+2025-12-01,2644,8976,0.29,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.2945632798573975
+2025-12-01,962,2244,0.43,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.428698752228164
+2025-12-01,3871,3181,1.22,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2169129204652624
+2025-12-01,797,703,1.13,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.1337126600284495
+2025-12-01,2943,6765,0.44,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.43503325942350335
+2025-12-01,2567,3987,0.64,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6438424880862804
+2025-12-01,1467,1464,1.0,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0020491803278688
+2025-12-01,1187,1531,0.78,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.775310254735467
+2025-12-01,578,813,0.71,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.7109471094710947
+2025-12-01,532,1561,0.34,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.34080717488789236
+2025-12-01,841,938,0.9,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.896588486140725
+2025-12-01,1155,1931,0.6,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5981356809943035
+2025-12-01,1641,2602,0.63,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6306687163720215
+2025-12-01,1318,1918,0.69,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.6871741397288843
+2025-12-01,793,1315,0.6,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.603041825095057
+2025-12-01,987,4251,0.23,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.23218066337332394
+2026-01-01,16,168,0.1,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.09523809523809523
+2026-01-01,30,140,0.21,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.21428571428571427
+2026-01-01,167,279,0.6,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5985663082437276
+2026-01-01,313,422,0.74,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7417061611374408
+2026-01-01,46,59,0.78,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7796610169491526
+2026-01-01,109,115,0.95,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.9478260869565217
+2026-01-01,80,137,0.58,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.583941605839416
+2026-01-01,61,50,1.22,"Unidade Local de Saúde da Guarda, EPE",Centro,1.22
+2026-01-01,151,78,1.94,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.935897435897436
+2026-01-01,96,154,0.62,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.6233766233766234
+2026-01-01,41,92,0.45,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.44565217391304346
+2026-01-01,117,209,0.56,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5598086124401914
+2026-01-01,213,195,1.09,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0923076923076922
+2026-01-01,254,316,0.8,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.8037974683544303
+2026-01-01,10,19,0.53,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.5263157894736842
+2026-01-01,51,287,0.18,"Unidade Local de Saúde de Braga, EPE",Norte,0.17770034843205576
+2026-01-01,719,760,0.95,"Unidade Local de Saúde de Coimbra, EPE",Centro,0.9460526315789474
+2026-01-01,238,173,1.38,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.3757225433526012
+2026-01-01,172,178,0.97,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.9662921348314607
+2026-01-01,136,210,0.65,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.6476190476190476
+2026-01-01,20,109,0.18,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.1834862385321101
+2026-01-01,1,9,0.11,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.1111111111111111
+2026-01-01,262,337,0.78,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.7774480712166172
+2026-01-01,193,487,0.4,"Unidade Local de Saúde de Santo António, EPE",Norte,0.39630390143737165
+2026-01-01,398,351,1.13,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.1339031339031338
+2026-01-01,993,1343,0.74,"Unidade Local de Saúde de São João, EPE",Norte,0.7393894266567387
+2026-01-01,229,229,1.0,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.0
+2026-01-01,181,521,0.35,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.3474088291746641
+2026-01-01,33,95,0.35,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3473684210526316
+2026-01-01,232,212,1.09,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.0943396226415094
+2026-01-01,20,23,0.87,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.8695652173913043
+2026-01-01,181,478,0.38,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3786610878661088
+2026-01-01,194,315,0.62,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6158730158730159
+2026-01-01,83,79,1.05,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0506329113924051
+2026-01-01,44,72,0.61,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6111111111111112
+2026-01-01,21,20,1.05,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,1.05
+2026-01-01,14,129,0.11,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.10852713178294573
+2026-01-01,37,42,0.88,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.8809523809523809
+2026-01-01,51,88,0.58,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.5795454545454546
+2026-01-01,90,183,0.49,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.4918032786885246
+2026-01-01,129,139,0.93,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.9280575539568345
+2026-01-01,60,85,0.71,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.7058823529411765
+2026-01-01,56,297,0.19,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.18855218855218855
+2026-02-01,30,363,0.08,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.08264462809917356
+2026-02-01,59,254,0.23,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.23228346456692914
+2026-02-01,328,528,0.62,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.6212121212121212
+2026-02-01,646,852,0.76,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7582159624413145
+2026-02-01,123,163,0.75,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.754601226993865
+2026-02-01,204,243,0.84,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.8395061728395061
+2026-02-01,121,297,0.41,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.4074074074074074
+2026-02-01,131,136,0.96,"Unidade Local de Saúde da Guarda, EPE",Centro,0.9632352941176471
+2026-02-01,223,184,1.21,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.2119565217391304
+2026-02-01,167,319,0.52,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5235109717868338
+2026-02-01,116,260,0.45,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4461538461538462
+2026-02-01,219,333,0.66,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.6576576576576577
+2026-02-01,476,453,1.05,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0507726269315674
+2026-02-01,482,652,0.74,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7392638036809815
+2026-02-01,20,45,0.44,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.4444444444444444
+2026-02-01,86,543,0.16,"Unidade Local de Saúde de Braga, EPE",Norte,0.15837937384898712
+2026-02-01,1637,1433,1.14,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.1423586880669923
+2026-02-01,576,390,1.48,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.476923076923077
+2026-02-01,377,541,0.7,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6968576709796673
+2026-02-01,310,432,0.72,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.7175925925925926
+2026-02-01,61,286,0.21,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.21328671328671328
+2026-02-01,2,25,0.08,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.08
+2026-02-01,573,697,0.82,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8220946915351507
+2026-02-01,612,1004,0.61,"Unidade Local de Saúde de Santo António, EPE",Norte,0.6095617529880478
+2026-02-01,742,697,1.06,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.0645624103299856
+2026-02-01,1950,2581,0.76,"Unidade Local de Saúde de São João, EPE",Norte,0.7555211158465711
+2026-02-01,513,475,1.08,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.08
+2026-02-01,372,1155,0.32,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.3220779220779221
+2026-02-01,74,260,0.28,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.2846153846153846
+2026-02-01,384,369,1.04,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.0406504065040652
+2026-02-01,59,63,0.94,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.9365079365079365
+2026-02-01,380,1035,0.37,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3671497584541063
+2026-02-01,366,583,0.63,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.62778730703259
+2026-02-01,193,197,0.98,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,0.9796954314720813
+2026-02-01,110,165,0.67,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6666666666666666
+2026-02-01,47,52,0.9,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.9038461538461539
+2026-02-01,30,246,0.12,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.12195121951219512
+2026-02-01,79,93,0.85,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.8494623655913979
+2026-02-01,147,221,0.67,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.665158371040724
+2026-02-01,306,419,0.73,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.7303102625298329
+2026-02-01,234,269,0.87,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.8698884758364313
+2026-02-01,109,174,0.63,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.6264367816091954
+2026-02-01,127,625,0.2,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.2032
+2026-03-01,64,579,0.11,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.11053540587219343
+2026-03-01,82,383,0.21,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.21409921671018275
+2026-03-01,426,719,0.59,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5924895688456189
+2026-03-01,999,1319,0.76,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7573919636087946
+2026-03-01,186,257,0.72,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7237354085603113
+2026-03-01,261,330,0.79,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.7909090909090909
+2026-03-01,163,417,0.39,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.3908872901678657
+2026-03-01,206,214,0.96,"Unidade Local de Saúde da Guarda, EPE",Centro,0.9626168224299065
+2026-03-01,288,273,1.05,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.054945054945055
+2026-03-01,252,496,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5080645161290323
+2026-03-01,234,542,0.43,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4317343173431734
+2026-03-01,294,493,0.6,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5963488843813387
+2026-03-01,737,667,1.1,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.1049475262368815
+2026-03-01,709,1000,0.71,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.709
+2026-03-01,35,84,0.42,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.4166666666666667
+2026-03-01,140,862,0.16,"Unidade Local de Saúde de Braga, EPE",Norte,0.16241299303944315
+2026-03-01,2361,2199,1.07,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0736698499317872
+2026-03-01,863,623,1.39,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.3852327447833066
+2026-03-01,656,976,0.67,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6721311475409836
+2026-03-01,462,650,0.71,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.7107692307692308
+2026-03-01,85,439,0.19,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.19362186788154898
+2026-03-01,15,75,0.2,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.2
+2026-03-01,954,1080,0.88,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8833333333333333
+2026-03-01,944,1577,0.6,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5986049461001902
+2026-03-01,1181,1090,1.08,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.08348623853211
+2026-03-01,3028,3987,0.76,"Unidade Local de Saúde de São João, EPE",Norte,0.7594682718836218
+2026-03-01,796,759,1.05,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.0487483530961792
+2026-03-01,569,1773,0.32,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.32092498589960516
+2026-03-01,129,445,0.29,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.2898876404494382
+2026-03-01,635,554,1.15,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.1462093862815885
+2026-03-01,100,114,0.88,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.8771929824561403
+2026-03-01,574,1600,0.36,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.35875
+2026-03-01,621,875,0.71,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.7097142857142857
+2026-03-01,334,332,1.01,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.0060240963855422
+2026-03-01,177,256,0.69,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.69140625
+2026-03-01,96,145,0.66,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.6620689655172414
+2026-03-01,46,378,0.12,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.12169312169312169
+2026-03-01,146,169,0.86,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.863905325443787
+2026-03-01,202,289,0.7,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.698961937716263
+2026-03-01,453,647,0.7,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.7001545595054096
+2026-03-01,350,447,0.78,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7829977628635347
+2026-03-01,177,300,0.59,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.59
+2026-03-01,182,1015,0.18,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.1793103448275862
+2026-04-01,89,809,0.11,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.1100123609394314
+2026-04-01,98,488,0.2,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.20081967213114754
+2026-04-01,533,904,0.59,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5896017699115044
+2026-04-01,1360,1819,0.75,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7476635514018691
+2026-04-01,252,336,0.75,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.75
+2026-04-01,337,436,0.77,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.7729357798165137
+2026-04-01,191,521,0.37,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.3666026871401152
+2026-04-01,241,266,0.91,"Unidade Local de Saúde da Guarda, EPE",Centro,0.9060150375939849
+2026-04-01,401,354,1.13,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.1327683615819208
+2026-04-01,325,650,0.5,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5
+2026-04-01,351,850,0.41,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.41294117647058826
+2026-04-01,335,585,0.57,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5726495726495726
+2026-04-01,880,813,1.08,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.082410824108241
+2026-04-01,989,1332,0.74,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7424924924924925
+2026-04-01,61,133,0.46,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.45864661654135336
+2026-04-01,214,1188,0.18,"Unidade Local de Saúde de Braga, EPE",Norte,0.18013468013468015
+2026-04-01,2912,2919,1.0,"Unidade Local de Saúde de Coimbra, EPE",Centro,0.9976019184652278
+2026-04-01,1075,829,1.3,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2967430639324486
+2026-04-01,887,1371,0.65,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6469730123997083
+2026-04-01,545,818,0.67,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.6662591687041565
+2026-04-01,120,486,0.25,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.24691358024691357
+2026-04-01,32,127,0.25,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.25196850393700787
+2026-04-01,1193,1375,0.87,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8676363636363637
+2026-04-01,1258,2198,0.57,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5723384895359418
+2026-04-01,1579,1538,1.03,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.0266579973992198
+2026-04-01,3898,5217,0.75,"Unidade Local de Saúde de São João, EPE",Norte,0.7471727046195131
+2026-04-01,1067,1049,1.02,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.017159199237369
+2026-04-01,797,2344,0.34,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.34001706484641636
+2026-04-01,186,640,0.29,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.290625
+2026-04-01,824,690,1.19,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.1942028985507247
+2026-04-01,126,150,0.84,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.84
+2026-04-01,737,2104,0.35,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3502851711026616
+2026-04-01,798,1166,0.68,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6843910806174958
+2026-04-01,486,432,1.13,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.125
+2026-04-01,224,329,0.68,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6808510638297872
+2026-04-01,134,222,0.6,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.6036036036036037
+2026-04-01,57,489,0.12,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.1165644171779141
+2026-04-01,170,198,0.86,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.8585858585858586
+2026-04-01,285,407,0.7,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.7002457002457002
+2026-04-01,567,839,0.68,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6758045292014303
+2026-04-01,405,527,0.77,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7685009487666035
+2026-04-01,258,411,0.63,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.6277372262773723
+2026-04-01,213,1368,0.16,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.15570175438596492
+2026-05-01,192,1016,0.19,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.1889763779527559
+2026-05-01,110,539,0.2,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.20408163265306123
+2026-05-01,590,1030,0.57,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5728155339805825
+2026-05-01,1776,2277,0.78,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7799736495388669
+2026-05-01,272,385,0.71,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7064935064935065
+2026-05-01,467,569,0.82,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.820738137082601
+2026-05-01,230,627,0.37,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.3668261562998405
+2026-05-01,278,325,0.86,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8553846153846154
+2026-05-01,463,427,1.08,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,1.0843091334894615
+2026-05-01,414,827,0.5,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5006045949214026
+2026-05-01,472,1154,0.41,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.4090121317157712
+2026-05-01,361,666,0.54,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5420420420420421
+2026-05-01,1011,951,1.06,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0630914826498423
+2026-05-01,1264,1674,0.76,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7550776583034647
+2026-05-01,81,179,0.45,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.45251396648044695
+2026-05-01,260,1485,0.18,"Unidade Local de Saúde de Braga, EPE",Norte,0.1750841750841751
+2026-05-01,3567,3678,0.97,"Unidade Local de Saúde de Coimbra, EPE",Centro,0.9698205546492659
+2026-05-01,1301,993,1.31,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.310171198388721
+2026-05-01,1193,1731,0.69,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6891969959560947
+2026-05-01,664,1005,0.66,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.6606965174129353
+2026-05-01,125,527,0.24,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.23719165085388993
+2026-05-01,32,180,0.18,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.17777777777777778
+2026-05-01,1431,1693,0.85,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8452451269935026
+2026-05-01,1538,2777,0.55,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5538350738206698
+2026-05-01,2037,1965,1.04,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.036641221374046
+2026-05-01,4620,6323,0.73,"Unidade Local de Saúde de São João, EPE",Norte,0.7306658231851969
+2026-05-01,1325,1296,1.02,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.0223765432098766
+2026-05-01,998,2956,0.34,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.3376184032476319
+2026-05-01,237,785,0.3,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3019108280254777
+2026-05-01,986,817,1.21,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2068543451652387
+2026-05-01,145,174,0.83,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.8333333333333334
+2026-05-01,849,2499,0.34,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3397358943577431
+2026-05-01,1013,1470,0.69,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6891156462585034
+2026-05-01,598,527,1.13,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.1347248576850095
+2026-05-01,261,397,0.66,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6574307304785895
+2026-05-01,175,293,0.6,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.5972696245733788
+2026-05-01,69,597,0.12,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.11557788944723618
+2026-05-01,206,233,0.88,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.8841201716738197
+2026-05-01,364,537,0.68,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.6778398510242085
+2026-05-01,677,1022,0.66,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.662426614481409
+2026-05-01,486,635,0.77,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.7653543307086614
+2026-05-01,323,511,0.63,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.6320939334637965
+2026-05-01,322,1780,0.18,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.18089887640449437
+2026-06-01,225,1252,0.18,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.17971246006389777
+2026-06-01,125,598,0.21,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.20903010033444816
+2026-06-01,651,1158,0.56,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5621761658031088
+2026-06-01,2127,2659,0.8,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7999247837532907
+2026-06-01,276,399,0.69,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.6917293233082706
+2026-06-01,532,671,0.79,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,0.7928464977645305
+2026-06-01,261,733,0.36,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.35607094133697137
+2026-06-01,301,375,0.8,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8026666666666666
+2026-06-01,497,500,0.99,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,0.994
+2026-06-01,499,973,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.512846865364851
+2026-06-01,612,1436,0.43,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.42618384401114207
+2026-06-01,379,758,0.5,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.5
+2026-06-01,1188,1139,1.04,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0430201931518877
+2026-06-01,1414,1904,0.74,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7426470588235294
+2026-06-01,129,215,0.6,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.6
+2026-06-01,291,1816,0.16,"Unidade Local de Saúde de Braga, EPE",Norte,0.16024229074889867
+2026-06-01,4599,4320,1.06,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0645833333333334
+2026-06-01,1503,1151,1.31,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.3058210251954823
+2026-06-01,1438,2078,0.69,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6920115495668913
+2026-06-01,780,1192,0.65,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.6543624161073825
+2026-06-01,155,605,0.26,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.256198347107438
+2026-06-01,34,228,0.15,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.14912280701754385
+2026-06-01,1617,1931,0.84,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8373899533920248
+2026-06-01,1784,3319,0.54,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5375112985839108
+2026-06-01,2314,2285,1.01,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.012691466083151
+2026-06-01,5319,7154,0.74,"Unidade Local de Saúde de São João, EPE",Norte,0.7435001397819402
+2026-06-01,1534,1502,1.02,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.0213049267643142
+2026-06-01,1188,3423,0.35,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.3470639789658195
+2026-06-01,285,915,0.31,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3114754098360656
+2026-06-01,1105,897,1.23,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2318840579710144
+2026-06-01,171,202,0.85,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.8465346534653465
+2026-06-01,960,2825,0.34,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3398230088495575
+2026-06-01,1153,1729,0.67,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6668594563331406
+2026-06-01,693,610,1.14,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.1360655737704919
+2026-06-01,284,442,0.64,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6425339366515838
+2026-06-01,198,333,0.59,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.5945945945945946
+2026-06-01,533,692,0.77,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.7702312138728323
+2026-06-01,222,261,0.85,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.8505747126436781
+2026-06-01,370,549,0.67,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.6739526411657559
+2026-06-01,828,1185,0.7,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.6987341772151898
+2026-06-01,611,774,0.79,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.789405684754522
+2026-06-01,362,583,0.62,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.6209262435677531
+2026-06-01,353,2050,0.17,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.1721951219512195
+2026-07-01,294,1468,0.2,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.20027247956403268
+2026-07-01,137,637,0.22,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.2150706436420722
+2026-07-01,727,1332,0.55,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5457957957957958
+2026-07-01,2387,3055,0.78,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7813420621931261
+2026-07-01,280,405,0.69,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.691358024691358
+2026-07-01,876,766,1.14,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,1.1436031331592689
+2026-07-01,272,800,0.34,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.34
+2026-07-01,345,439,0.79,"Unidade Local de Saúde da Guarda, EPE",Centro,0.785876993166287
+2026-07-01,555,557,1.0,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,0.9964093357271095
+2026-07-01,584,1145,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5100436681222708
+2026-07-01,730,1773,0.41,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.41173152848279754
+2026-07-01,404,844,0.48,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.4786729857819905
+2026-07-01,1308,1307,1.0,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,1.0007651109410864
+2026-07-01,1460,1946,0.75,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.750256937307297
+2026-07-01,135,239,0.56,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.5648535564853556
+2026-07-01,389,2135,0.18,"Unidade Local de Saúde de Braga, EPE",Norte,0.18220140515222483
+2026-07-01,5498,4999,1.1,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0998199639927986
+2026-07-01,1743,1407,1.24,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2388059701492538
+2026-07-01,1713,2480,0.69,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.6907258064516129
+2026-07-01,911,1367,0.67,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.6664228237015362
+2026-07-01,204,742,0.27,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.2749326145552561
+2026-07-01,43,235,0.18,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.1829787234042553
+2026-07-01,1732,2112,0.82,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.8200757575757576
+2026-07-01,2094,3739,0.56,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5600427921904253
+2026-07-01,2681,2654,1.01,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.0101733232856067
+2026-07-01,6132,8381,0.73,"Unidade Local de Saúde de São João, EPE",Norte,0.7316549337787853
+2026-07-01,1820,1680,1.08,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.0833333333333333
+2026-07-01,1292,3847,0.34,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.3358461138549519
+2026-07-01,357,1051,0.34,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.3396764985727878
+2026-07-01,1236,990,1.25,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2484848484848485
+2026-07-01,196,227,0.86,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,0.8634361233480177
+2026-07-01,1107,3234,0.34,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3423005565862709
+2026-07-01,1301,1938,0.67,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6713106295149639
+2026-07-01,791,706,1.12,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.1203966005665722
+2026-07-01,322,502,0.64,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6414342629482072
+2026-07-01,238,398,0.6,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.5979899497487438
+2026-07-01,552,791,0.7,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.6978508217446271
+2026-07-01,226,267,0.85,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.846441947565543
+2026-07-01,370,549,0.67,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.6739526411657559
+2026-07-01,1006,1401,0.72,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.7180585296216988
+2026-07-01,703,862,0.82,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.8155452436194895
+2026-07-01,409,684,0.6,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.597953216374269
+2026-07-01,466,2433,0.19,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.1915330867242088
+2026-08-01,325,1686,0.19,"Hospital de Cascais, PPP",Lisboa e Vale do Tejo,0.19276393831553973
+2026-08-01,146,663,0.22,"Instituto Português Oncologia  F. Gentil - Centro, E.P.E.",Centro,0.22021116138763197
+2026-08-01,798,1486,0.54,"Instituto Português Oncologia  F. Gentil - Lisboa, E.P.E.",Lisboa e Vale do Tejo,0.5370121130551817
+2026-08-01,2392,3170,0.75,"Instituto Português Oncologia  F. Gentil - Porto, E.P.E.",Norte,0.7545741324921136
+2026-08-01,295,414,0.71,"Unidade Local de Saúde Castelo Branco, EPE",Centro,0.7125603864734299
+2026-08-01,921,833,1.11,"Unidade Local de Saúde da Arrábida, EPE",Lisboa e Vale do Tejo,1.105642256902761
+2026-08-01,286,870,0.33,"Unidade Local de Saúde da Cova da Beira, EPE",Centro,0.32873563218390806
+2026-08-01,412,494,0.83,"Unidade Local de Saúde da Guarda, EPE",Centro,0.8340080971659919
+2026-08-01,575,595,0.97,"Unidade Local de Saúde da Lezíria, EPE",Lisboa e Vale do Tejo,0.9663865546218487
+2026-08-01,645,1271,0.51,"Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE",Norte,0.5074744295830055
+2026-08-01,804,1958,0.41,"Unidade Local de Saúde da Região de Aveiro, EPE",Centro,0.41062308478038817
+2026-08-01,424,931,0.46,"Unidade Local de Saúde da Região de Leiria, EPE",Centro,0.45542427497314714
+2026-08-01,1382,1438,0.96,"Unidade Local de Saúde de Almada-Seixal, EPE",Lisboa e Vale do Tejo,0.96105702364395
+2026-08-01,1471,1954,0.75,"Unidade Local de Saúde de Amadora/Sintra, EPE",Lisboa e Vale do Tejo,0.7528147389969294
+2026-08-01,152,278,0.55,"Unidade Local de Saúde de Barcelos/Esposende, EPE",Norte,0.5467625899280576
+2026-08-01,429,2289,0.19,"Unidade Local de Saúde de Braga, EPE",Norte,0.1874180865006553
+2026-08-01,6056,5556,1.09,"Unidade Local de Saúde de Coimbra, EPE",Centro,1.0899928005759538
+2026-08-01,1891,1518,1.25,"Unidade Local de Saúde de Dão-Lafões, EPE",Centro,1.2457180500658762
+2026-08-01,1978,2795,0.71,"Unidade Local de Saúde de Entre Douro e Vouga, EPE",Norte,0.7076923076923077
+2026-08-01,982,1516,0.65,"Unidade Local de Saúde de Lisboa Ocidental, EPE",Lisboa e Vale do Tejo,0.6477572559366754
+2026-08-01,228,832,0.27,"Unidade Local de Saúde de Loures-Odivelas, EPE",Lisboa e Vale do Tejo,0.27403846153846156
+2026-08-01,43,235,0.18,"Unidade Local de Saúde de Matosinhos, EPE",Norte,0.1829787234042553
+2026-08-01,1807,2193,0.82,"Unidade Local de Saúde de Santa Maria, EPE",Lisboa e Vale do Tejo,0.823985408116735
+2026-08-01,2171,3882,0.56,"Unidade Local de Saúde de Santo António, EPE",Norte,0.5592478104070067
+2026-08-01,2947,2899,1.02,"Unidade Local de Saúde de São José, EPE",Lisboa e Vale do Tejo,1.0165574335977923
+2026-08-01,6821,9292,0.73,"Unidade Local de Saúde de São João, EPE",Norte,0.7340723202755058
+2026-08-01,2044,1882,1.09,"Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE",Norte,1.0860786397449522
+2026-08-01,1333,4154,0.32,"Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE",Norte,0.3208955223880597
+2026-08-01,420,1125,0.37,"Unidade Local de Saúde do Alentejo Central, EPE",Alentejo,0.37333333333333335
+2026-08-01,1322,1055,1.25,"Unidade Local de Saúde do Algarve, EPE",Algarve,1.2530805687203792
+2026-08-01,258,253,1.02,"Unidade Local de Saúde do Alto Alentejo, EPE",Alentejo,1.0197628458498025
+2026-08-01,1224,3596,0.34,"Unidade Local de Saúde do Alto Ave, EPE",Norte,0.3403781979977753
+2026-08-01,1368,1985,0.69,"Unidade Local de Saúde do Alto Minho, EPE",Norte,0.6891687657430731
+2026-08-01,883,781,1.13,"Unidade Local de Saúde do Arco Ribeirinho, EPE",Lisboa e Vale do Tejo,1.1306017925736236
+2026-08-01,339,535,0.63,"Unidade Local de Saúde do Baixo Alentejo, EPE",Alentejo,0.6336448598130842
+2026-08-01,259,421,0.62,"Unidade Local de Saúde do Baixo Mondego, EPE",Centro,0.6152019002375297
+2026-08-01,564,888,0.64,"Unidade Local de Saúde do Estuário do Tejo, EPE",Lisboa e Vale do Tejo,0.6351351351351351
+2026-08-01,243,287,0.85,"Unidade Local de Saúde do Litoral Alentejano, EPE",Alentejo,0.8466898954703833
+2026-08-01,370,549,0.67,"Unidade Local de Saúde do Médio Ave, EPE",Norte,0.6739526411657559
+2026-08-01,1103,1553,0.71,"Unidade Local de Saúde do Médio Tejo, EPE",Lisboa e Vale do Tejo,0.7102382485511912
+2026-08-01,789,1000,0.79,"Unidade Local de Saúde do Nordeste, EPE",Norte,0.789
+2026-08-01,451,768,0.59,"Unidade Local de Saúde do Oeste, EPE",Lisboa e Vale do Tejo,0.5872395833333334
+2026-08-01,536,2759,0.19,"Unidade Local de Saúde do Tâmega e Sousa, EPE",Norte,0.19427328742297933
