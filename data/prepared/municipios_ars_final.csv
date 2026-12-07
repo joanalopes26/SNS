@@ -1,0 +1,279 @@
+cod_str,concelho,codigo_distrito,indice_envelhecimento,ars
+0101,Águeda,01,213.43,ARS Centro
+0102,Albergaria-a-Velha,01,177.56,ARS Centro
+0103,Anadia,01,273.96,ARS Centro
+0104,Arouca,01,188.15,ARS Norte
+0105,Aveiro,01,162.16,ARS Centro
+0106,Castelo de Paiva,01,177.75,ARS Norte
+0107,Espinho,01,265.88,ARS Norte
+0108,Estarreja,01,194.05,ARS Centro
+0109,Santa Maria da Feira,01,166.77,ARS Norte
+0110,Ílhavo,01,160.03,ARS Centro
+0111,Mealhada,01,226.38,ARS Centro
+0112,Murtosa,01,184.11,ARS Centro
+0113,Oliveira de Azeméis,01,198.84,ARS Norte
+0114,Oliveira do Bairro,01,169.14,ARS Centro
+0115,Ovar,01,173.22,ARS Centro
+0116,São João da Madeira,01,183.06,ARS Norte
+0117,Sever do Vouga,01,289.95,ARS Centro
+0118,Vagos,01,180.24,ARS Centro
+0119,Vale de Cambra,01,264.52,ARS Norte
+0201,Aljustrel,02,239.94,ARS Alentejo
+0202,Almodôvar,02,299.59,ARS Alentejo
+0203,Alvito,02,233.79,ARS Alentejo
+0204,Barrancos,02,224.43,ARS Alentejo
+0205,Beja,02,166.53,ARS Alentejo
+0206,Castro Verde,02,222.57,ARS Alentejo
+0207,Cuba,02,202.43,ARS Alentejo
+0208,Ferreira do Alentejo,02,247.29,ARS Alentejo
+0209,Mértola,02,418.32,ARS Alentejo
+0210,Moura,02,177.0,ARS Alentejo
+0211,Odemira,02,226.36,ARS Alentejo
+0212,Ourique,02,342.59,ARS Alentejo
+0213,Serpa,02,244.96,ARS Alentejo
+0214,Vidigueira,02,217.8,ARS Alentejo
+0301,Amares,03,166.17,ARS Norte
+0302,Barcelos,03,156.41,ARS Norte
+0303,Braga,03,131.47,ARS Norte
+0304,Cabeceiras de Basto,03,183.83,ARS Norte
+0305,Celorico de Basto,03,200.52,ARS Norte
+0306,Esposende,03,147.42,ARS Norte
+0307,Fafe,03,196.83,ARS Norte
+0308,Guimarães,03,159.95,ARS Norte
+0309,Póvoa de Lanhoso,03,183.38,ARS Norte
+0310,Terras de Bouro,03,286.67,ARS Norte
+0311,Vieira do Minho,03,306.69,ARS Norte
+0312,Vila Nova de Famalicão,03,153.63,ARS Norte
+0313,Vila Verde,03,165.44,ARS Norte
+0314,Vizela,03,136.43,ARS Norte
+0401,Alfândega da Fé,04,464.02,ARS Norte
+0402,Bragança,04,260.36,ARS Norte
+0403,Carrazeda de Ansiães,04,417.55,ARS Norte
+0404,Freixo de Espada à Cinta,04,372.67,ARS Norte
+0405,Macedo de Cavaleiros,04,384.21,ARS Norte
+0406,Miranda do Douro,04,447.24,ARS Norte
+0407,Mirandela,04,318.16,ARS Norte
+0408,Mogadouro,04,471.06,ARS Norte
+0409,Torre de Moncorvo,04,513.31,ARS Norte
+0410,Vila Flor,04,400.0,ARS Norte
+0411,Vimioso,04,614.53,ARS Norte
+0412,Vinhais,04,692.77,ARS Norte
+0501,Belmonte,05,303.96,ARS Centro
+0502,Castelo Branco,05,249.61,ARS Centro
+0503,Covilhã,05,286.78,ARS Centro
+0504,Fundão,05,321.54,ARS Centro
+0505,Idanha-a-Nova,05,493.38,ARS Centro
+0506,Oleiros,05,779.79,ARS Centro
+0507,Penamacor,05,659.81,ARS Centro
+0508,Proença-a-Nova,05,464.64,ARS Centro
+0509,Sertã,05,290.03,ARS Centro
+0510,Vila de Rei,05,452.7,ARS Centro
+0511,Vila Velha de Ródão,05,517.59,ARS Centro
+0601,Arganil,06,330.22,ARS Centro
+0602,Cantanhede,06,267.68,ARS Centro
+0603,Coimbra,06,215.1,ARS Centro
+0604,Condeixa-a-Nova,06,167.02,ARS Centro
+0605,Figueira da Foz,06,252.97,ARS Centro
+0606,Góis,06,455.06,ARS Centro
+0607,Lousã,06,172.26,ARS Centro
+0608,Mira,06,266.74,ARS Centro
+0609,Miranda do Corvo,06,250.93,ARS Centro
+0610,Montemor-o-Velho,06,212.77,ARS Centro
+0611,Oliveira do Hospital,06,260.55,ARS Centro
+0612,Pampilhosa da Serra,06,693.33,ARS Centro
+0613,Penacova,06,345.57,ARS Centro
+0614,Penela,06,306.16,ARS Centro
+0615,Soure,06,328.11,ARS Centro
+0616,Tábua,06,267.34,ARS Centro
+0617,Vila Nova de Poiares,06,232.45,ARS Centro
+0701,Alandroal,07,315.29,ARS Alentejo
+0702,Arraiolos,07,258.56,ARS Alentejo
+0703,Borba,07,248.8,ARS Alentejo
+0704,Estremoz,07,254.35,ARS Alentejo
+0705,Évora,07,178.27,ARS Alentejo
+0706,Montemor-o-Novo,07,262.87,ARS Alentejo
+0707,Mora,07,435.6,ARS Alentejo
+0708,Mourão,07,204.98,ARS Alentejo
+0709,Portel,07,248.8,ARS Alentejo
+0710,Redondo,07,244.92,ARS Alentejo
+0711,Reguengos de Monsaraz,07,216.21,ARS Alentejo
+0712,Vendas Novas,07,243.05,ARS Alentejo
+0713,Viana do Alentejo,07,203.22,ARS Alentejo
+0714,Vila Viçosa,07,240.84,ARS Alentejo
+0801,Albufeira,08,131.4,ARS Algarve
+0802,Alcoutim,08,758.86,ARS Algarve
+0803,Aljezur,08,210.08,ARS Algarve
+0804,Castro Marim,08,296.88,ARS Algarve
+0805,Faro,08,161.38,ARS Algarve
+0806,Lagoa,08,172.45,ARS Algarve
+0807,Lagos,08,192.9,ARS Algarve
+0808,Loulé,08,173.01,ARS Algarve
+0809,Monchique,08,334.36,ARS Algarve
+0810,Olhão,08,160.31,ARS Algarve
+0811,Portimão,08,156.78,ARS Algarve
+0812,São Brás de Alportel,08,194.68,ARS Algarve
+0813,Silves,08,184.77,ARS Algarve
+0814,Tavira,08,252.08,ARS Algarve
+0815,Vila do Bispo,08,216.46,ARS Algarve
+0816,Vila Real de Santo António,08,195.12,ARS Algarve
+0901,Aguiar da Beira,09,462.53,ARS Centro
+0902,Almeida,09,721.67,ARS Centro
+0903,Celorico da Beira,09,373.34,ARS Centro
+0904,Figueira de Castelo Rodrigo,09,385.04,ARS Centro
+0905,Fornos de Algodres,09,399.5,ARS Centro
+0906,Gouveia,09,417.62,ARS Centro
+0907,Guarda,09,225.9,ARS Centro
+0908,Manteigas,09,514.02,ARS Centro
+0909,Mêda,09,452.16,ARS Centro
+0910,Pinhel,09,495.09,ARS Centro
+0911,Sabugal,09,625.52,ARS Centro
+0912,Seia,09,361.1,ARS Centro
+0913,Trancoso,09,407.8,ARS Centro
+0914,Vila Nova de Foz Côa,09,407.39,ARS Centro
+1001,Alcobaça,10,221.67,ARS Lisboa e Vale do Tejo
+1002,Alvaiázere,10,415.83,ARS Centro
+1003,Ansião,10,321.38,ARS Centro
+1004,Batalha,10,163.16,ARS Centro
+1005,Bombarral,10,222.54,ARS Lisboa e Vale do Tejo
+1006,Caldas da Rainha,10,212.31,ARS Lisboa e Vale do Tejo
+1007,Castanheira de Pêra,10,506.5,ARS Centro
+1008,Figueiró dos Vinhos,10,380.74,ARS Centro
+1009,Leiria,10,168.67,ARS Centro
+1010,Marinha Grande,10,180.0,ARS Centro
+1011,Nazaré,10,209.23,ARS Lisboa e Vale do Tejo
+1012,Óbidos,10,217.31,ARS Lisboa e Vale do Tejo
+1013,Pedrógão Grande,10,447.58,ARS Centro
+1014,Peniche,10,195.46,ARS Lisboa e Vale do Tejo
+1015,Pombal,10,249.4,ARS Centro
+1016,Porto de Mós,10,201.46,ARS Centro
+1101,Alenquer,11,134.89,ARS Lisboa e Vale do Tejo
+1102,Arruda dos Vinhos,11,118.36,ARS Lisboa e Vale do Tejo
+1103,Azambuja,11,180.19,ARS Lisboa e Vale do Tejo
+1104,Cadaval,11,262.48,ARS Lisboa e Vale do Tejo
+1105,Cascais,11,156.14,ARS Lisboa e Vale do Tejo
+1106,Lisboa,11,179.4,ARS Lisboa e Vale do Tejo
+1107,Loures,11,149.57,ARS Lisboa e Vale do Tejo
+1108,Lourinhã,11,189.7,ARS Lisboa e Vale do Tejo
+1109,Mafra,11,108.45,ARS Lisboa e Vale do Tejo
+1110,Oeiras,11,169.63,ARS Lisboa e Vale do Tejo
+1111,Sintra,11,121.06,ARS Lisboa e Vale do Tejo
+1112,Sobral de Monte Agraço,11,136.16,ARS Lisboa e Vale do Tejo
+1113,Torres Vedras,11,172.05,ARS Lisboa e Vale do Tejo
+1114,Vila Franca de Xira,11,121.53,ARS Lisboa e Vale do Tejo
+1115,Amadora,11,156.41,ARS Lisboa e Vale do Tejo
+1116,Odivelas,11,138.4,ARS Lisboa e Vale do Tejo
+1201,Alter do Chão,12,323.81,ARS Alentejo
+1202,Arronches,12,294.97,ARS Alentejo
+1203,Avis,12,292.06,ARS Alentejo
+1204,Campo Maior,12,163.03,ARS Alentejo
+1205,Castelo de Vide,12,376.95,ARS Alentejo
+1206,Crato,12,447.57,ARS Alentejo
+1207,Elvas,12,174.76,ARS Alentejo
+1208,Fronteira,12,321.14,ARS Alentejo
+1209,Gavião,12,538.87,ARS Alentejo
+1210,Marvão,12,372.92,ARS Alentejo
+1211,Monforte,12,207.97,ARS Alentejo
+1212,Nisa,12,532.97,ARS Alentejo
+1213,Ponte de Sor,12,259.78,ARS Alentejo
+1214,Portalegre,12,224.22,ARS Alentejo
+1215,Sousel,12,296.91,ARS Alentejo
+1301,Amarante,13,187.62,ARS Norte
+1302,Baião,13,206.67,ARS Norte
+1303,Felgueiras,13,142.02,ARS Norte
+1304,Gondomar,13,171.5,ARS Norte
+1305,Lousada,13,110.36,ARS Norte
+1306,Maia,13,141.42,ARS Norte
+1307,Marco de Canaveses,13,140.08,ARS Norte
+1308,Matosinhos,13,182.59,ARS Norte
+1309,Paços de Ferreira,13,121.09,ARS Norte
+1310,Paredes,13,117.95,ARS Norte
+1311,Penafiel,13,132.46,ARS Norte
+1312,Porto,13,227.77,ARS Norte
+1313,Póvoa de Varzim,13,155.06,ARS Norte
+1314,Santo Tirso,13,226.93,ARS Norte
+1315,Valongo,13,144.4,ARS Norte
+1316,Vila do Conde,13,147.8,ARS Norte
+1317,Vila Nova de Gaia,13,167.07,ARS Norte
+1318,Trofa,13,159.36,ARS Norte
+1401,Abrantes,14,304.13,ARS Lisboa e Vale do Tejo
+1402,Alcanena,14,237.42,ARS Lisboa e Vale do Tejo
+1403,Almeirim,14,193.69,ARS Lisboa e Vale do Tejo
+1404,Alpiarça,14,240.35,ARS Lisboa e Vale do Tejo
+1405,Benavente,14,129.01,ARS Lisboa e Vale do Tejo
+1406,Cartaxo,14,200.82,ARS Lisboa e Vale do Tejo
+1407,Chamusca,14,291.86,ARS Lisboa e Vale do Tejo
+1408,Constância,14,210.21,ARS Lisboa e Vale do Tejo
+1409,Coruche,14,309.96,ARS Lisboa e Vale do Tejo
+1410,Entroncamento,14,142.63,ARS Lisboa e Vale do Tejo
+1411,Ferreira do Zêzere,14,298.36,ARS Lisboa e Vale do Tejo
+1412,Golegã,14,260.36,ARS Lisboa e Vale do Tejo
+1413,Mação,14,548.68,ARS Lisboa e Vale do Tejo
+1414,Rio Maior,14,179.51,ARS Lisboa e Vale do Tejo
+1415,Salvaterra de Magos,14,215.84,ARS Lisboa e Vale do Tejo
+1416,Santarém,14,204.71,ARS Lisboa e Vale do Tejo
+1417,Sardoal,14,371.9,ARS Lisboa e Vale do Tejo
+1418,Tomar,14,293.83,ARS Lisboa e Vale do Tejo
+1419,Torres Novas,14,233.57,ARS Lisboa e Vale do Tejo
+1420,Vila Nova da Barquinha,14,214.03,ARS Lisboa e Vale do Tejo
+1421,Ourém,14,222.09,ARS Lisboa e Vale do Tejo
+1501,Alcácer do Sal,15,280.15,ARS Alentejo
+1502,Alcochete,15,108.78,ARS Lisboa e Vale do Tejo
+1503,Almada,15,174.18,ARS Lisboa e Vale do Tejo
+1504,Barreiro,15,193.98,ARS Lisboa e Vale do Tejo
+1505,Grândola,15,226.8,ARS Alentejo
+1506,Moita,15,147.97,ARS Lisboa e Vale do Tejo
+1507,Montijo,15,115.89,ARS Lisboa e Vale do Tejo
+1508,Palmela,15,145.73,ARS Lisboa e Vale do Tejo
+1509,Santiago do Cacém,15,236.58,ARS Alentejo
+1510,Seixal,15,146.31,ARS Lisboa e Vale do Tejo
+1511,Sesimbra,15,136.49,ARS Lisboa e Vale do Tejo
+1512,Setúbal,15,162.67,ARS Lisboa e Vale do Tejo
+1513,Sines,15,159.09,ARS Alentejo
+1601,Arcos de Valdevez,16,387.83,ARS Norte
+1602,Caminha,16,269.73,ARS Norte
+1603,Melgaço,16,572.15,ARS Norte
+1604,Monção,16,353.73,ARS Norte
+1605,Paredes de Coura,16,280.08,ARS Norte
+1606,Ponte da Barca,16,290.92,ARS Norte
+1607,Ponte de Lima,16,205.83,ARS Norte
+1608,Valença,16,221.72,ARS Norte
+1609,Viana do Castelo,16,210.36,ARS Norte
+1610,Vila Nova de Cerveira,16,229.5,ARS Norte
+1701,Alijó,17,360.92,ARS Norte
+1702,Boticas,17,435.45,ARS Norte
+1703,Chaves,17,323.55,ARS Norte
+1704,Mesão Frio,17,313.8,ARS Norte
+1705,Mondim de Basto,17,275.0,ARS Norte
+1706,Montalegre,17,535.91,ARS Norte
+1707,Murça,17,418.79,ARS Norte
+1708,Peso da Régua,17,248.71,ARS Norte
+1709,Ribeira de Pena,17,300.33,ARS Norte
+1710,Sabrosa,17,331.5,ARS Norte
+1711,Santa Marta de Penaguião,17,358.46,ARS Norte
+1712,Valpaços,17,495.75,ARS Norte
+1713,Vila Pouca de Aguiar,17,400.2,ARS Norte
+1714,Vila Real,17,195.33,ARS Norte
+1801,Armamar,18,319.38,ARS Norte
+1802,Carregal do Sal,18,284.78,ARS Centro
+1803,Castro Daire,18,333.96,ARS Centro
+1804,Cinfães,18,223.33,ARS Norte
+1805,Lamego,18,249.45,ARS Norte
+1806,Mangualde,18,266.49,ARS Centro
+1807,Moimenta da Beira,18,259.42,ARS Norte
+1808,Mortágua,18,369.93,ARS Centro
+1809,Nelas,18,264.19,ARS Centro
+1810,Oliveira de Frades,18,203.79,ARS Centro
+1811,Penalva do Castelo,18,341.73,ARS Centro
+1812,Penedono,18,406.9,ARS Norte
+1813,Resende,18,230.36,ARS Norte
+1814,Santa Comba Dão,18,295.89,ARS Centro
+1815,São João da Pesqueira,18,265.87,ARS Norte
+1816,São Pedro do Sul,18,333.58,ARS Centro
+1817,Sátão,18,279.82,ARS Centro
+1818,Sernancelhe,18,347.24,ARS Norte
+1819,Tabuaço,18,347.28,ARS Norte
+1820,Tarouca,18,197.27,ARS Norte
+1821,Tondela,18,318.72,ARS Centro
+1822,Vila Nova de Paiva,18,327.62,ARS Centro
+1823,Viseu,18,180.27,ARS Centro
+1824,Vouzela,18,315.24,ARS Centro
