@@ -124,7 +124,9 @@ st.markdown("""
 
     /* Hide default streamlit padding */
     .block-container { padding-top: 1.5rem; }
-    div[data-testid="stMetric"] { background: white; border: 1px solid #E5E7EB; border-radius: 12px; padding: 12px; }
+    div[data-testid="stMetric"] { background: #F5F3FF; color: #1E1B4B; border: 1px solid #A78BFA; border-radius: 12px; padding: 12px; }
+    div[data-testid="stMetric"] * { color: #1E1B4B !important; }
+    div[data-testid="stMetricLabel"] { white-space: normal; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -205,10 +207,13 @@ with direita:
 st.subheader("Atendimentos por tipo de urgência e região")
 urgencias_vista = urgencias if regiao == "Todas" else urgencias[urgencias["regiao_norm"].eq(regiao)]
 tipos = {coluna: nome for coluna, nome in TIPOS_URGENCIA.items() if tipo in ("Todos", nome)}
-st.plotly_chart(grafico_bimestres(urgencias_vista, tipos), width="stretch")
+parciais = st.checkbox("Mostrar totais parciais (consultar cobertura no cursor)", value=False)
+st.plotly_chart(grafico_bimestres(urgencias_vista, tipos, permitir_parciais=parciais), width="stretch")
 st.caption("Cada coluna começa no primeiro mês do bimestre. Uma célula fica vazia se faltar "
            "alguma instituição da região em qualquer dos dois meses para esse tipo. "
-           "A ausência de dados, sobretudo na Psiquiatria, não significa zero atendimentos.")
+           "Com totais parciais ativos, somam-se apenas os valores disponíveis dos dois meses, "
+           "indicando a cobertura no cursor. S/d significa sem dados suficientes; não significa zero. "
+           "A fonte não distingue sempre falta de reporte de serviço não prestado.")
 
 st.header("1B · Envelhecimento e tempos de espera")
 st.caption("Censos 2021 e espera de dezembro de 2025 a novembro de 2026. Cada ponto representa "

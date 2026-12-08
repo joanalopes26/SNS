@@ -57,6 +57,9 @@ class Transformacoes(unittest.TestCase):
         self.assertTrue(pd.isna(fluxo.loc["2025-10-01", "total_urgencias"]))
         figura = grafico_bimestres(df, {"urgencias_geral": "Geral"})
         self.assertTrue(np.isnan(figura.data[0].z[0, 0]))
+        parcial = grafico_bimestres(df, {"urgencias_geral": "Geral"}, permitir_parciais=True)
+        self.assertEqual(parcial.data[0].z[0, 0], 45)
+        self.assertEqual(parcial.data[0].customdata[0, 0], 75)
         df.loc[3, "urgencias_geral"] = 25
         figura = grafico_bimestres(df, {"urgencias_geral": "Geral"})
         self.assertEqual(figura.data[0].z[0, 0], 70)
@@ -81,6 +84,9 @@ class Dashboard(unittest.TestCase):
         app = AppTest.from_file(str(RAIZ / "app.py")).run(timeout=60)
         self.assertEqual(list(app.exception), [])
         self.assertEqual(len(app.get("plotly_chart")), 9)
+        app.checkbox[0].set_value(True).run()
+        self.assertEqual(list(app.exception), [])
+        app.checkbox[0].set_value(False).run()
         metricas = [m.value for m in app.metric]
         # Todas as regiões, incluindo a demografia sem dados do Algarve.
         for regiao in app.selectbox[0].options:

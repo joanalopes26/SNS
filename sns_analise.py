@@ -82,7 +82,7 @@ def grafico_fluxos(fluxos):
                              height=440)
 
 
-def grafico_bimestres(urgencias, tipos):
+def grafico_bimestres(urgencias, tipos, *, permitir_parciais=False):
     meses = MESES_FLUXOS[::2]
     regioes = [regiao for regiao in REGIOES if regiao in urgencias["regiao_norm"].unique()]
     dados = urgencias.assign(bimestre=urgencias["data_parsed"].dt.month.map(
@@ -93,18 +93,35 @@ def grafico_bimestres(urgencias, tipos):
     esperadas = dados.groupby("regiao_norm")["instituicao"].nunique()
     contagens = agrupados[list(tipos)].count()
     completas = contagens.eq(contagens.index.get_level_values("regiao_norm").map(esperadas), axis=0)
-    mensais = agrupados[list(tipos)].sum(min_count=1).where(completas)
+    mensais = agrupados[list(tipos)].sum(min_count=1)
+    if not permitir_parciais:
+        mensais = mensais.where(completas)
+    cobertura = contagens.groupby(level=["regiao_norm", "bimestre"]).sum()
+    denominador = cobertura.index.get_level_values("regiao_norm").map(esperadas) * 2
+    cobertura = cobertura.div(denominador, axis=0).mul(100)
     grupos = mensais.groupby(level=["regiao_norm", "bimestre"])
     totais = grupos.sum(min_count=2)
     maximo = totais.max().max()
     colunas = min(2, len(tipos))
     fig = make_subplots(rows=(len(tipos) + 1) // 2, cols=colunas,
-                        subplot_titles=list(tipos.values()))
+                        subplot_titles=list(tipos.values()), horizontal_spacing=0.07,
+                        vertical_spacing=0.25 if len(tipos) > 2 else 0.1)
     for i, tipo in enumerate(tipos):
         matriz = totais[tipo].unstack().reindex(index=regioes, columns=meses)
+        cobertura_matriz = cobertura[tipo].unstack().reindex(index=regioes, columns=meses)
         fig.add_trace(go.Heatmap(z=matriz.to_numpy(dtype=float), y=matriz.index,
                                  x=meses.strftime("%Y-%m"), coloraxis="coloraxis",
+                                 customdata=cobertura_matriz.to_numpy(dtype=float),
+                                 text=np.where(matriz.isna(), "s/d", ""), texttemplate="%{text}",
+                                 textfont=dict(color="#64748B", size=12),
+                                 hovertemplate="%{y} · %{x}<br>Atendimentos: %{z:,.0f}"
+                                               "<br>Cobertura instituição–mês: %{customdata:.1f}%<extra></extra>",
                                  hoverongaps=False), row=i // colunas + 1, col=i % colunas + 1)
+        fig.update_xaxes(type="category", tickmode="array", tickvals=meses.strftime("%Y-%m"),
+                         ticktext=[f"{m:%m/%y}–{m + pd.offsets.MonthBegin():%m/%y}" for m in meses],
+                         tickangle=-35, row=i // colunas + 1, col=i % colunas + 1)
+        if i % colunas:
+            fig.update_yaxes(showticklabels=False, row=i // colunas + 1, col=i % colunas + 1)
     return fig.update_layout(template="plotly_white", height=310 if len(tipos) <= 2 else 540,
                              coloraxis=dict(colorscale="Purples", cmin=0,
                                             cmax=maximo if pd.notna(maximo) and maximo > 0 else 1,
@@ -128,13 +145,17 @@ def mapa_regional(dados, valor, rotulo, *, hover=None):
                          lon=dados["regiao_norm"].map({r: p[1] for r, p in COORDENADAS.items()}))
     kwargs = dict(lat="lat", lon="lon", color=valor, hover_name="regiao_norm",
                   hover_data={"lat": False, "lon": False, "regiao_norm": False, **(hover or {})},
-                  color_continuous_scale="Purples", zoom=5.1, center={"lat": 39.5, "lon": -8},
+                  color_continuous_scale=["#A15BD4", "#6B21A8", "#3B0764"],
+                  zoom=5.1, center={"lat": 39.5, "lon": -8},
                   labels={valor: rotulo, "indice_envelhecimento_medio": "Índice médio"})
     if hasattr(px, "scatter_map"):
         fig = px.scatter_map(dados, map_style="carto-positron", **kwargs)
     else:
         fig = px.scatter_mapbox(dados, mapbox_style="carto-positron", **kwargs)
-    return fig.update_traces(marker_size=16).update_layout(height=440, margin=dict(t=10, b=0))
+    return fig.update_traces(marker_size=20, marker_opacity=1).update_layout(
+        height=440, margin=dict(t=10, b=70, l=0, r=0),
+        coloraxis_colorbar=dict(orientation="h", x=0.5, xanchor="center", y=-0.08,
+                               len=0.9, thickness=12))
 
 
 def demora_agregada(dados, grupos):
