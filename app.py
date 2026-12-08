@@ -161,7 +161,13 @@ with st.sidebar:
     tipo = st.selectbox("Tipo de urgência", ["Todos", *TIPOS_URGENCIA.values()])
     disponiveis = cirurgia if regiao == "Todas" else cirurgia[cirurgia["regiao_norm"].eq(regiao)]
     instituicao = st.selectbox("Instituição (cirurgia)", ["Todas", *sorted(disponiveis["instituicao"].unique())])
+    meses = sorted(cirurgia.loc[cirurgia["data_parsed"].dt.year.eq(2026), "data_parsed"].unique())
+    mes_cirurgia = st.selectbox("Acumulado cirúrgico até", meses, index=len(meses) - 1,
+                               format_func=lambda data: pd.Timestamp(data).strftime("%Y-%m"))
+    mes_cirurgia = pd.Timestamp(mes_cirurgia)
     st.caption("Fontes: Portal da Transparência do SNS e INE, Censos 2021.")
+    st.caption("Região: painéis regionais. Tipo: heatmap. Instituição e mês: cirurgia. "
+               "Os indicadores do topo e a comparação de fluxos são nacionais e fixos.")
 
 st.markdown('<p class="main-header">Visualização de Dados 2026/2027 · SNS</p>', unsafe_allow_html=True)
 st.title("Assimetrias regionais na capacidade de resposta do SNS")
@@ -200,8 +206,9 @@ st.subheader("Atendimentos por tipo de urgência e região")
 urgencias_vista = urgencias if regiao == "Todas" else urgencias[urgencias["regiao_norm"].eq(regiao)]
 tipos = {coluna: nome for coluna, nome in TIPOS_URGENCIA.items() if tipo in ("Todos", nome)}
 st.plotly_chart(grafico_bimestres(urgencias_vista, tipos), width="stretch")
-st.caption("Cada coluna começa no primeiro mês do bimestre. Um bimestre fica vazio se faltar "
-           "um mês inteiro para o tipo e a região. A cobertura por instituição varia, sobretudo na Psiquiatria.")
+st.caption("Cada coluna começa no primeiro mês do bimestre. Uma célula fica vazia se faltar "
+           "alguma instituição da região em qualquer dos dois meses para esse tipo. "
+           "A ausência de dados, sobretudo na Psiquiatria, não significa zero atendimentos.")
 
 st.header("1B · Envelhecimento e tempos de espera")
 st.caption("Censos 2021 e espera de dezembro de 2025 a novembro de 2026. Cada ponto representa "
@@ -223,13 +230,14 @@ st.caption(f"No conjunto das quatro regiões, Pearson = {pearson_demografia:.2f}
            f"{spearman_demografia:.2f}. As médias municipais e diárias têm pesos iguais.")
 
 st.header("2 · Demora pré-operatória")
-st.caption("A linha compara acumulados de janeiro a agosto em 2025 e 2026. O mapa e os gráficos "
-           "por instituição usam janeiro a agosto de 2026. A demora é o total de dias antes "
+st.caption(f"A linha compara acumulados de janeiro até ao mês {mes_cirurgia.month} em 2025 e 2026. "
+           f"O mapa e os gráficos por instituição usam janeiro a {mes_cirurgia:%Y-%m}. "
+           "A demora é o total de dias antes "
            "da cirurgia em internamento dividido pelos episódios elegíveis.")
 cirurgia_vista = disponiveis if instituicao == "Todas" else disponiveis[disponiveis["instituicao"].eq(instituicao)]
-agosto = cirurgia_vista[cirurgia_vista["data_parsed"].eq(MES_CIRURGIA)]
+agosto = cirurgia_vista[cirurgia_vista["data_parsed"].eq(mes_cirurgia)]
 esquerda, direita = st.columns(2)
-esquerda.plotly_chart(evolucao_cirurgia(cirurgia_vista), width="stretch")
+esquerda.plotly_chart(evolucao_cirurgia(cirurgia_vista, mes_cirurgia.month), width="stretch")
 demora_regional = demora_agregada(agosto, "regiao_norm").dropna(subset=["demora_media"])
 if demora_regional.empty:
     direita.info("Sem episódios elegíveis no período selecionado.")
@@ -246,3 +254,43 @@ else:
         associacao = hospitais["n_episodios"].corr(hospitais["demora_media"])
         st.caption(f"Cada ponto representa uma instituição. Pearson = {associacao:.2f} "
                    f"entre volume e demora, em {len(hospitais)} instituições.")
+    st.subheader("Instituições com maiores e menores demoras")
+    ordem = st.radio("Ordenar instituições", ["Maiores demoras", "Menores demoras"], horizontal=True)
+    ranking = hospitais.sort_values(["demora_media", "instituicao"],
+                                    ascending=[ordem == "Menores demoras", True]).head(5)
+    st.dataframe(ranking.rename(columns={"instituicao": "Instituição", **rotulos}),
+                 hide_index=True, width="stretch")
+    st.caption("Cada instituição tem o mesmo peso no boxplot. Os valores regionais do mapa "
+               "usam o total de dias dividido pelo total de episódios, ponderando pelo volume.")
+
+st.header("Principais conclusões")
+st.caption("Fluxos e demografia: âmbito completo das respetivas análises. Cirurgia: filtros selecionados.")
+if len(comparacao) >= 3 and medidas.nunique().min() > 1:
+    st.markdown(f"- **Fluxos:** Pearson = {pearson:.3f}, em {len(comparacao)} meses. "
+                "A associação entre transferências e atendimentos não permite seguir os mesmos doentes "
+                "nem demonstrar causalidade; um ciclo anual não confirma sazonalidade.")
+st.markdown(f"- **Demografia:** Pearson = {pearson_demografia:.3f}, em {len(demografia)} regiões. "
+            "Esta comparação não sustenta uma associação positiva entre envelhecimento e espera. "
+            "O Algarve fica excluído por cobertura insuficiente; as médias não são ponderadas "
+            "pela população ou pelo número de doentes.")
+if not demora_regional.empty:
+    maior = demora_regional.loc[demora_regional["demora_media"].idxmax()]
+    menor = demora_regional.loc[demora_regional["demora_media"].idxmin()]
+    st.markdown(f"- **Cirurgia até {mes_cirurgia:%Y-%m}:** maior demora em {maior['regiao_norm']} "
+                f"({maior['demora_media']:.2f} dias); menor em {menor['regiao_norm']} "
+                f"({menor['demora_media']:.2f} dias), no âmbito selecionado. "
+                "O indicador mede dias de internamento antes da cirurgia, não o tempo em lista de espera.")
+with st.expander("Fontes, cobertura e limites da interpretação"):
+    st.markdown("""
+    - [Transferências CODU → SNS 24](https://transparencia.sns.gov.pt/explore/dataset/sns24/)
+    - [Urgências por instituição](https://transparencia.sns.gov.pt/explore/dataset/atendimentos-por-tipo-de-urgencia-hospitalar-link/)
+    - [Monitorização sazonal](https://transparencia.sns.gov.pt/explore/dataset/monitorizacao-sazonal-csh/)
+    - [Demora antes da cirurgia](https://transparencia.sns.gov.pt/explore/dataset/demora-media-antes-da-cirurgia/)
+    - INE, Censos 2021: índice de envelhecimento = pessoas de 65+ anos por 100 pessoas de 0–14 anos.
+
+    As contagens de urgências não estão ajustadas à população. As comparações cirúrgicas
+    não ajustam a complexidade clínica. As correspondências municipais complementares
+    com as regiões de saúde têm validação estrutural, não validação individual integral.
+    O notebook documenta a preparação e as limitações. Os CSV guardados permitem usar
+    o dashboard sem ligação ao portal; as bases dos mapas requerem Internet.
+    """)

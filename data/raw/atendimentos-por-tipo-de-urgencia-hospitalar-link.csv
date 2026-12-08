@@ -1,0 +1,521 @@
+﻿tempo;periodoformat2;regiao;instituicao;localizacao_geografica;urgencias_geral;urgencias_pediatricas;urgencia_obstetricia;urgencia_psiquiatrica;total_urgencias
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;50243;13505;3726;;67474
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;80009;24724;3966;;108699
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;83438;14853;4463;;102754
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;35374;5931;;;41305
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;98313;18805;7154;;124272
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;114582;32035;11728;;158345
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;88000;15500;5141;;108641
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;111382;49113;8335;0;168830
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;89720;41140;12628;4019;147507
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;86929;21276;5824;;114029
+2026-08;2026/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;60235;10611;3015;;73861
+2026-08;2026/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;60629;;;;60629
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;107717;19173;8125;;135015
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;56311;19569;2901;;78781
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;54644;9839;2351;;66834
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;90217;17002;8036;;115255
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;80990;27685;9432;;118107
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;80402;;10194;;90596
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;124285;18045;3433;;145763
+2026-08;2026/08/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;186620;45523;12961;0;245104
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;82489;14289;4706;;101484
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;50212;9965;713;;60890
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;50451;14710;5220;;70381
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;33323;9844;2421;442;46030
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;48206;;6135;;54341
+2026-08;2026/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;35003;11038;;;46041
+2026-08;2026/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;50156;6025;1865;0;58046
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;31054;9821;;;40875
+2026-08;2026/08/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;32609;9882;2323;309;45123
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;44887;;;;44887
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;98814;30606;11782;;141202
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;62187;16033;8109;0;86329
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;43433;15575;11391;0;70399
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;76929;17775;2497;;97201
+2026-08;2026/08/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;54894;23413;8841;0;87148
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;62414;20365;15562;;98341
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;67744;18929;7966;;94639
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;61746;18618;1258;0;81622
+2026-08;2026/08/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;65831;;;;65831
+2026-08;2026/08/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;70672;22231;5247;;98150
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;28787;8835;2079;59;39760
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;84617;27497;9652;;121766
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;84341;16689;6428;;107458
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;77685;36971;10673;3439;128768
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;28201;8927;2040;269;39437
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;46427;8673;2116;;57216
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;71552;13005;4028;;88585
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;30632;5329;;;35961
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;77688;15310;7081;;100079
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;70079;24716;8050;;102845
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;69531;;8874;;78405
+2026-07;2026/07/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;30296;9787;;;40083
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;43506;12007;3357;;58870
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;69313;22240;3414;;94967
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;98754;28680;10174;;137608
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;76340;13919;4529;;94788
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;41862;;5358;;47220
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;96553;44006;7208;;147767
+2026-07;2026/07/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;26375;8580;;;34955
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;66191;15887;2214;;84292
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;56434;;;;56434
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;48717;17379;2553;;68649
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;37290;;;;37290
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;54107;18395;13624;;86126
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;54110;14628;7805;0;76543
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;37482;14019;9767;;61268
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;75013;18967;5043;;99023
+2026-07;2026/07/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;158042;39548;11078;0;208668
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;70101;12730;4031;;86862
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;53998;16723;1258;0;71979
+2026-07;2026/07/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;51470;;;;51470
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;43755;13299;4533;;61587
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;93399;17212;7073;;117684
+2026-07;2026/07/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;47526;20875;7525;0;75926
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;106104;16027;2971;;125102
+2026-07;2026/07/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;43368;5395;1630;0;50393
+2026-07;2026/07/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;58855;17079;6740;;82674
+2026-07;2026/07/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;51840;9469;2629;;63938
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;43654;9143;713;;53510
+2026-07;2026/07/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;60347;19900;4574;;84821
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;24161;7744;1771;59;33735
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;60222;11113;3450;;74785
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;71508;24316;8170;;103994
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;25819;4603;;;30422
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;65676;13503;6131;;85310
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;81451;38228;6149;;125828
+2026-06;2026/06/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;25764;8419;;;34183
+2026-06;2026/06/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;130659;33659;9265;0;173583
+2026-06;2026/06/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;43941;8166;2209;;54316
+2026-06;2026/06/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;40121;17740;6210;0;64071
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;39293;7592;1924;;48809
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;58275;19331;2908;;80514
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;45675;16058;11503;;73236
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;83629;24890;8756;;117275
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;35365;;4592;;39957
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;59207;21256;6705;;87168
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;49679;14779;5658;;70116
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;45913;14612;1258;0;61783
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;21854;7287;;;29141
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;48092;;;;48092
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;40912;15089;2058;;58059
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;64124;11901;3842;;79867
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;63124;16304;4229;;83657
+2026-06;2026/06/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;36610;4623;1351;0;42584
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;57050;10833;3354;;71237
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;36984;8139;713;;45836
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;55955;13840;1909;;71704
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;50454;17253;3851;;71558
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;78678;14711;5990;;99379
+2026-06;2026/06/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;24074;7885;1745;130;33834
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;71600;14215;5533;;91348
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;31642;12727;8071;;52440
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;58559;;7550;;66109
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;65904;32027;8853;2932;109716
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;89617;14041;2509;;106167
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;36905;10485;2881;;50271
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;31441;;;;31441
+2026-06;2026/06/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;45879;12815;6752;0;65446
+2026-06;2026/06/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;42859;;;;42859
+2026-06;2026/06/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;36856;11392;3823;;52071
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;19812;6782;1440;130;28164
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;33956;12778;1727;;48461
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;48070;16218;2383;;66671
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;50047;9398;3151;;62596
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;26167;10599;6552;;43318
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;51870;13769;3454;;69093
+2026-05;2026/05/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;21222;7013;;;28235
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;40297;;;;40297
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;61756;11470;4756;;77982
+2026-05;2026/05/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;33244;15152;5181;0;53577
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;32501;6488;1730;;40719
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;37849;13720;9174;;60743
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;29454;;3802;;33256
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;48510;;6285;;54795
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;40902;12261;4550;;57713
+2026-05;2026/05/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;36523;6875;1809;;45207
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;17903;6105;;;24008
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;30453;9589;3167;;43209
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;46364;11783;1606;;59753
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;41669;14750;3035;;59454
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;19964;6574;1451;59;28048
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;69059;21077;7411;;97547
+2026-05;2026/05/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;54024;11557;5247;;70828
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;53022;9963;3195;;66180
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;38178;11082;5632;;54892
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;48922;17843;5487;;72252
+2026-05;2026/05/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;30216;3877;1119;0;35212
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;38376;12498;1258;0;52132
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;30783;6967;713;;38463
+2026-05;2026/05/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;35129;;;;35129
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;60751;21115;6950;;88816
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;59164;11719;4773;;75656
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;73712;12069;2062;;87843
+2026-05;2026/05/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;107304;28326;7527;0;143157
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;48026;9356;2814;;60196
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;30569;8917;2533;;42019
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;26263;;;;26263
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;21158;3912;;;25070
+2026-05;2026/05/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;67449;32269;5187;;104905
+2026-05;2026/05/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;54716;27376;7275;2402;91769
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;54400;16397;5960;;76757
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;41765;7622;2450;;51837
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;38465;14003;4415;;56883
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;47850;16470;5506;;69826
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;58187;9646;1657;;69490
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;40717;10834;2703;;54254
+2026-04;2026/04/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;83853;22176;5882;0;111911
+2026-04;2026/04/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;28605;5359;1424;;35388
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;24215;5243;713;;30171
+2026-04;2026/04/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;27569;;;;27569
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;36574;9222;1222;;47018
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;51443;9311;3938;;64692
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;15630;5402;1142;129;22303
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;23987;6907;2074;;32968
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;16572;3088;;;19660
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;42452;9214;4237;;55903
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;30290;8807;4458;0;43555
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;37975;;4978;;42953
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;32440;11619;2336;;46395
+2026-04;2026/04/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;26179;11888;4100;0;42167
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;20796;;;;20796
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;39389;7320;2615;;49324
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;45205;8955;3749;;57909
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;20488;8471;5033;;33992
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;23178;;3003;;26181
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;52992;25438;4130;;82560
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;43307;21597;5728;1887;72519
+2026-04;2026/04/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;23653;3070;886;0;27609
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;31996;9768;3511;;45275
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;13945;4712;;;18657
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;32263;;;;32263
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;26779;10030;1376;;38185
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;15535;5063;1174;59;21831
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;25789;5186;1413;;32388
+2026-04;2026/04/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;37744;12689;1946;;52379
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;29841;10861;7013;;47715
+2026-04;2026/04/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;16597;5517;;;22114
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;37929;7450;2233;;47612
+2026-04;2026/04/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;30295;9824;1258;0;41377
+2026-04;2026/04/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;23942;7594;2516;;34052
+2026-03;2026/03/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;19453;8901;3125;0;31479
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;31875;6776;2448;;41099
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;30861;5442;1701;;38004
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;22468;6597;3221;0;32286
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;23507;7545;2656;;33708
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;28007;5645;1687;;35339
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;27176;6822;954;;34952
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;19266;4002;1073;;24341
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;28932;10148;1738;;40818
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;35381;12283;4125;;51789
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;40288;12157;4542;;56987
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;14453;6178;3451;0;24082
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;42867;7361;1237;;51465
+2026-03;2026/03/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;21138;4071;1073;;26282
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;17499;5620;1820;;24939
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;19814;7498;1095;;28407
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;11358;3840;881;58;16137
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;17669;5115;1630;;24414
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;28986;5465;1883;;36334
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;28398;10412;3362;;42172
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;27891;;3708;;31599
+2026-03;2026/03/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;61693;16854;4308;0;82855
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;23673;8864;1633;;34170
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;11565;4161;840;118;16684
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;15623;;;;15623
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;12091;2379;;;14470
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;31777;15842;4159;1336;53114
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;30096;8153;1974;;40223
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;17695;3691;713;;22099
+2026-03;2026/03/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;20425;;;;20425
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;24260;;;;24260
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;37771;6906;2903;;47580
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;21120;8036;4921;;34077
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;34151;7033;2900;;44084
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;17285;;2216;;19501
+2026-03;2026/03/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;39036;19033;3038;0;61107
+2026-03;2026/03/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;12247;4067;;;16314
+2026-03;2026/03/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;17441;2348;635;0;20424
+2026-03;2026/03/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;22505;7430;1059;0;30994
+2026-03;2026/03/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;10184;3527;;;13711
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;7283;2576;572;0;10431
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;19008;6871;1114;;26993
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;25519;7524;3034;;36077
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;18793;4791;1293;;24877
+2026-02;2026/02/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;11240;1561;421;0;13222
+2026-02;2026/02/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;13536;2609;706;;16851
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;11141;3527;1178;;15846
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;16067;;;;16067
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;14930;5397;959;;21286
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;7497;2730;525;79;10831
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;10065;;;;10065
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;22277;4346;1937;;28560
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;19540;3139;1062;;23741
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;17701;;2530;;20231
+2026-02;2026/02/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;7764;2707;;;10471
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;17829;3525;1148;;22502
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;14517;4663;760;0;19940
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;11165;2067;559;;13791
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;23715;4173;1846;;29734
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;12698;4622;711;;18031
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;12348;2637;719;;15704
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;11186;3314;1158;;15658
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;13280;4806;3039;;21125
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;20759;9910;2737;886;34292
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;15147;4678;1701;;21526
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;6469;2149;;;8618
+2026-02;2026/02/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;12945;;;;12945
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;17449;4277;588;;22314
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;22396;7550;2656;;32602
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;7575;1451;;;9026
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;9665;3862;2313;0;15840
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;17935;6438;2261;;26634
+2026-02;2026/02/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;39823;10845;2733;0;53401
+2026-02;2026/02/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;12586;5562;2041;0;20189
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;18337;3401;1168;;22906
+2026-02;2026/02/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;20099;4172;2107;;26378
+2026-02;2026/02/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;14357;3971;2031;0;20359
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;11048;;1445;;12493
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;24623;11846;2026;;38495
+2026-02;2026/02/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;27576;4916;804;;33296
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;3927;1500;274;39;5740
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;6624;2369;451;;9444
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;6731;1376;393;;8500
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;5789;1868;600;;8257
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;9872;3498;547;;13917
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;11351;3809;1406;;16566
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;10567;2148;1099;;13814
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;9966;1389;551;;11906
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;5540;;798;;6338
+2026-01;2026/01/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;5961;895;227;0;7083
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;7642;2510;348;0;10500
+2026-01;2026/01/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;7120;;;;7120
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;5711;1845;634;;8190
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;7921;2949;498;;11368
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;9103;;1351;;10454
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;7783;2376;883;;11042
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;9259;1811;613;;11683
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;5705;1070;262;;7037
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;12206;2123;934;;15263
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;3778;1311;305;0;5394
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;9474;2020;567;;12061
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;11560;2183;1016;;14759
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;12733;6143;1061;;19937
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;14785;2704;446;;17935
+2026-01;2026/01/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;21244;5474;1189;0;27907
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;5037;;;;5037
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;7320;1979;1090;0;10389
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;4900;1850;1256;0;8006
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;10781;5280;1438;458;17957
+2026-01;2026/01/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;6460;2744;1053;0;10257
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;6755;2428;1630;;10813
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;3895;710;;;4605
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;13315;3973;1644;;18932
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;9125;3281;1151;;13557
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;9756;2421;687;;12864
+2026-01;2026/01/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;4085;1487;;;5572
+2026-01;2026/01/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;7166;1438;361;;8965
+2026-01;2026/01/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;3453;1204;;;4657
+2026-01;2026/01/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;9183;2348;329;;11860
+2026-01;2026/01/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;8877;;;;8877
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;118681;37745;6116;;162542
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;119331;23389;7310;;150030
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;92589;25949;13796;0;132334
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;162137;74422;12963;0;249522
+2025-12;2025/12/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;51311;16413;;;67724
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;120526;20786;6742;;148054
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;69487;20404;4189;;94080
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;118332;28123;3608;;150063
+2025-12;2025/12/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;84709;38736;13484;868;137797
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;192309;28216;5550;;226075
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;129270;33545;8080;;170895
+2025-12;2025/12/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;283534;70477;21371;0;375382
+2025-12;2025/12/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;91239;16958;4467;;112664
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;172429;30175;12436;;215040
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;50348;14425;2487;404;67664
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;89488;31061;13501;;134050
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;152885;49879;15927;;218691
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;143942;22158;7181;;173281
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;64950;21718;14880;0;101548
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;132761;69353;20496;5790;228400
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;48578;16090;;;64668
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;101719;;;;101719
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;103312;36227;6949;;146488
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;82436;32879;5484;;120799
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;48322;15152;3784;719;67977
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;79896;15149;4195;;99240
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;64652;;;;64652
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;52492;8795;;;61287
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;133572;27304;13857;;174733
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;75328;;8859;;84187
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;120829;42661;16552;;180042
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;123741;;15818;;139559
+2025-12;2025/12/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;76442;8617;2718;0;87777
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;100616;28706;10761;;140083
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;103678;27465;5347;0;136490
+2025-12;2025/12/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;91838;;;;91838
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;77115;22950;7291;;107356
+2025-12;2025/12/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;75248;21729;5733;;102710
+2025-12;2025/12/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;147602;36405;11627;;195634
+2025-12;2025/12/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;174953;49239;21028;;245220
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;44329;13664;3456;637;62086
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;72401;13464;3818;;89683
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;78980;27564;11725;;118269
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;59990;17655;13012;0;90657
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;92661;25315;9854;;127830
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;64345;18977;3994;;87316
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;94925;32342;6335;;133602
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;108402;33158;5548;;147108
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;141397;44565;14663;;200625
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;160814;44032;19326;;224172
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;131839;19460;6687;;157986
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;84760;23376;12720;0;120856
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;113515;;14406;;127921
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;122091;62639;18914;5366;209010
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;175746;25233;5101;;206080
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;109651;18601;6184;;134436
+2025-11;2025/11/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;83057;15207;4057;;102321
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;44777;14477;;;59254
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;70975;20591;6680;;98246
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;92341;;;;92341
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;46202;12974;2281;374;61831
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;138153;32880;10681;;181714
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;159230;27068;11352;;197650
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;69368;19342;5363;;94073
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;109573;20602;6670;;136845
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;48085;7699;;;55784
+2025-11;2025/11/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;121541;24349;12759;;158649
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;148901;66970;11966;0;227837
+2025-11;2025/11/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;264330;63886;16837;0;345053
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;95499;24143;5065;0;124707
+2025-11;2025/11/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;83714;;;;83714
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;108261;24927;3369;;136557
+2025-11;2025/11/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;77983;34842;12531;814;126170
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;75836;29767;5105;;110708
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;58754;;;;58754
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;69261;;8120;;77381
+2025-11;2025/11/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;111780;38364;15405;;165549
+2025-11;2025/11/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;118756;30265;7332;;156353
+2025-11;2025/11/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;47142;14570;;;61712
+2025-11;2025/11/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;69869;7762;2471;0;80102
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;69239;26787;4704;;100730
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;63313;17455;4960;;85728
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;147383;39452;17687;;204522
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;63404;;7372;;70776
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;41103;12855;;;53958
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;99188;22412;3082;;124682
+2025-10;2025/10/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;71477;31484;11458;736;115155
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;40460;12397;3157;610;56624
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;53358;;;;53358
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;100130;18584;6087;;124801
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;129772;39511;13487;;182770
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;54537;16050;11829;0;82416
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;111164;56471;17361;4938;189934
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;126122;29765;9744;;165631
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;120798;17286;6142;;144226
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;77302;20948;11633;0;109883
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;103732;;13082;;116814
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;136165;59428;10954;0;206547
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;108471;27096;6670;;142237
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;87696;21371;4676;0;113743
+2025-10;2025/10/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;76278;13900;3700;;93878
+2025-10;2025/10/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;76817;;;;76817
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;42264;11730;2062;346;56402
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;66233;12243;3471;;81947
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;99361;29697;5068;;134126
+2025-10;2025/10/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;110805;21756;11663;;144224
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;160956;22259;4649;;187864
+2025-10;2025/10/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;42987;13132;;;56119
+2025-10;2025/10/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;64179;7051;2244;0;73474
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;84389;22176;8955;;115520
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;100396;16646;5660;;122702
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;59010;17552;3824;;80386
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;64929;18094;6106;;89129
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;86768;29088;5905;;121761
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;72060;24770;10332;;107162
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;43770;6796;;;50566
+2025-10;2025/10/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;102690;34455;14086;;151231
+2025-10;2025/10/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;247208;58073;11376;0;316657
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;84226;;;;84226
+2025-10;2025/10/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;145496;23725;10345;;179566
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;97639;23990;5939;;127568
+2025-09;2025/09/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;38604;11511;;;50115
+2025-09;2025/09/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;223140;51853;10202;0;285195
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;37195;11362;;;48557
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;52999;16074;3604;;72677
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;58638;15970;5489;;80097
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;60022;11013;3147;;74182
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;56770;15469;4490;;76729
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;64534;21732;8553;;94819
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;99689;19279;10393;;129361
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;69047;18469;10406;0;97922
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;99102;49936;15714;4401;169153
+2025-09;2025/09/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;64429;27969;10328;642;103368
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;38208;10433;1830;318;50789
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;89325;26289;4535;;120149
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;89441;16589;5492;;111522
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;39249;6029;;;45278
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;109204;15306;5532;;130042
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;92973;;11671;;104644
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;145255;19954;4185;;169394
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;78872;18643;4358;0;101873
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;89009;20001;2799;;111809
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;62039;23686;4308;;90033
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;36469;11043;2808;534;50854
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;116866;34480;12177;;163523
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;49083;14445;10646;0;74174
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;57037;;6622;;63659
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;121928;52310;9898;0;184136
+2025-09;2025/09/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;57581;6259;2027;0;65867
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;75426;19460;7988;;102874
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;90480;14683;5011;;110174
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;75579;;;;75579
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;77739;25892;5343;;108974
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;130558;21018;9327;;160903
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;47978;;;;47978
+2025-09;2025/09/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;113026;27055;8853;;148934
+2025-09;2025/09/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;132297;34899;16081;;183277
+2025-09;2025/09/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;92456;30576;12593;;135625
+2025-09;2025/09/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;68554;12370;3259;;84183
+2025-09;2025/09/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;69092;;;;69092
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Cova da Beira, EPE;40.2776794433594, -7.0;32513;10109;2466;357;45445
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Guarda, EPE;40.5309943471486, -7.0;53631;10006;2797;;66434
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, EPE;41.383183, -8.758784;42924;;;;42924
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Aveiro, EPE;40.636332, -8.654388;79754;23473;4015;;107242
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde da Região de Leiria, EPE;39.7418, -8.79444;79548;14884;4885;;99317
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde de Almada-Seixal, EPE;38.67381, -9.17597;57336;19499;7093;;83928
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Barcelos/Esposende, EPE;41.533438, -8.616604;34725;5459;;;40184
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Braga, EPE;41.562328338623, -8.3;100342;24879;7779;;133000
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde de Lisboa Ocidental, EPE;38.7084, -9.21711;61255;16689;9222;0;87166
+2025-08;2025/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alentejo Central, EPE;38.568838, -7.903064;34529;10272;;;44801
+2025-08;2025/08/01;Região de Saúde do Algarve;Unidade Local de Saúde do Algarve, EPE;37.024668, -7.928949;198634;46765;8915;0;254314
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Minho, EPE;41.697519, -8.832517;80574;13228;4375;;98177
+2025-08;2025/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Baixo Alentejo, EPE;38.0146, -7.86863;61547;11226;2865;;75638
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde do Médio Tejo, EPE;39.605565, -8.404399;79659;18047;2518;;100224
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde Castelo Branco, EPE;39.822737, -7.499876;34226;9471;1630;283;45610
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde da Lezíria, EPE;39.232503, -8.715083;50447;13843;3982;;68272
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde de Dão-Lafões, EPE;40.6509, -7.91039;88999;17292;9165;;115456
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Santo António, EPE;41.147283, -8.619536;82673;;10364;;93037
+2025-08;2025/08/01;Região de Saúde LVT;Hospital de Cascais, PPP;38.730076, -9.418207;57523;25038;9273;571;92405
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde de Coimbra, EPE;40.217426, -8.410075;117848;31511;14311;;163670
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde de Loures-Odivelas, EPE;38.821769, -9.176301;43629;12840;9463;0;65932
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Matosinhos, EPE;41.181859, -8.663374;50881;;5840;;56721
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde de Santa Maria, EPE;38.7500648498535, -9.0;82217;27567;10999;;120783
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Trás-os-Montes e Alto Douro, EPE;41.310331, -7.760103;129930;18113;3694;;151737
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Vila Nova de Gaia/Espinho, EPE;41.1254463195801, -8.0;86820;21407;5218;;113445
+2025-08;2025/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Litoral Alentejano, EPE;38.039936, -8.731693;61979;;;;61979
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde de Amadora/Sintra, EPE;38.7436332060551, -9.0;104450;30737;10802;;145989
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de Entre Douro e Vouga, EPE;40.9295, -8.54567;97781;13769;4905;;116455
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde de São João, EPE;41.1833, -8.60193;108388;46733;8774;;163895
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde de São José, EPE;38.7169, -9.13654;87760;45018;13998;3902;150678
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde do Alto Ave, EPE;41.488574, -8.338685;66997;17313;7046;;91356
+2025-08;2025/08/01;Região de Saúde do Centro;Unidade Local de Saúde do Baixo Mondego, EPE;40.130297609, -8.8606;33020;10269;;;43289
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde do Oeste, EPE;39.4055519104004, -9.0;69111;23222;4679;;97012
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde da Arrábida, EPE;38.529351, -8.881073;55114;21291;3847;;80252
+2025-08;2025/08/01;Região de Saúde do Alentejo;Unidade Local de Saúde do Alto Alentejo, EPE;39.2999, -7.4267;51479;5719;1786;0;58984
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde do Arco Ribeirinho, EPE;38.6527214050293, -9.0;70520;16813;3895;0;91228
+2025-08;2025/08/01;Região de Saúde LVT;Unidade Local de Saúde do Estuário do Tejo, EPE;38.977344, -8.984882;47963;14996;3476;;66435
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde do Médio Ave, EPE;41.3422317504883, -8.0;52614;14308;4882;;71804
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde do Nordeste, EPE;41.802452, -6.768198;67852;;;;67852
+2025-08;2025/08/01;Região de Saúde Norte;Unidade Local de Saúde do Tâmega e Sousa, EPE;41.1971153671548, -8.0;116338;18849;8285;;143472

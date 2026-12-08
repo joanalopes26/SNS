@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "sns24",
+    "url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/sns24/exports/csv?lang=pt&delimiter=%3B&where=data+%3E%3D+%272025-09-01%27+AND+data+%3C+%272026-09-01%27",
+    "obtido_em_utc": "2026-12-08T22:20:08.483620+00:00",
+    "sha256": "e82f7fc258ac3b85009f9750624d87dd32f0bbcc8c2cf0ad2962fc2e980846a9"
+  },
+  {
+    "dataset": "atendimentos-por-tipo-de-urgencia-hospitalar-link",
+    "url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/atendimentos-por-tipo-de-urgencia-hospitalar-link/exports/csv?lang=pt&delimiter=%3B&where=tempo+%3E%3D+%272025-08-01%27+AND+tempo+%3C+%272026-09-01%27",
+    "obtido_em_utc": "2026-12-08T22:20:08.762621+00:00",
+    "sha256": "aad67d828ed6a39c7f80085f3b2ddd7d90508794df9e726c8e4e653390718048"
+  },
+  {
+    "dataset": "monitorizacao-sazonal-csh",
+    "url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/monitorizacao-sazonal-csh/exports/csv?lang=pt&delimiter=%3B&where=periodo+%3E%3D+%272025-12-01%27+AND+periodo+%3C+%272026-12-01%27",
+    "obtido_em_utc": "2026-12-08T22:20:09.278325+00:00",
+    "sha256": "d5d41ccd762d053ec31b34501a31596d0b16cefc295c536a1067dbf0964a5bd5"
+  },
+  {
+    "dataset": "demora-media-antes-da-cirurgia",
+    "url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/demora-media-antes-da-cirurgia/exports/csv?lang=pt&delimiter=%3B&where=tempo+%3E%3D+%272025-01-01%27+AND+tempo+%3C+%272026-09-01%27",
+    "obtido_em_utc": "2026-12-08T22:20:09.877309+00:00",
+    "sha256": "467e3e6da9a28b1f1037bf1ce3701bd70015ee6a3b41017e511676f54720c977"
+  }
+]

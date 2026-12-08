@@ -1,0 +1,2 @@
+# Preservar os bytes das extrações oficiais para manter os SHA-256 em qualquer SO.
+data/raw/*.csv binary

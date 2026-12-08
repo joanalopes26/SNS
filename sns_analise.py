@@ -1,5 +1,6 @@
 """Preparação e visualizações partilhadas pelo notebook e pelo dashboard."""
 
+import numpy as np
 import pandas as pd
 import plotly.express as px
 from plotly.subplots import make_subplots
@@ -39,8 +40,8 @@ def preparar_registos(df, data, indicadores, *, institucional=False):
         raise ValueError(f"Chaves mensais em falta ou em conflito: {chave}")
     for coluna in indicadores.values():
         df[coluna] = pd.to_numeric(df[coluna], errors="raise")
-        if df[coluna].lt(0).any():
-            raise ValueError(f"Valores negativos em {coluna}")
+        if df[coluna].lt(0).any() or np.isinf(df[coluna]).any():
+            raise ValueError(f"Valores negativos ou infinitos em {coluna}")
     return df.sort_values(chave).reset_index(drop=True)
 
 
@@ -88,7 +89,11 @@ def grafico_bimestres(urgencias, tipos):
         lambda mes: mes if mes % 2 else mes - 1))
     dados["bimestre"] = pd.to_datetime({"year": dados["data_parsed"].dt.year,
                                        "month": dados["bimestre"], "day": 1})
-    mensais = dados.groupby(["regiao_norm", "bimestre", "data_parsed"])[list(tipos)].sum(min_count=1)
+    agrupados = dados.groupby(["regiao_norm", "bimestre", "data_parsed"])
+    esperadas = dados.groupby("regiao_norm")["instituicao"].nunique()
+    contagens = agrupados[list(tipos)].count()
+    completas = contagens.eq(contagens.index.get_level_values("regiao_norm").map(esperadas), axis=0)
+    mensais = agrupados[list(tipos)].sum(min_count=1).where(completas)
     grupos = mensais.groupby(level=["regiao_norm", "bimestre"])
     totais = grupos.sum(min_count=2)
     maximo = totais.max().max()
@@ -134,14 +139,16 @@ def mapa_regional(dados, valor, rotulo, *, hover=None):
 
 def demora_agregada(dados, grupos):
     """Total de dias dividido pelo total de episódios do mesmo período."""
-    totais = dados.groupby(grupos, as_index=False)[["n_dias", "n_episodios"]].sum(min_count=1)
+    # Numerador e denominador devem pertencer aos mesmos registos válidos.
+    validos = dados[["n_dias", "n_episodios"]].notna().all(axis=1)
+    totais = dados.loc[validos].groupby(grupos, as_index=False)[["n_dias", "n_episodios"]].sum(min_count=1)
     totais["demora_media"] = totais["n_dias"].div(totais["n_episodios"].where(
         totais["n_episodios"].gt(0)))
     return totais
 
 
-def evolucao_cirurgia(dados):
-    comparaveis = dados[dados["data_parsed"].dt.month.le(MES_CIRURGIA.month)]
+def evolucao_cirurgia(dados, mes_limite=MES_CIRURGIA.month):
+    comparaveis = dados[dados["data_parsed"].dt.month.le(mes_limite)]
     evolucao = demora_agregada(comparaveis, ["data_parsed", "regiao_norm"])
     evolucao["Ano"] = evolucao["data_parsed"].dt.year.astype(str)
     evolucao["Mês"] = evolucao["data_parsed"].dt.month
