@@ -10,8 +10,8 @@ import pandas as pd
 from streamlit.testing.v1 import AppTest
 
 from sns_analise import (MESES_FLUXOS, TIPOS_URGENCIA, demora_agregada,
-                         fluxos_mensais, grafico_bimestres, mensalizar_urgencias,
-                         preparar_registos)
+                         fluxos_mensais, grafico_bimestres, grafico_demografia,
+                         mensalizar_urgencias, preparar_registos)
 
 RAIZ = Path(__file__).resolve().parents[1]
 
@@ -64,6 +64,30 @@ class Transformacoes(unittest.TestCase):
         figura = grafico_bimestres(df, {"urgencias_geral": "Geral"})
         self.assertEqual(figura.data[0].z[0, 0], 70)
 
+        # Modo relativo (% face à média regional) com dois bimestres completos (100 e 200 -> -33.3% e +33.3%).
+        df_rel = pd.DataFrame({
+            "instituicao": ["A", "A", "A", "A"],
+            "regiao_norm": "Norte",
+            "data_parsed": pd.to_datetime(["2025-09-01", "2025-10-01", "2025-11-01", "2025-12-01"]),
+            "urgencias_geral": [50, 50, 100, 100],
+        })
+        fig_rel = grafico_bimestres(df_rel, {"urgencias_geral": "Geral"}, relativo=True)
+        self.assertTrue(np.isclose(fig_rel.data[0].z[0, 0], -100 / 3, atol=1e-6))
+        self.assertTrue(np.isclose(fig_rel.data[0].z[0, 1], 100 / 3, atol=1e-6))
+
+        # Modo mediana na demografia sem erro.
+        df_demo = pd.DataFrame({
+            "ars": ["ARS Norte", "ARS Centro"],
+            "indice_envelhecimento_medio": [270.0, 320.0],
+            "mediana_envelhecimento": [230.0, 300.0],
+            "tempo_espera_min": [55.0, 65.0],
+            "mediana_espera": [54.0, 64.0],
+            "n_municipios": [85, 78],
+            "dias_disponiveis": [365, 365],
+        })
+        fig_med = grafico_demografia(df_demo, metrica="mediana")
+        self.assertEqual(len(fig_med.data), 2)
+
     def test_manifesto_e_dados_distribuidos(self):
         manifesto = json.loads((RAIZ / "data/raw/manifesto.json").read_text(encoding="utf-8"))
         self.assertEqual(len(manifesto), 4)
@@ -84,11 +108,31 @@ class Dashboard(unittest.TestCase):
         app = AppTest.from_file(str(RAIZ / "app.py")).run(timeout=60)
         self.assertEqual(list(app.exception), [])
         self.assertEqual(len(app.get("plotly_chart")), 9)
-        app.checkbox[0].set_value(True).run()
+
+        # Intervalo de meses nos fluxos (2 meses -> fallback sem erro; 6 meses; repor 12 meses).
+        opcoes_fluxos = app.select_slider(key="intervalo_fluxos").options
+        app.select_slider(key="intervalo_fluxos").set_value((opcoes_fluxos[0], opcoes_fluxos[1])).run()
         self.assertEqual(list(app.exception), [])
-        app.checkbox[0].set_value(False).run()
+        app.select_slider(key="intervalo_fluxos").set_value((opcoes_fluxos[0], opcoes_fluxos[5])).run()
+        self.assertEqual(list(app.exception), [])
+        app.select_slider(key="intervalo_fluxos").set_value((opcoes_fluxos[0], opcoes_fluxos[-1])).run()
+        self.assertEqual(list(app.exception), [])
+
+        # Modo relativo do heatmap e totais parciais.
+        app.radio(key="modo_heatmap").set_value("Variação vs. média regional (%)").run()
+        self.assertEqual(list(app.exception), [])
+        app.radio(key="modo_heatmap").set_value("Volume absoluto").run()
+        app.checkbox(key="parciais_urg").set_value(True).run()
+        self.assertEqual(list(app.exception), [])
+        app.checkbox(key="parciais_urg").set_value(False).run()
+
+        # Alternar Média vs. Mediana na demografia.
+        app.radio(key="metrica_demo").set_value("Mediana").run()
+        self.assertEqual(list(app.exception), [])
+        app.radio(key="metrica_demo").set_value("Média").run()
+
         metricas = [m.value for m in app.metric]
-        # Todas as regiões, incluindo a demografia sem dados do Algarve.
+        # Todas as regiões, incluindo a demografia sem dados do Algarve (e apenas 1 instituição cirúrgica).
         for regiao in app.selectbox[0].options:
             app.selectbox[0].select(regiao).run()
             self.assertEqual(list(app.exception), [], regiao)
@@ -97,14 +141,22 @@ class Dashboard(unittest.TestCase):
         for indice in range(len(app.selectbox[2].options)):
             app.selectbox[2].select_index(indice).run()
             self.assertEqual(list(app.exception), [], f"mês {indice}")
-        # Cada instituição deve funcionar também isoladamente.
+        # Cada instituição deve funcionar também isoladamente (Foco + Contexto).
         for instituicao in app.selectbox[1].options:
             app.selectbox[1].select(instituicao).run()
             self.assertEqual(list(app.exception), [], instituicao)
         app.selectbox[1].select("Todas").run()
+
+        # Linha de referência, Top N ajustável e ordenação.
+        app.checkbox(key="ref_cirurgia").set_value(False).run()
+        self.assertEqual(list(app.exception), [])
+        app.checkbox(key="ref_cirurgia").set_value(True).run()
+        app.slider(key="top_n_cirurgia").set_value(10).run()
+        self.assertEqual(list(app.exception), [])
+        self.assertEqual(len(app.dataframe[0].value), 10)
         maiores = app.dataframe[0].value["Demora (dias)"].tolist()
         self.assertEqual(maiores, sorted(maiores, reverse=True))
-        app.radio[0].set_value("Menores demoras").run()
+        app.radio(key="ordem_cirurgia").set_value("Menores demoras").run()
         menores = app.dataframe[0].value["Demora (dias)"].tolist()
         self.assertEqual(menores, sorted(menores))
 

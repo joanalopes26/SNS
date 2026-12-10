@@ -74,15 +74,19 @@ def mensalizar_urgencias(acumulados):
 def grafico_fluxos(fluxos):
     fig = make_subplots(rows=2, cols=1, shared_xaxes=True, vertical_spacing=0.1,
                         subplot_titles=("Transferências CODU → SNS 24", "Atendimentos nas urgências"))
-    for linha, (nome, cor) in enumerate(zip(fluxos, ["#6B21A8", "#A855F7"]), 1):
-        fig.add_trace(go.Scatter(x=fluxos.index, y=fluxos[nome], mode="lines+markers",
-                                 line_color=cor), row=linha, col=1)
+    rotulos = ("Transferências", "Atendimentos")
+    for linha, (nome, rotulo, cor) in enumerate(zip(fluxos, rotulos, ["#6B21A8", "#A855F7"]), 1):
+        fig.add_trace(go.Scatter(
+            x=fluxos.index, y=fluxos[nome], mode="lines+markers",
+            name=rotulo, line_color=cor,
+            hovertemplate=f"%{{x|%Y-%m}}<br>{rotulo}: %{{y:,.0f}}<extra></extra>",
+        ), row=linha, col=1)
         fig.update_yaxes(title_text="Número", row=linha, col=1)
     return fig.update_layout(template="plotly_white", showlegend=False, hovermode="x unified",
                              height=440)
 
 
-def grafico_bimestres(urgencias, tipos, *, permitir_parciais=False):
+def grafico_bimestres(urgencias, tipos, *, permitir_parciais=False, relativo=False):
     meses = MESES_FLUXOS[::2]
     regioes = [regiao for regiao in REGIOES if regiao in urgencias["regiao_norm"].unique()]
     dados = urgencias.assign(bimestre=urgencias["data_parsed"].dt.month.map(
@@ -101,21 +105,68 @@ def grafico_bimestres(urgencias, tipos, *, permitir_parciais=False):
     cobertura = cobertura.div(denominador, axis=0).mul(100)
     grupos = mensais.groupby(level=["regiao_norm", "bimestre"])
     totais = grupos.sum(min_count=2)
-    maximo = totais.max().max()
+
+    matrizes = {}
+    matrizes_plot = {}
+    for tipo in tipos:
+        matriz = totais[tipo].unstack().reindex(index=regioes, columns=meses)
+        matrizes[tipo] = matriz
+        if relativo:
+            media_regiao = matriz.mean(axis=1)
+            matrizes_plot[tipo] = (
+                matriz.sub(media_regiao, axis=0)
+                .div(media_regiao.where(media_regiao.gt(0)), axis=0)
+                .mul(100)
+            )
+        else:
+            matrizes_plot[tipo] = matriz
+
+    if relativo:
+        valores_validos = [m.to_numpy(dtype=float) for m in matrizes_plot.values()]
+        todos = np.concatenate([v.ravel() for v in valores_validos]) if valores_validos else np.array([])
+        todos = todos[~np.isnan(todos)]
+        limite = float(np.max(np.abs(todos))) if todos.size else 1.0
+        if limite <= 0:
+            limite = 1.0
+        coloraxis = dict(
+            colorscale="RdBu_r", cmid=0, cmin=-limite, cmax=limite,
+            colorbar=dict(title="Var. vs. média (%)"),
+        )
+    else:
+        maximo = totais.max().max()
+        coloraxis = dict(
+            colorscale="Purples", cmin=0,
+            cmax=maximo if pd.notna(maximo) and maximo > 0 else 1,
+            colorbar=dict(title="Atendimentos"),
+        )
+
     colunas = min(2, len(tipos))
     fig = make_subplots(rows=(len(tipos) + 1) // 2, cols=colunas,
                         subplot_titles=list(tipos.values()), horizontal_spacing=0.07,
                         vertical_spacing=0.25 if len(tipos) > 2 else 0.1)
     for i, tipo in enumerate(tipos):
-        matriz = totais[tipo].unstack().reindex(index=regioes, columns=meses)
+        matriz = matrizes[tipo]
+        matriz_plot = matrizes_plot[tipo]
         cobertura_matriz = cobertura[tipo].unstack().reindex(index=regioes, columns=meses)
-        fig.add_trace(go.Heatmap(z=matriz.to_numpy(dtype=float), y=matriz.index,
+        arr_plot = matriz_plot.to_numpy(dtype=float)
+        if relativo:
+            customdata = np.stack([cobertura_matriz.to_numpy(dtype=float), matriz.to_numpy(dtype=float)], axis=-1)
+            texto = [["s/d" if np.isnan(v) else f"{v:+.1f}%" for v in linha] for linha in arr_plot]
+            hover = ("%{y} · %{x}<br>Variação vs. média regional: %{z:+.1f}%"
+                     "<br>Atendimentos: %{customdata[1]:,.0f}"
+                     "<br>Cobertura instituição–mês: %{customdata[0]:.1f}%<extra></extra>")
+        else:
+            customdata = cobertura_matriz.to_numpy(dtype=float)
+            texto = np.where(np.isnan(arr_plot), "s/d", "")
+            hover = ("%{y} · %{x}<br>Atendimentos: %{z:,.0f}"
+                     "<br>Cobertura instituição–mês: %{customdata:.1f}%<extra></extra>")
+
+        fig.add_trace(go.Heatmap(z=arr_plot, y=matriz_plot.index,
                                  x=meses.strftime("%Y-%m"), coloraxis="coloraxis",
-                                 customdata=cobertura_matriz.to_numpy(dtype=float),
-                                 text=np.where(matriz.isna(), "s/d", ""), texttemplate="%{text}",
+                                 customdata=customdata,
+                                 text=texto, texttemplate="%{text}",
                                  textfont=dict(color="#64748B", size=12),
-                                 hovertemplate="%{y} · %{x}<br>Atendimentos: %{z:,.0f}"
-                                               "<br>Cobertura instituição–mês: %{customdata:.1f}%<extra></extra>",
+                                 hovertemplate=hover,
                                  hoverongaps=False), row=i // colunas + 1, col=i % colunas + 1)
         fig.update_xaxes(type="category", tickmode="array", tickvals=meses.strftime("%Y-%m"),
                          ticktext=[f"{m:%m/%y}–{m + pd.offsets.MonthBegin():%m/%y}" for m in meses],
@@ -123,19 +174,31 @@ def grafico_bimestres(urgencias, tipos, *, permitir_parciais=False):
         if i % colunas:
             fig.update_yaxes(showticklabels=False, row=i // colunas + 1, col=i % colunas + 1)
     return fig.update_layout(template="plotly_white", height=310 if len(tipos) <= 2 else 540,
-                             coloraxis=dict(colorscale="Purples", cmin=0,
-                                            cmax=maximo if pd.notna(maximo) and maximo > 0 else 1,
-                                            colorbar=dict(title="Atendimentos")))
+                             coloraxis=coloraxis)
 
 
-def grafico_demografia(dados):
+def grafico_demografia(dados, *, metrica="media"):
     dados = dados.assign(regiao=normalizar_regiao(dados["ars"]))
-    fig = px.scatter(dados, x="indice_envelhecimento_medio", y="tempo_espera_min",
+    if metrica == "mediana":
+        x_col, y_col = "mediana_envelhecimento", "mediana_espera"
+        x_rot, y_rot = "Índice mediano municipal (Censos 2021)", "Espera mediana (min)"
+    else:
+        x_col, y_col = "indice_envelhecimento_medio", "tempo_espera_min"
+        x_rot, y_rot = "Índice médio municipal (Censos 2021)", "Espera média (min)"
+    hover_data = {"n_municipios": True, "dias_disponiveis": True, "regiao": False}
+    labels = {
+        x_col: x_rot, y_col: y_rot, "regiao": "Região de saúde",
+        "n_municipios": "Municípios", "dias_disponiveis": "Dias observados",
+    }
+    if "minimo_y" in dados.columns:
+        hover_data["minimo_y"] = ":.1f"
+        labels["minimo_y"] = "Espera mín. (min)"
+    if "maximo_y" in dados.columns:
+        hover_data["maximo_y"] = ":.1f"
+        labels["maximo_y"] = "Espera máx. (min)"
+    fig = px.scatter(dados, x=x_col, y=y_col,
                      color="regiao", hover_name="regiao", template="plotly_white",
-                     hover_data={"n_municipios": True, "dias_disponiveis": True, "regiao": False},
-                     labels={"indice_envelhecimento_medio": "Índice médio municipal (Censos 2021)",
-                             "tempo_espera_min": "Espera média (min)", "regiao": "Região de saúde",
-                             "n_municipios": "Municípios", "dias_disponiveis": "Dias observados"})
+                     hover_data=hover_data, labels=labels)
     return fig.update_traces(marker_size=13).update_layout(
         legend=dict(orientation="h", y=-0.26), margin=dict(b=115), height=440)
 
@@ -147,7 +210,9 @@ def mapa_regional(dados, valor, rotulo, *, hover=None):
                   hover_data={"lat": False, "lon": False, "regiao_norm": False, **(hover or {})},
                   color_continuous_scale=["#A15BD4", "#6B21A8", "#3B0764"],
                   zoom=5.1, center={"lat": 39.5, "lon": -8},
-                  labels={valor: rotulo, "indice_envelhecimento_medio": "Índice médio"})
+                  labels={valor: rotulo, "indice_envelhecimento_medio": "Índice médio",
+                          "mediana_envelhecimento": "Índice mediano",
+                          "minimo_y": "Espera mín. (min)", "maximo_y": "Espera máx. (min)"})
     if hasattr(px, "scatter_map"):
         fig = px.scatter_map(dados, map_style="carto-positron", **kwargs)
     else:
