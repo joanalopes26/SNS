@@ -7,12 +7,12 @@ import plotly.express as px
 import streamlit as st
 
 from sns_analise import (
-    MES_CIRURGIA, REGIOES, TIPOS_URGENCIA, demora_agregada, evolucao_cirurgia,
+    MES_CIRURGIA, REGIOES, demora_agregada, evolucao_cirurgia,
     fluxos_mensais, grafico_bimestres, grafico_demografia, grafico_fluxos,
     mapa_regional, normalizar_regiao,
 )
 
-st.set_page_config(page_title="SNS — Assimetrias Regionais", page_icon="🏥", layout="wide")
+st.set_page_config(page_title="SNS — Assimetrias Regionais", layout="wide")
 
 st.markdown("""
 <style>
@@ -160,7 +160,6 @@ demografia["regiao_norm"] = normalizar_regiao(demografia["ars"])
 with st.sidebar:
     st.header("Filtros")
     regiao = st.selectbox("Região de saúde", ["Todas", *REGIOES])
-    tipo = st.selectbox("Tipo de urgência", ["Todos", *TIPOS_URGENCIA.values()])
     disponiveis = cirurgia if regiao == "Todas" else cirurgia[cirurgia["regiao_norm"].eq(regiao)]
     instituicao = st.selectbox("Instituição (cirurgia)", ["Todas", *sorted(disponiveis["instituicao"].unique())])
     meses = sorted(cirurgia.loc[cirurgia["data_parsed"].dt.year.eq(2026), "data_parsed"].unique())
@@ -168,7 +167,7 @@ with st.sidebar:
                                format_func=lambda data: pd.Timestamp(data).strftime("%Y-%m"))
     mes_cirurgia = pd.Timestamp(mes_cirurgia)
     st.caption("Fontes: Portal da Transparência do SNS e INE, Censos 2021.")
-    st.caption("Região: painéis regionais. Tipo: heatmap. Instituição e mês: cirurgia. "
+    st.caption("Região: painéis regionais. Instituição e mês: cirurgia. "
                "Os indicadores do topo e a comparação de fluxos são nacionais e fixos.")
 
 st.markdown('<p class="main-header">Visualização de Dados 2026/2027 · SNS</p>', unsafe_allow_html=True)
@@ -204,16 +203,13 @@ with direita:
     else:
         st.info("A série não tem variação ou meses suficientes para calcular a correlação.")
 
-st.subheader("Atendimentos por tipo de urgência e região")
+st.subheader("Atendimentos de urgência geral por região")
 urgencias_vista = urgencias if regiao == "Todas" else urgencias[urgencias["regiao_norm"].eq(regiao)]
-tipos = {coluna: nome for coluna, nome in TIPOS_URGENCIA.items() if tipo in ("Todos", nome)}
 parciais = st.checkbox("Mostrar totais parciais (consultar cobertura no cursor)", value=False)
-st.plotly_chart(grafico_bimestres(urgencias_vista, tipos, permitir_parciais=parciais), width="stretch")
-st.caption("Cada coluna começa no primeiro mês do bimestre. Uma célula fica vazia se faltar "
-           "alguma instituição da região em qualquer dos dois meses para esse tipo. "
-           "Com totais parciais ativos, somam-se apenas os valores disponíveis dos dois meses, "
-           "indicando a cobertura no cursor. S/d significa sem dados suficientes; não significa zero. "
-           "A fonte não distingue sempre falta de reporte de serviço não prestado.")
+st.plotly_chart(grafico_bimestres(urgencias_vista, {"urgencias_geral": "Geral"}, permitir_parciais=parciais), width="stretch")
+st.caption("Cada coluna começa no primeiro mês do bimestre. Mantém-se apenas a Urgência Geral por ser a única "
+           "com cobertura institucional completa (100%); Pediátrica, Obstétrica e Psiquiátrica foram omitidas "
+           "devido à falta de dados em várias instituições/regiões, impossibilitando conclusões fiáveis.")
 
 st.header("1B · Envelhecimento e tempos de espera")
 st.caption("Censos 2021 e espera de dezembro de 2025 a novembro de 2026. Cada ponto representa "

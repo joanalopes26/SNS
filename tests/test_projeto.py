@@ -94,17 +94,14 @@ class Dashboard(unittest.TestCase):
             self.assertEqual(list(app.exception), [], regiao)
             self.assertEqual([m.value for m in app.metric], metricas)
         app.selectbox[0].select("Todas").run()
-        for tipo in app.selectbox[1].options:
-            app.selectbox[1].select(tipo).run()
-            self.assertEqual(list(app.exception), [], tipo)
-        for indice in range(len(app.selectbox[3].options)):
-            app.selectbox[3].select_index(indice).run()
+        for indice in range(len(app.selectbox[2].options)):
+            app.selectbox[2].select_index(indice).run()
             self.assertEqual(list(app.exception), [], f"mês {indice}")
         # Cada instituição deve funcionar também isoladamente.
-        for instituicao in app.selectbox[2].options:
-            app.selectbox[2].select(instituicao).run()
+        for instituicao in app.selectbox[1].options:
+            app.selectbox[1].select(instituicao).run()
             self.assertEqual(list(app.exception), [], instituicao)
-        app.selectbox[2].select("Todas").run()
+        app.selectbox[1].select("Todas").run()
         maiores = app.dataframe[0].value["Demora (dias)"].tolist()
         self.assertEqual(maiores, sorted(maiores, reverse=True))
         app.radio[0].set_value("Menores demoras").run()
