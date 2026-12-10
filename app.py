@@ -223,19 +223,16 @@ with direita:
 
 st.subheader("Atendimentos de urgência geral por região")
 urgencias_vista = urgencias if regiao == "Todas" else urgencias[urgencias["regiao_norm"].eq(regiao)]
-c_modo, c_parc = st.columns([2, 2])
-modo_heatmap = c_modo.radio(
+modo_heatmap = st.radio(
     "Escala do mapa de calor",
     ["Volume absoluto", "Variação vs. média regional (%)"],
     horizontal=True,
     key="modo_heatmap",
 )
-parciais = c_parc.checkbox("Mostrar totais parciais (consultar cobertura no cursor)", value=False, key="parciais_urg")
 st.plotly_chart(
     grafico_bimestres(
         urgencias_vista,
         {"urgencias_geral": "Geral"},
-        permitir_parciais=parciais,
         relativo=(modo_heatmap != "Volume absoluto"),
     ),
     width="stretch",

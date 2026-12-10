@@ -118,13 +118,10 @@ class Dashboard(unittest.TestCase):
         app.select_slider(key="intervalo_fluxos").set_value((opcoes_fluxos[0], opcoes_fluxos[-1])).run()
         self.assertEqual(list(app.exception), [])
 
-        # Modo relativo do heatmap e totais parciais.
+        # Modo relativo do heatmap.
         app.radio(key="modo_heatmap").set_value("Variação vs. média regional (%)").run()
         self.assertEqual(list(app.exception), [])
         app.radio(key="modo_heatmap").set_value("Volume absoluto").run()
-        app.checkbox(key="parciais_urg").set_value(True).run()
-        self.assertEqual(list(app.exception), [])
-        app.checkbox(key="parciais_urg").set_value(False).run()
 
         # Alternar Média vs. Mediana na demografia.
         app.radio(key="metrica_demo").set_value("Mediana").run()
