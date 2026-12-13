@@ -209,11 +209,12 @@ def selecionar_regiao_mapa(chave_mapa, chave_regiao, regioes):
 
 
 def mostrar_mapa(regional, unidades, valor, rotulo, chave_regiao, regioes, *,
-                 valor_unidades=None, hover_regional=None, hover_unidades=None):
+                 valor_unidades=None, tamanho_regional=None, tamanho_unidades=None,
+                 hover_regional=None, hover_unidades=None):
     regiao = st.session_state.get(chave_regiao)
     if regiao not in regioes:
         chave_mapa = f"{chave_regiao}_mapa"
-        fig = mapa_regional(regional, valor, rotulo, hover=hover_regional)
+        fig = mapa_regional(regional, valor, rotulo, hover=hover_regional, tamanho=tamanho_regional)
         st.plotly_chart(
             fig, key=chave_mapa, width="stretch", selection_mode="points",
             on_select=lambda: selecionar_regiao_mapa(chave_mapa, chave_regiao, regioes),
@@ -227,7 +228,7 @@ def mostrar_mapa(regional, unidades, valor, rotulo, chave_regiao, regioes, *,
         return
     fig = mapa_pontos(
         localizadas, valor_unidades, rotulo, nome="instituicao",
-        hover=hover_unidades, aproximar=True,
+        hover=hover_unidades, aproximar=True, tamanho=tamanho_unidades,
     )
     st.plotly_chart(fig, key=f"{chave_regiao}_unidades_{regiao}", width="stretch")
     por_localizar = len(unidades) - len(localizadas)
@@ -266,8 +267,7 @@ k2.metric("Demora pré-operatória global", f"{demora_global:.2f} dias".replace(
 k3.metric("Regiões com série completa", len(demografia), help="Cobertura diária da série de espera nas urgências.")
 
 st.header("1A · Transferências e atendimentos nas urgências")
-st.caption("Setembro de 2025 a agosto de 2026. A comparação usa os totais nacionais. "
-           "Os atendimentos mensais são obtidos por diferença entre acumulados consecutivos.")
+st.caption("Comparação mensal entre chamadas transferidas do CODU para o SNS 24 e atendimentos nas urgências (set. 2025 – ago. 2026).")
 meses_fluxos = list(fluxos.index)
 col_slider, _ = st.columns([1, 1.4])
 inicio_fluxo, fim_fluxo = col_slider.select_slider(
@@ -298,7 +298,7 @@ with direita:
     else:
         st.info("Seleciona pelo menos 3 meses com variação para calcular a correlação e a linha de tendência.")
 
-st.subheader("Atendimentos de urgência geral por região")
+st.subheader("1A.3 · Pressão sazonal na Urgência Geral por região (bimestres)")
 c_u_sel, c_u_btn = st.columns([3, 1], vertical_alignment="bottom")
 regiao_urgencias = c_u_sel.selectbox("Região no mapa de calor", [TODAS, *REGIOES], key="regiao_urgencias")
 c_u_btn.button(
@@ -323,15 +323,10 @@ st.plotly_chart(
     ),
     width="stretch",
 )
-st.caption("Cada coluna começa no primeiro mês do bimestre. Mantém-se apenas a Urgência Geral por ser a única "
-           "com cobertura institucional completa (100%); Pediátrica, Obstétrica e Psiquiátrica foram omitidas "
-           "devido à falta de dados em várias instituições/regiões, impossibilitando conclusões fiáveis. "
-           "No modo relativo, cada célula mostra o desvio percentual face à média da própria região, "
-           "evidenciando a sazonalidade em regiões de menor volume.")
+st.caption("Volume de atendimentos na Urgência Geral por região e bimestre (ou desvio % face à média de cada região).")
 
 st.header("1B · Envelhecimento e tempos de espera")
-st.caption("Censos 2021 e espera de dezembro de 2025 a novembro de 2026. "
-           "O Algarve ficou fora da comparação por cobertura insuficiente.")
+st.caption("Relação entre o índice de envelhecimento municipal (Censos 2021) e o tempo de espera nas urgências por região.")
 metrica_demo = st.radio(
     "Estatística de síntese (demografia e espera)",
     ["Média", "Mediana"],
@@ -362,11 +357,11 @@ with esquerda:
         ).update_xaxes(tickformat="%m/%Y", nticks=6).update_layout(
             height=370, margin=dict(t=14, b=24, l=8, r=8),
         )
-        st.subheader(f"Espera nas urgências · {regiao_demo}", anchor=False)
+        st.subheader(f"1B.1 · Evolução mensal da espera na urgência · {regiao_demo}", anchor=False)
         st.plotly_chart(fig, width="stretch")
         st.caption("A monitorização histórica publica este indicador por região. O mapa localiza as instituições de urgência da zona.")
     else:
-        st.subheader("Envelhecimento e espera por região", anchor=False)
+        st.subheader("1B.1 · Envelhecimento municipal vs. tempo de espera na urgência", anchor=False)
         fig = grafico_demografia(demografia, metrica=modo_demo, cores=CORES).update_layout(
             showlegend=False, height=370, margin=dict(t=14, b=24, l=8, r=8),
         )
@@ -376,26 +371,27 @@ with esquerda:
         )
         st.caption("Escolhe uma região na legenda para ver a evolução mensal da espera.")
 with direita:
-    st.subheader("Mapa das urgências", anchor=False)
+    st.subheader("1B.2 · Distribuição geográfica da espera e volume de urgências", anchor=False)
     if regiao_demo not in regioes_demo:
         st.caption("Clica numa região do mapa para aproximar e localizar as instituições.")
     mostrar_mapa(
         demografia, juntar_coordenadas(
-            urgencias[["instituicao", "regiao_norm"]].drop_duplicates(),
+            urgencias.groupby(["instituicao", "regiao_norm"], as_index=False)["total_urgencias"].sum(),
             "atendimentos-por-tipo-de-urgencia-hospitalar-link",
         ),
         col_esp, rot_esp, "regiao_demo", regioes_demo,
+        tamanho_regional=col_esp,
+        tamanho_unidades="total_urgencias",
         hover_regional={col_env: ":.1f", "minimo_y": ":.1f", "maximo_y": ":.1f", "ars": False},
+        hover_unidades={"total_urgencias": ":,.0f"},
     )
 medidas_demografia = demografia[[col_env, col_esp]]
 pearson_demografia = medidas_demografia.corr().iloc[0, 1]
 spearman_demografia = medidas_demografia.corr(method="spearman").iloc[0, 1]
-st.caption(f"Estatística ativa: {metrica_demo}. No conjunto das quatro regiões, Pearson = {pearson_demografia:.2f} "
-           f"e Spearman = {spearman_demografia:.2f}. As observações municipais e diárias têm pesos iguais.")
+st.caption(f"Estatística ativa: {metrica_demo} · Pearson = {pearson_demografia:.2f} | Spearman = {spearman_demografia:.2f} (4 regiões).")
 
 st.header("2 · Demora pré-operatória")
-st.caption("A demora é o número total de dias de internamento antes da cirurgia dividido pelos episódios elegíveis. "
-           "Os valores são acumulados desde janeiro.")
+st.caption("Evolução, distribuição regional e análise por instituição dos dias de internamento antes da cirurgia.")
 meses = sorted(cirurgia.loc[cirurgia["data_parsed"].dt.year.eq(2026), "data_parsed"].unique())
 mes_cirurgia = st.selectbox(
     "Acumulado cirúrgico até", meses, index=len(meses) - 1,
@@ -409,7 +405,7 @@ hospitais_mes = demora_agregada(cirurgia_mes_nac, ["instituicao", "regiao_norm"]
 
 esquerda, direita = st.columns(2)
 with esquerda:
-    st.subheader("Evolução da demora", anchor=False)
+    st.subheader("2A.1 · Evolução da demora pré-operatória (2025 vs. 2026)", anchor=False)
     c_e_sel, c_e_btn = st.columns([3, 1.2], vertical_alignment="bottom")
     regiao_evolucao = c_e_sel.multiselect(
         "Regiões na evolução (vazio = todas)", REGIOES, default=[], key="regiao_evolucao",
@@ -441,7 +437,7 @@ with esquerda:
     else:
         st.info("Seleciona pelo menos um ano para ver a evolução.")
 with direita:
-    st.subheader(f"Mapa da demora · {mes_cirurgia:%Y-%m}", anchor=False)
+    st.subheader(f"2A.2 · Demora pré-operatória por região e instituição · {mes_cirurgia:%Y-%m}", anchor=False)
     regioes_mapa = [regiao for regiao in REGIOES if regiao in demora_regional["regiao_norm"].values]
     if regioes_mapa:
         c_m_sel, c_m_btn = st.columns([3, 1.2], vertical_alignment="bottom")
@@ -464,7 +460,7 @@ with direita:
     else:
         st.info("Sem episódios elegíveis no período selecionado.")
 
-st.subheader("Comparação por instituição")
+st.subheader("2A.3 · Ranking de instituições por demora pré-operatória")
 c_regiao, c_btn_rank, c_nome = st.columns([1.4, 0.8, 2], vertical_alignment="bottom")
 regiao_ranking = c_regiao.selectbox("Zona das instituições", [TODAS, *REGIOES], key="regiao_ranking")
 c_btn_rank.button(
@@ -513,7 +509,7 @@ else:
     st.info("Nenhuma instituição encontrada para a zona e pesquisa selecionadas.")
 
 if not hospitais_contexto.empty:
-    st.subheader("Distribuição da demora e relação com o volume")
+    st.subheader("2A.3 & 2A.4 · Distribuição regional e relação volume vs. demora")
     c_ref, c_ols, c_rot, c_ep = st.columns([1.2, 0.8, 0.9, 1.1])
     mostrar_ref = c_ref.checkbox(
         "Linha de referência (média nacional)", value=True, key="ref_cirurgia",

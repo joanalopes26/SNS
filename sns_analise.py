@@ -203,10 +203,10 @@ def grafico_demografia(dados, *, metrica="media", cores=None):
         legend=dict(orientation="h", y=-0.26), margin=dict(b=115), height=440)
 
 
-def mapa_regional(dados, valor, rotulo, *, hover=None):
+def mapa_regional(dados, valor, rotulo, *, hover=None, tamanho=None):
     dados = dados.assign(lat=dados["regiao_norm"].map({r: p[0] for r, p in COORDENADAS.items()}),
                          lon=dados["regiao_norm"].map({r: p[1] for r, p in COORDENADAS.items()}))
-    return mapa_pontos(dados, valor, rotulo, nome="regiao_norm", hover=hover)
+    return mapa_pontos(dados, valor, rotulo, nome="regiao_norm", hover=hover, tamanho=tamanho)
 
 
 def coordenadas_instituicoes(dados):
@@ -221,9 +221,9 @@ def coordenadas_instituicoes(dados):
             [chave + ["lat", "lon"]])
 
 
-def mapa_pontos(dados, valor, rotulo, *, nome, hover=None, aproximar=False):
+def mapa_pontos(dados, valor, rotulo, *, nome, hover=None, aproximar=False, tamanho=None):
     dados = dados.dropna(subset=["lat", "lon"])
-    centro, zoom = {"lat": 39.2, "lon": -8.1}, 4.65
+    centro, zoom = {"lat": 39.55, "lon": -8.1}, 5.3
     if aproximar and not dados.empty:
         centro = {"lat": (dados["lat"].min() + dados["lat"].max()) / 2,
                   "lon": (dados["lon"].min() + dados["lon"].max()) / 2}
@@ -234,20 +234,25 @@ def mapa_pontos(dados, valor, rotulo, *, nome, hover=None, aproximar=False):
     kwargs = dict(lat="lat", lon="lon", color=valor, hover_name=nome,
                   custom_data=["regiao_norm"],
                   hover_data={"lat": False, "lon": False, "regiao_norm": False, **(hover or {})},
-                  color_continuous_scale=["#A15BD4", "#6B21A8", "#3B0764"],
+                  color_continuous_scale=["#DDD6FE", "#A855F7", "#6B21A8", "#2E1065"],
                   color_discrete_sequence=["#6B21A8"],
                   zoom=zoom, center=centro,
                   labels={valor: rotulo, "indice_envelhecimento_medio": "Índice médio",
                           "mediana_envelhecimento": "Índice mediano",
                           "minimo_y": "Espera mín. (min)", "maximo_y": "Espera máx. (min)",
-                          "n_episodios": "Episódios"})
+                          "n_episodios": "Episódios", "total_urgencias": "Atendimentos (12m)"})
+    if tamanho:
+        kwargs["size"] = tamanho
+        kwargs["size_max"] = 22
     if hasattr(px, "scatter_map"):
-        fig = px.scatter_map(dados, map_style="carto-positron", **kwargs)
+        fig = px.scatter_map(dados, map_style="carto-voyager", **kwargs)
         fig.update_layout(map_domain_y=[0.23, 1] if valor else [0, 1])
     else:
-        fig = px.scatter_mapbox(dados, mapbox_style="carto-positron", **kwargs)
+        fig = px.scatter_mapbox(dados, mapbox_style="carto-voyager", **kwargs)
         fig.update_layout(mapbox_domain_y=[0.23, 1] if valor else [0, 1])
-    return fig.update_traces(marker_size=13 if aproximar else 19, marker_opacity=1).update_layout(
+    if tamanho is None:
+        fig.update_traces(marker_size=13 if aproximar else 19)
+    return fig.update_traces(marker_opacity=0.85 if tamanho else 1).update_layout(
         height=370, margin=dict(t=0, b=12, l=0, r=0), uirevision=nome,
         coloraxis_colorbar=dict(orientation="h", x=0.5, xanchor="center", y=0.02,
                                yanchor="bottom", title_side="top", len=0.86, thickness=9))
