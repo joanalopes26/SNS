@@ -154,6 +154,24 @@ def aplicar_regiao_global(origem_key: str) -> None:
     st.session_state["instituicao_ranking"] = TODAS
 
 
+def selecionar_regiao_scatter(chave_scatter: str, chave_regiao: str, regioes: list[str]) -> None:
+    pontos = st.session_state.get(chave_scatter, {}).get("selection", {}).get("points", [])
+    if not pontos:
+        return
+    regiao = pontos[0].get("hovertext")
+    if regiao in regioes:
+        st.session_state[chave_regiao] = regiao
+
+
+def selecionar_instituicao_scatter(chave_scatter: str, opcoes: list[str]) -> None:
+    pontos = st.session_state.get(chave_scatter, {}).get("selection", {}).get("points", [])
+    if not pontos:
+        return
+    nome = pontos[0].get("hovertext")
+    if nome in opcoes:
+        st.session_state["instituicao_ranking"] = nome
+
+
 @st.cache_data(show_spinner=False)
 def ler_csv(caminho, versao):
     dados = pd.read_csv(caminho)
@@ -352,7 +370,10 @@ with esquerda:
         fig = grafico_demografia(demografia, metrica=modo_demo, cores=CORES).update_layout(
             showlegend=False, height=370, margin=dict(t=14, b=24, l=8, r=8),
         )
-        st.plotly_chart(fig, width="stretch")
+        st.plotly_chart(
+            fig, key="scatter_demografia", width="stretch", selection_mode="points",
+            on_select=lambda: selecionar_regiao_scatter("scatter_demografia", "regiao_demo", regioes_demo),
+        )
         st.caption("Escolhe uma região na legenda para ver a evolução mensal da espera.")
 with direita:
     st.subheader("Mapa das urgências", anchor=False)
@@ -493,10 +514,12 @@ else:
 
 if not hospitais_contexto.empty:
     st.subheader("Distribuição da demora e relação com o volume")
-    c_ref, c_ep = st.columns([1.2, 1])
+    c_ref, c_ols, c_rot, c_ep = st.columns([1.2, 0.8, 0.9, 1.1])
     mostrar_ref = c_ref.checkbox(
-        "Mostrar linha de referência (média nacional do período)", value=True, key="ref_cirurgia",
+        "Linha de referência (média nacional)", value=True, key="ref_cirurgia",
     )
+    mostrar_ols = c_ols.checkbox("Linha de tendência (OLS)", value=False, key="ols_cirurgia")
+    mostrar_rotulos = c_rot.checkbox("Rótulos nos extremos", value=False, key="rotulos_cirurgia")
     max_ep = int(hospitais_contexto["n_episodios"].max() // 2)
     if len(hospitais_contexto) > 1 and max_ep >= 100:
         min_ep = c_ep.slider(
@@ -511,12 +534,25 @@ if not hospitais_contexto.empty:
         hospitais_contexto, x="regiao_norm", y="demora_media", points="outliers",
         hover_name="instituicao", template="plotly_white", labels=rotulos,
     )
+    usar_ols = mostrar_ols and len(hosp_scat) >= 3 and hosp_scat[["n_episodios", "demora_media"]].nunique().min() > 1
     fig_scat = px.scatter(
         hosp_scat, x="n_episodios", y="demora_media", color="regiao_norm",
         hover_name="instituicao", template="plotly_white", labels=rotulos,
-        color_discrete_map=CORES,
+        color_discrete_map=CORES, trendline="ols" if usar_ols else None,
     )
     fig_scat.update_layout(legend=dict(orientation="h", x=0, y=-0.26, title_text=""))
+    if mostrar_rotulos and not hosp_scat.empty:
+        extremos = pd.concat([
+            hosp_scat.nlargest(3, "demora_media"),
+            hosp_scat.nsmallest(3, "demora_media"),
+            hosp_scat.nlargest(1, "n_episodios"),
+        ]).drop_duplicates(subset=["instituicao"])
+        fig_scat.add_trace(go.Scatter(
+            x=extremos["n_episodios"], y=extremos["demora_media"],
+            mode="text", text=extremos["instituicao"].str.replace("Unidade Local de Saúde ", "ULS ").str.replace(", EPE", ""),
+            textposition="top center", textfont=dict(size=10, color="#334155"),
+            showlegend=False, hoverinfo="skip",
+        ))
     if instituicao != TODAS:
         foco = ranking.iloc[0]
         marcador = dict(color="#DC2626", size=14, symbol="diamond", line=dict(color="white", width=1.5))
@@ -540,7 +576,10 @@ if not hospitais_contexto.empty:
                 annotation_text=f"Média nacional: {ref_nacional:.2f} d", annotation_position="top right",
             )
     esquerda.plotly_chart(fig_box, width="stretch")
-    direita.plotly_chart(fig_scat, width="stretch")
+    direita.plotly_chart(
+        fig_scat, key="scatter_cirurgia", width="stretch", selection_mode="points",
+        on_select=lambda: selecionar_instituicao_scatter("scatter_cirurgia", opcoes_instituicao),
+    )
     st.caption("Cada instituição tem o mesmo peso no boxplot. Uma pesquisa com um único resultado destaca essa instituição com um diamante.")
     if len(hosp_scat) >= 3 and hosp_scat[["n_episodios", "demora_media"]].nunique().min() > 1:
         associacao = hosp_scat["n_episodios"].corr(hosp_scat["demora_media"])
