@@ -403,17 +403,16 @@ with direita:
 st.subheader("Comparação por instituição")
 c_regiao, c_nome = st.columns([1, 2])
 regiao_ranking = c_regiao.selectbox("Zona das instituições", [TODAS, *REGIOES], key="regiao_ranking")
-pesquisa = normalizar_pesquisa(c_nome.text_input(
-    "Pesquisar instituição pelo nome", placeholder="Ex.: São João, Coimbra ou Algarve", key="pesquisa_ranking",
-))
 hospitais_contexto = hospitais_mes.dropna(subset=["demora_media"])
 if regiao_ranking != TODAS:
     hospitais_contexto = hospitais_contexto[hospitais_contexto["regiao_norm"].eq(regiao_ranking)]
-ranking = hospitais_contexto
-if pesquisa:
-    nomes = ranking["instituicao"].map(normalizar_pesquisa)
-    ranking = ranking[nomes.str.contains(pesquisa, regex=False)]
-instituicao = ranking.iloc[0]["instituicao"] if pesquisa and len(ranking) == 1 else TODAS
+opcoes_instituicao = [TODAS, *sorted(hospitais_contexto["instituicao"].unique())]
+instituicao = c_nome.selectbox(
+    "Instituição",
+    opcoes_instituicao,
+    key="instituicao_ranking",
+)
+ranking = hospitais_contexto if instituicao == TODAS else hospitais_contexto[hospitais_contexto["instituicao"].eq(instituicao)]
 
 rotulos = {"regiao_norm": "Região de saúde", "demora_media": "Demora (dias)", "n_episodios": "Episódios"}
 
@@ -482,23 +481,6 @@ if not hospitais_contexto.empty:
         associacao = hospitais_contexto["n_episodios"].corr(hospitais_contexto["demora_media"])
         st.caption(f"Pearson = {associacao:.2f} entre volume e demora, em {len(hospitais_contexto)} instituições.")
 
-st.header("Principais conclusões")
-st.caption("Fluxos e demografia usam o âmbito completo das análises. A conclusão cirúrgica compara as regiões no mês selecionado.")
-if len(comparacao_nacional) >= 3 and pd.notna(pearson_nacional):
-    st.markdown(f"- **Fluxos:** Pearson = {pearson_nacional:.3f}, em {len(comparacao_nacional)} meses. "
-                "A associação entre transferências e atendimentos não permite seguir os mesmos doentes "
-                "nem demonstrar causalidade; um ciclo anual não confirma sazonalidade.")
-st.markdown(f"- **Demografia ({metrica_demo.lower()}):** Pearson = {pearson_demografia:.3f}, em {len(demografia)} regiões. "
-            "Esta comparação não sustenta uma associação positiva entre envelhecimento e espera. "
-            "O Algarve fica excluído por cobertura insuficiente; as observações municipais e diárias "
-            "não são ponderadas pela população ou pelo número de doentes.")
-if not demora_regional.empty:
-    maior = demora_regional.loc[demora_regional["demora_media"].idxmax()]
-    menor = demora_regional.loc[demora_regional["demora_media"].idxmin()]
-    st.markdown(f"- **Cirurgia até {mes_cirurgia:%Y-%m}:** maior demora em {maior['regiao_norm']} "
-                f"({maior['demora_media']:.2f} dias); menor em {menor['regiao_norm']} "
-                f"({menor['demora_media']:.2f} dias). "
-                "O indicador mede dias de internamento antes da cirurgia, não o tempo em lista de espera.")
 with st.expander("Fontes, cobertura e limites da interpretação"):
     st.markdown("""
     - [Transferências CODU → SNS 24](https://transparencia.sns.gov.pt/explore/dataset/sns24/)

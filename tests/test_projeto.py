@@ -175,16 +175,15 @@ class Dashboard(unittest.TestCase):
         app.button_group(key="anos_cirurgia").set_value([2025, 2026]).run()
 
         app.selectbox(key="regiao_ranking").select("Centro").run()
-        app.text_input(key="pesquisa_ranking").set_value("dao lafoes").run()
+        self.assertEqual(list(app.exception), [])
+        opcoes_centro = app.selectbox(key="instituicao_ranking").options
+        dao_lafoes = next(o for o in opcoes_centro if "Dão-Lafões" in o)
+        app.selectbox(key="instituicao_ranking").select(dao_lafoes).run()
         self.assertEqual(list(app.exception), [])
         pesquisa = app.dataframe[0].value
         self.assertEqual(pesquisa["Região de saúde"].tolist(), ["Centro"])
         self.assertIn("Dão-Lafões", pesquisa["Instituição"].iloc[0])
-        app.selectbox(key="regiao_ranking").select("Norte").run()
-        self.assertEqual(list(app.exception), [])
-        self.assertEqual(len(app.dataframe), 0)
-        self.assertTrue(any("Nenhuma instituição encontrada" in aviso.value for aviso in app.info))
-        app.text_input(key="pesquisa_ranking").set_value("").run()
+        app.selectbox(key="instituicao_ranking").select("Todas").run()
         app.selectbox(key="regiao_ranking").select("Todas").run()
 
         # Linha de referência, Top N ajustável e ordenação.
