@@ -159,12 +159,15 @@ class Dashboard(unittest.TestCase):
             self.assertGreater(fig["layout"]["map"]["zoom"], 5)
         app.selectbox(key="regiao_mapa_cirurgia").select("Todas").run()
 
-        for regiao in app.selectbox(key="regiao_evolucao").options[1:]:
-            app.selectbox(key="regiao_evolucao").select(regiao).run()
+        for regiao in app.multiselect(key="regiao_evolucao").options:
+            app.multiselect(key="regiao_evolucao").set_value([regiao]).run()
             chave = f"evolucao_{regiao}"
             for instituicao in app.selectbox(key=chave).options[1:]:
                 app.selectbox(key=chave).select(instituicao).run()
                 self.assertEqual(list(app.exception), [], instituicao)
+        app.multiselect(key="regiao_evolucao").set_value(["Norte", "Algarve"]).run()
+        self.assertEqual(list(app.exception), [])
+        app.multiselect(key="regiao_evolucao").set_value(["Algarve"]).run()
         app.button_group(key="anos_cirurgia").set_value([2026]).run()
         fig = json.loads(app.get("plotly_chart")[5].proto.spec)
         self.assertEqual(len(fig["data"]), 1)
