@@ -1,5 +1,6 @@
 """Dashboard do projeto de Visualização de Dados sobre o SNS."""
 
+import unicodedata
 from pathlib import Path
 
 import pandas as pd
@@ -8,9 +9,9 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from sns_analise import (
-    MES_CIRURGIA, REGIOES, demora_agregada, evolucao_cirurgia,
+    MES_CIRURGIA, REGIOES, coordenadas_instituicoes, demora_agregada, evolucao_cirurgia,
     fluxos_mensais, grafico_bimestres, grafico_demografia, grafico_fluxos,
-    mapa_regional, normalizar_regiao,
+    mapa_pontos, mapa_regional, normalizar_regiao,
 )
 
 st.set_page_config(page_title="SNS — Assimetrias Regionais", layout="wide")
@@ -20,7 +21,7 @@ st.markdown("""
     /* Header */
     .main-header {
         font-size: 0.75rem;
-        color: #6B21A8;
+        color: inherit;
         text-transform: uppercase;
         letter-spacing: 2px;
         margin-bottom: 0;
@@ -123,17 +124,19 @@ st.markdown("""
         margin-top: 4px;
     }
 
-    /* Hide default streamlit padding */
-    .block-container { padding-top: 1.5rem; }
+    .block-container { padding-top: 3.75rem; }
     div[data-testid="stMetric"] { background: #F5F3FF; color: #1E1B4B; border: 1px solid #A78BFA; border-radius: 12px; padding: 12px; }
     div[data-testid="stMetric"] * { color: #1E1B4B !important; }
-    div[data-testid="stMetricLabel"] { white-space: normal; }
+    div[data-testid="stMetricLabel"] p { white-space: normal; }
 </style>
 """, unsafe_allow_html=True)
 
 
 
 PASTA = Path(__file__).resolve().parent / "data" / "prepared"
+CORES = dict(zip(REGIOES, ["#3383E5", "#EF6345", "#0CA984", "#9C61E1", "#D98A29"]))
+CORES_LEGENDA = dict(zip(REGIOES, ["blue", "red", "green", "violet", "orange"]))
+TODAS = "Todas"
 
 
 @st.cache_data(show_spinner=False)
@@ -152,24 +155,64 @@ def carregar(nome):
     return ler_csv(caminho, caminho.stat().st_mtime_ns)
 
 
+@st.cache_data(show_spinner=False)
+def ler_coordenadas(caminho, versao):
+    colunas = ["tempo", "regiao", "instituicao", "localizacao_geografica"]
+    return coordenadas_instituicoes(pd.read_csv(caminho, sep=";", usecols=colunas))
+
+
+def juntar_coordenadas(dados, nome):
+    caminho = PASTA.parent / "raw" / f"{nome}.csv"
+    if not caminho.is_file():
+        return dados.assign(lat=float("nan"), lon=float("nan"))
+    coordenadas = ler_coordenadas(caminho, caminho.stat().st_mtime_ns)
+    return dados.merge(coordenadas, on=["regiao_norm", "instituicao"], how="left", validate="one_to_one")
+
+
+def selecionar_regiao_mapa(chave_mapa, chave_regiao, regioes):
+    pontos = st.session_state[chave_mapa]["selection"]["points"]
+    if pontos and pontos[0]["customdata"][0] in regioes:
+        st.session_state[chave_regiao] = pontos[0]["customdata"][0]
+
+
+def mostrar_mapa(regional, unidades, valor, rotulo, chave_regiao, regioes, *,
+                 valor_unidades=None, hover_regional=None, hover_unidades=None):
+    regiao = st.session_state.get(chave_regiao)
+    if regiao not in regioes:
+        chave_mapa = f"{chave_regiao}_mapa"
+        fig = mapa_regional(regional, valor, rotulo, hover=hover_regional)
+        st.plotly_chart(
+            fig, key=chave_mapa, width="stretch", selection_mode="points",
+            on_select=lambda: selecionar_regiao_mapa(chave_mapa, chave_regiao, regioes),
+        )
+        return
+
+    unidades = unidades[unidades["regiao_norm"].eq(regiao)]
+    localizadas = unidades.dropna(subset=["lat", "lon"])
+    if localizadas.empty:
+        st.info("Sem instituições georreferenciadas para esta região no período selecionado.")
+        return
+    fig = mapa_pontos(
+        localizadas, valor_unidades, rotulo, nome="instituicao",
+        hover=hover_unidades, aproximar=True,
+    )
+    st.plotly_chart(fig, key=f"{chave_regiao}_unidades_{regiao}", width="stretch")
+    por_localizar = len(unidades) - len(localizadas)
+    nota = f" · {por_localizar} sem coordenadas" if por_localizar else ""
+    st.caption(f"{regiao} · {len(localizadas)} no mapa{nota}")
+
+
+def normalizar_pesquisa(texto):
+    normalizado = unicodedata.normalize("NFKD", texto.casefold())
+    sem_acentos = "".join(letra for letra in normalizado if not unicodedata.combining(letra))
+    return " ".join("".join(letra if letra.isalnum() else " " for letra in sem_acentos).split())
+
+
 sns24 = carregar("sns24_12m")
 urgencias = carregar("urgencias_12m")
 cirurgia = carregar("cirurgia_periodo")
 demografia = carregar("demografia_tempos_espera")
 demografia["regiao_norm"] = normalizar_regiao(demografia["ars"])
-
-with st.sidebar:
-    st.header("Filtros")
-    regiao = st.selectbox("Região de saúde", ["Todas", *REGIOES])
-    disponiveis = cirurgia if regiao == "Todas" else cirurgia[cirurgia["regiao_norm"].eq(regiao)]
-    instituicao = st.selectbox("Instituição (cirurgia)", ["Todas", *sorted(disponiveis["instituicao"].unique())])
-    meses = sorted(cirurgia.loc[cirurgia["data_parsed"].dt.year.eq(2026), "data_parsed"].unique())
-    mes_cirurgia = st.selectbox("Acumulado cirúrgico até", meses, index=len(meses) - 1,
-                               format_func=lambda data: pd.Timestamp(data).strftime("%Y-%m"))
-    mes_cirurgia = pd.Timestamp(mes_cirurgia)
-    st.caption("Fontes: Portal da Transparência do SNS e INE, Censos 2021.")
-    st.caption("Região: painéis regionais. Instituição e mês: cirurgia. "
-               "Os indicadores do topo e a comparação de fluxos são nacionais e fixos.")
 
 st.markdown('<p class="main-header">Visualização de Dados 2026/2027 · SNS</p>', unsafe_allow_html=True)
 st.title("Assimetrias regionais na capacidade de resposta do SNS")
@@ -187,7 +230,7 @@ demora_global = cirurgia_agosto["n_dias"].sum() / cirurgia_agosto["n_episodios"]
 k1, k2, k3 = st.columns(3)
 k1.metric("Atendimentos nas urgências", f"{fluxos['total_urgencias'].sum(min_count=1):,.0f}".replace(",", " "))
 k2.metric("Demora pré-operatória global", f"{demora_global:.2f} dias".replace(".", ","))
-k3.metric("Regiões com cobertura diária completa", len(demografia))
+k3.metric("Regiões com série completa", len(demografia), help="Cobertura diária da série de espera nas urgências.")
 
 st.header("1A · Transferências e atendimentos nas urgências")
 st.caption("Setembro de 2025 a agosto de 2026. A comparação usa os totais nacionais. "
@@ -222,7 +265,8 @@ with direita:
         st.info("Seleciona pelo menos 3 meses com variação para calcular a correlação e a linha de tendência.")
 
 st.subheader("Atendimentos de urgência geral por região")
-urgencias_vista = urgencias if regiao == "Todas" else urgencias[urgencias["regiao_norm"].eq(regiao)]
+regiao_urgencias = st.selectbox("Região no mapa de calor", [TODAS, *REGIOES], key="regiao_urgencias")
+urgencias_vista = urgencias if regiao_urgencias == TODAS else urgencias[urgencias["regiao_norm"].eq(regiao_urgencias)]
 modo_heatmap = st.radio(
     "Escala do mapa de calor",
     ["Volume absoluto", "Variação vs. média regional (%)"],
@@ -244,8 +288,8 @@ st.caption("Cada coluna começa no primeiro mês do bimestre. Mantém-se apenas 
            "evidenciando a sazonalidade em regiões de menor volume.")
 
 st.header("1B · Envelhecimento e tempos de espera")
-st.caption("Censos 2021 e espera de dezembro de 2025 a novembro de 2026. Cada ponto representa "
-           "uma região de saúde. O Algarve ficou fora da comparação por cobertura insuficiente.")
+st.caption("Censos 2021 e espera de dezembro de 2025 a novembro de 2026. "
+           "O Algarve ficou fora da comparação por cobertura insuficiente.")
 metrica_demo = st.radio(
     "Estatística de síntese (demografia e espera)",
     ["Média", "Mediana"],
@@ -257,16 +301,47 @@ if metrica_demo == "Mediana":
 else:
     col_env, col_esp, rot_esp, modo_demo = "indice_envelhecimento_medio", "tempo_espera_min", "Espera média (min)", "media"
 
-demografia_vista = demografia if regiao == "Todas" else demografia[demografia["regiao_norm"].eq(regiao)]
-if demografia_vista.empty:
-    st.info("A região selecionada não dispõe de cobertura diária completa para esta comparação.")
-else:
-    esquerda, direita = st.columns(2)
-    esquerda.plotly_chart(grafico_demografia(demografia_vista, metrica=modo_demo), width="stretch")
-    direita.plotly_chart(mapa_regional(
-        demografia_vista, col_esp, rot_esp,
-        hover={col_env: ":.1f", "minimo_y": ":.1f", "maximo_y": ":.1f", "ars": False},
-    ), width="stretch")
+regioes_demo = [regiao for regiao in REGIOES if regiao in demografia["regiao_norm"].values]
+regiao_demo = st.segmented_control(
+    "Legenda · Região de saúde", [TODAS, *regioes_demo], default=TODAS, key="regiao_demo",
+    format_func=lambda regiao: f":{CORES_LEGENDA[regiao]}[●] {regiao}" if regiao != TODAS else regiao,
+)
+esquerda, direita = st.columns(2)
+with esquerda:
+    if regiao_demo in regioes_demo:
+        espera = carregar("tempos_espera_comparaveis")
+        espera = espera[normalizar_regiao(espera["ars"]).eq(regiao_demo)].assign(
+            mes=lambda dados: pd.to_datetime(dados["mes"])
+        ).sort_values("mes")
+        fig = px.line(
+            espera, x="mes", y=col_esp, markers=True, template="plotly_white",
+            color_discrete_sequence=[CORES[regiao_demo]], labels={"mes": "Mês", col_esp: rot_esp},
+            hover_data={col_esp: ":.1f", "dias_disponiveis": True},
+        ).update_xaxes(tickformat="%m/%Y", nticks=6).update_layout(
+            height=370, margin=dict(t=14, b=24, l=8, r=8),
+        )
+        st.subheader(f"Espera nas urgências · {regiao_demo}", anchor=False)
+        st.plotly_chart(fig, width="stretch")
+        st.caption("A monitorização histórica publica este indicador por região. O mapa localiza as instituições de urgência da zona.")
+    else:
+        st.subheader("Envelhecimento e espera por região", anchor=False)
+        fig = grafico_demografia(demografia, metrica=modo_demo, cores=CORES).update_layout(
+            showlegend=False, height=370, margin=dict(t=14, b=24, l=8, r=8),
+        )
+        st.plotly_chart(fig, width="stretch")
+        st.caption("Escolhe uma região na legenda para ver a evolução mensal da espera.")
+with direita:
+    st.subheader("Mapa das urgências", anchor=False)
+    if regiao_demo not in regioes_demo:
+        st.caption("Clica numa região do mapa para aproximar e localizar as instituições.")
+    mostrar_mapa(
+        demografia, juntar_coordenadas(
+            urgencias[["instituicao", "regiao_norm"]].drop_duplicates(),
+            "atendimentos-por-tipo-de-urgencia-hospitalar-link",
+        ),
+        col_esp, rot_esp, "regiao_demo", regioes_demo,
+        hover_regional={col_env: ":.1f", "minimo_y": ":.1f", "maximo_y": ":.1f", "ars": False},
+    )
 medidas_demografia = demografia[[col_env, col_esp]]
 pearson_demografia = medidas_demografia.corr().iloc[0, 1]
 spearman_demografia = medidas_demografia.corr(method="spearman").iloc[0, 1]
@@ -274,127 +349,141 @@ st.caption(f"Estatística ativa: {metrica_demo}. No conjunto das quatro regiões
            f"e Spearman = {spearman_demografia:.2f}. As observações municipais e diárias têm pesos iguais.")
 
 st.header("2 · Demora pré-operatória")
-st.caption(f"A linha compara acumulados de janeiro até ao mês {mes_cirurgia.month} em 2025 e 2026. "
-           f"O mapa e os gráficos por instituição usam janeiro a {mes_cirurgia:%Y-%m}. "
-           "A demora é o total de dias antes "
-           "da cirurgia em internamento dividido pelos episódios elegíveis.")
-cirurgia_vista = disponiveis if instituicao == "Todas" else disponiveis[disponiveis["instituicao"].eq(instituicao)]
-agosto = cirurgia_vista[cirurgia_vista["data_parsed"].eq(mes_cirurgia)]
-agosto_contexto = disponiveis[disponiveis["data_parsed"].eq(mes_cirurgia)]
-hospitais_contexto = demora_agregada(agosto_contexto, ["instituicao", "regiao_norm"]).dropna(subset=["demora_media"])
+st.caption("A demora é o número total de dias de internamento antes da cirurgia dividido pelos episódios elegíveis. "
+           "Os valores são acumulados desde janeiro.")
+meses = sorted(cirurgia.loc[cirurgia["data_parsed"].dt.year.eq(2026), "data_parsed"].unique())
+mes_cirurgia = st.selectbox(
+    "Acumulado cirúrgico até", meses, index=len(meses) - 1,
+    format_func=lambda data: pd.Timestamp(data).strftime("%Y-%m"), key="mes_cirurgia",
+)
 cirurgia_mes_nac = cirurgia[cirurgia["data_parsed"].eq(mes_cirurgia)]
 ep_nac = cirurgia_mes_nac["n_episodios"].sum()
 ref_nacional = cirurgia_mes_nac["n_dias"].sum() / ep_nac if ep_nac > 0 else float("nan")
+demora_regional = demora_agregada(cirurgia_mes_nac, "regiao_norm").dropna(subset=["demora_media"])
+hospitais_mes = demora_agregada(cirurgia_mes_nac, ["instituicao", "regiao_norm"])
 
 esquerda, direita = st.columns(2)
-esquerda.plotly_chart(evolucao_cirurgia(cirurgia_vista, mes_cirurgia.month), width="stretch")
-demora_regional = demora_agregada(agosto, "regiao_norm").dropna(subset=["demora_media"])
-if demora_regional.empty:
-    direita.info("Sem episódios elegíveis no período selecionado.")
-else:
-    direita.plotly_chart(mapa_regional(demora_regional, "demora_media", "Demora (dias)"), width="stretch")
-
-if not hospitais_contexto.empty:
-    mostrar_ref = st.checkbox(
-        "Mostrar linha de referência (média nacional do período)",
-        value=True,
-        key="ref_cirurgia",
-    )
-    esquerda, direita = st.columns(2)
-    rotulos = {"regiao_norm": "Região de saúde", "demora_media": "Demora (dias)", "n_episodios": "Episódios"}
-
-    if instituicao == "Todas":
-        fig_box = px.box(
-            hospitais_contexto, x="regiao_norm", y="demora_media", points="outliers",
-            hover_name="instituicao", template="plotly_white", labels=rotulos,
+with esquerda:
+    st.subheader("Evolução da demora", anchor=False)
+    regiao_evolucao = st.selectbox("Região da evolução", [TODAS, *REGIOES], key="regiao_evolucao")
+    cirurgia_vista = cirurgia
+    if regiao_evolucao != TODAS:
+        cirurgia_vista = cirurgia[cirurgia["regiao_norm"].eq(regiao_evolucao)]
+        instituicoes = sorted(cirurgia_vista["instituicao"].unique())
+        foco_evolucao = st.selectbox(
+            "Instituição da evolução", [TODAS, *instituicoes], key=f"evolucao_{regiao_evolucao}",
         )
-        fig_scat = px.scatter(
-            hospitais_contexto, x="n_episodios", y="demora_media", color="regiao_norm",
-            hover_name="instituicao", template="plotly_white", labels=rotulos,
+        if foco_evolucao != TODAS:
+            cirurgia_vista = cirurgia_vista[cirurgia_vista["instituicao"].eq(foco_evolucao)]
+    anos = st.segmented_control(
+        "Anos em comparação", [2025, 2026], selection_mode="multi", default=[2025, 2026],
+        format_func=str, key="anos_cirurgia",
+    )
+    if anos:
+        fig = evolucao_cirurgia(cirurgia_vista, mes_cirurgia.month, anos=anos, cores=CORES)
+        st.plotly_chart(fig, width="stretch")
+    else:
+        st.info("Seleciona pelo menos um ano para ver a evolução.")
+with direita:
+    st.subheader(f"Mapa da demora · {mes_cirurgia:%Y-%m}", anchor=False)
+    regioes_mapa = [regiao for regiao in REGIOES if regiao in demora_regional["regiao_norm"].values]
+    if regioes_mapa:
+        regiao_mapa = st.selectbox("Região do mapa cirúrgico", [TODAS, *regioes_mapa], key="regiao_mapa_cirurgia")
+        if regiao_mapa == TODAS:
+            st.caption("Clica numa região para ver a demora de cada instituição.")
+        mostrar_mapa(
+            demora_regional,
+            juntar_coordenadas(hospitais_mes, "demora-media-antes-da-cirurgia"),
+            "demora_media", "Demora (dias)", "regiao_mapa_cirurgia", regioes_mapa,
+            valor_unidades="demora_media", hover_unidades={"n_episodios": ":,.0f", "n_dias": False},
         )
     else:
-        fig_box = px.box(
-            hospitais_contexto, x="regiao_norm", y="demora_media", points="outliers",
-            hover_name="instituicao", template="plotly_white", labels=rotulos,
-            color_discrete_sequence=["#CBD5E1"],
-        )
-        foco = hospitais_contexto[hospitais_contexto["instituicao"].eq(instituicao)]
-        if not foco.empty:
-            fig_box.add_trace(go.Scatter(
-                x=foco["regiao_norm"], y=foco["demora_media"], mode="markers+text",
-                text=[f"{v:.2f} d" for v in foco["demora_media"]], textposition="top center",
-                marker=dict(color="#DC2626", size=14, symbol="diamond", line=dict(color="white", width=1.5)),
-                name=instituicao, customdata=foco["instituicao"],
-                hovertemplate="%{customdata}<br>Região: %{x}<br>Demora: %{y:.2f} dias<extra></extra>",
-            ))
+        st.info("Sem episódios elegíveis no período selecionado.")
 
-        outros = hospitais_contexto[~hospitais_contexto["instituicao"].eq(instituicao)]
-        fig_scat = go.Figure()
-        if not outros.empty:
-            fig_scat.add_trace(go.Scatter(
-                x=outros["n_episodios"], y=outros["demora_media"], mode="markers",
-                marker=dict(color="#CBD5E1", size=8, opacity=0.7),
-                name="Restantes instituições",
-                customdata=outros[["instituicao", "regiao_norm"]].to_numpy(),
-                hovertemplate="%{customdata[0]} (%{customdata[1]})<br>Episódios: %{x:,.0f}"
-                              "<br>Demora: %{y:.2f} dias<extra></extra>",
-            ))
-        if not foco.empty:
-            fig_scat.add_trace(go.Scatter(
-                x=foco["n_episodios"], y=foco["demora_media"], mode="markers+text",
-                text=foco["instituicao"], textposition="top center",
-                marker=dict(color="#DC2626", size=14, symbol="diamond", line=dict(color="white", width=1.5)),
-                name=instituicao,
-                customdata=foco[["instituicao", "regiao_norm"]].to_numpy(),
-                hovertemplate="%{customdata[0]} (%{customdata[1]})<br>Episódios: %{x:,.0f}"
-                              "<br>Demora: %{y:.2f} dias<extra></extra>",
-            ))
-        fig_scat.update_layout(
-            template="plotly_white",
-            xaxis_title="Episódios",
-            yaxis_title="Demora (dias)",
-            legend=dict(orientation="h", y=-0.22),
-        )
+st.subheader("Comparação por instituição")
+c_regiao, c_nome = st.columns([1, 2])
+regiao_ranking = c_regiao.selectbox("Zona das instituições", [TODAS, *REGIOES], key="regiao_ranking")
+pesquisa = normalizar_pesquisa(c_nome.text_input(
+    "Pesquisar instituição pelo nome", placeholder="Ex.: São João, Coimbra ou Algarve", key="pesquisa_ranking",
+))
+hospitais_contexto = hospitais_mes.dropna(subset=["demora_media"])
+if regiao_ranking != TODAS:
+    hospitais_contexto = hospitais_contexto[hospitais_contexto["regiao_norm"].eq(regiao_ranking)]
+ranking = hospitais_contexto
+if pesquisa:
+    nomes = ranking["instituicao"].map(normalizar_pesquisa)
+    ranking = ranking[nomes.str.contains(pesquisa, regex=False)]
+instituicao = ranking.iloc[0]["instituicao"] if pesquisa and len(ranking) == 1 else TODAS
 
-    if mostrar_ref and pd.notna(ref_nacional):
-        fig_box.add_hline(
-            y=ref_nacional, line_dash="dot", line_color="#6B21A8",
-            annotation_text=f"Média nacional: {ref_nacional:.2f} d", annotation_position="top right",
-        )
-        fig_scat.add_hline(
-            y=ref_nacional, line_dash="dot", line_color="#6B21A8",
-            annotation_text=f"Média nacional: {ref_nacional:.2f} d", annotation_position="top right",
-        )
+rotulos = {"regiao_norm": "Região de saúde", "demora_media": "Demora (dias)", "n_episodios": "Episódios"}
 
-    esquerda.plotly_chart(fig_box, width="stretch")
-    direita.plotly_chart(fig_scat, width="stretch")
-    if len(hospitais_contexto) >= 3 and hospitais_contexto[["n_episodios", "demora_media"]].nunique().min() > 1:
-        associacao = hospitais_contexto["n_episodios"].corr(hospitais_contexto["demora_media"])
-        st.caption(f"Cada ponto representa uma instituição. Pearson = {associacao:.2f} "
-                   f"entre volume e demora, em {len(hospitais_contexto)} instituições.")
-    st.subheader("Instituições com maiores e menores demoras")
+if not ranking.empty:
     c_ord, c_top = st.columns([2, 1])
     ordem = c_ord.radio("Ordenar instituições", ["Maiores demoras", "Menores demoras"], horizontal=True, key="ordem_cirurgia")
-    if len(hospitais_contexto) > 1:
+    if len(ranking) > 1:
         top_n = c_top.slider(
             "Número de instituições",
             min_value=1,
-            max_value=min(15, len(hospitais_contexto)),
-            value=min(5, len(hospitais_contexto)),
+            max_value=min(15, len(ranking)),
+            value=min(5, len(ranking)),
             key="top_n_cirurgia",
         )
     else:
-        top_n = len(hospitais_contexto)
-    ranking = hospitais_contexto.sort_values(["demora_media", "instituicao"],
-                                             ascending=[ordem == "Menores demoras", True]).head(top_n)
-    st.dataframe(ranking.rename(columns={"instituicao": "Instituição", **rotulos}),
-                 hide_index=True, width="stretch")
-    st.caption("Cada instituição tem o mesmo peso no boxplot. Os valores regionais do mapa "
-               "usam o total de dias dividido pelo total de episódios, ponderando pelo volume. "
-               "Ao selecionar uma instituição, o destaque em diamante vermelho mostra a sua posição face ao contexto.")
+        top_n = len(ranking)
+    ranking_ordenado = ranking.sort_values(
+        ["demora_media", "instituicao"], ascending=[ordem == "Menores demoras", True],
+    ).head(top_n)
+    st.caption(f"A mostrar {len(ranking_ordenado)} de {len(ranking)} instituições.")
+    st.dataframe(
+        ranking_ordenado.rename(columns={"instituicao": "Instituição", "n_dias": "Dias acumulados", **rotulos}),
+        hide_index=True, width="stretch",
+        column_config={"Demora (dias)": st.column_config.NumberColumn(format="%.2f")},
+    )
+else:
+    st.info("Nenhuma instituição encontrada para a zona e pesquisa selecionadas.")
+
+if not hospitais_contexto.empty:
+    st.subheader("Distribuição da demora e relação com o volume")
+    mostrar_ref = st.checkbox(
+        "Mostrar linha de referência (média nacional do período)", value=True, key="ref_cirurgia",
+    )
+    esquerda, direita = st.columns(2)
+    fig_box = px.box(
+        hospitais_contexto, x="regiao_norm", y="demora_media", points="outliers",
+        hover_name="instituicao", template="plotly_white", labels=rotulos,
+    )
+    fig_scat = px.scatter(
+        hospitais_contexto, x="n_episodios", y="demora_media", color="regiao_norm",
+        hover_name="instituicao", template="plotly_white", labels=rotulos,
+        color_discrete_map=CORES,
+    )
+    fig_scat.update_layout(legend=dict(orientation="h", x=0, y=-0.26, title_text=""))
+    if instituicao != TODAS:
+        foco = ranking.iloc[0]
+        marcador = dict(color="#DC2626", size=14, symbol="diamond", line=dict(color="white", width=1.5))
+        for fig, coluna_x in ((fig_box, "regiao_norm"), (fig_scat, "n_episodios")):
+            fig.add_trace(go.Scatter(
+                x=[foco[coluna_x]], y=[foco["demora_media"]], mode="markers",
+                marker=marcador, showlegend=False, text=[instituicao],
+                hovertemplate="%{text}<br>Demora: %{y:.2f} dias<extra></extra>",
+            ))
+
+    for fig in (fig_box, fig_scat):
+        fig.update_layout(height=390, margin=dict(t=24, b=62, l=12, r=12))
+        if mostrar_ref and pd.notna(ref_nacional):
+            fig.add_hline(
+                y=ref_nacional, line_dash="dot", line_color="#A26AE9",
+                annotation_text=f"Média nacional: {ref_nacional:.2f} d", annotation_position="top right",
+            )
+    esquerda.plotly_chart(fig_box, width="stretch")
+    direita.plotly_chart(fig_scat, width="stretch")
+    st.caption("Cada instituição tem o mesmo peso no boxplot. Uma pesquisa com um único resultado destaca essa instituição com um diamante.")
+    if len(hospitais_contexto) >= 3 and hospitais_contexto[["n_episodios", "demora_media"]].nunique().min() > 1:
+        associacao = hospitais_contexto["n_episodios"].corr(hospitais_contexto["demora_media"])
+        st.caption(f"Pearson = {associacao:.2f} entre volume e demora, em {len(hospitais_contexto)} instituições.")
 
 st.header("Principais conclusões")
-st.caption("Fluxos e demografia: âmbito completo das respetivas análises. Cirurgia: filtros selecionados.")
+st.caption("Fluxos e demografia usam o âmbito completo das análises. A conclusão cirúrgica compara as regiões no mês selecionado.")
 if len(comparacao_nacional) >= 3 and pd.notna(pearson_nacional):
     st.markdown(f"- **Fluxos:** Pearson = {pearson_nacional:.3f}, em {len(comparacao_nacional)} meses. "
                 "A associação entre transferências e atendimentos não permite seguir os mesmos doentes "
@@ -408,7 +497,7 @@ if not demora_regional.empty:
     menor = demora_regional.loc[demora_regional["demora_media"].idxmin()]
     st.markdown(f"- **Cirurgia até {mes_cirurgia:%Y-%m}:** maior demora em {maior['regiao_norm']} "
                 f"({maior['demora_media']:.2f} dias); menor em {menor['regiao_norm']} "
-                f"({menor['demora_media']:.2f} dias), no âmbito selecionado. "
+                f"({menor['demora_media']:.2f} dias). "
                 "O indicador mede dias de internamento antes da cirurgia, não o tempo em lista de espera.")
 with st.expander("Fontes, cobertura e limites da interpretação"):
     st.markdown("""

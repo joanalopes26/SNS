@@ -177,7 +177,7 @@ def grafico_bimestres(urgencias, tipos, *, permitir_parciais=False, relativo=Fal
                              coloraxis=coloraxis)
 
 
-def grafico_demografia(dados, *, metrica="media"):
+def grafico_demografia(dados, *, metrica="media", cores=None):
     dados = dados.assign(regiao=normalizar_regiao(dados["ars"]))
     if metrica == "mediana":
         x_col, y_col = "mediana_envelhecimento", "mediana_espera"
@@ -198,7 +198,7 @@ def grafico_demografia(dados, *, metrica="media"):
         labels["maximo_y"] = "Espera máx. (min)"
     fig = px.scatter(dados, x=x_col, y=y_col,
                      color="regiao", hover_name="regiao", template="plotly_white",
-                     hover_data=hover_data, labels=labels)
+                     hover_data=hover_data, labels=labels, color_discrete_map=cores)
     return fig.update_traces(marker_size=13).update_layout(
         legend=dict(orientation="h", y=-0.26), margin=dict(b=115), height=440)
 
@@ -206,21 +206,51 @@ def grafico_demografia(dados, *, metrica="media"):
 def mapa_regional(dados, valor, rotulo, *, hover=None):
     dados = dados.assign(lat=dados["regiao_norm"].map({r: p[0] for r, p in COORDENADAS.items()}),
                          lon=dados["regiao_norm"].map({r: p[1] for r, p in COORDENADAS.items()}))
-    kwargs = dict(lat="lat", lon="lon", color=valor, hover_name="regiao_norm",
+    return mapa_pontos(dados, valor, rotulo, nome="regiao_norm", hover=hover)
+
+
+def coordenadas_instituicoes(dados):
+    """Usa a posição publicada mais recente por instituição e região."""
+    coordenadas = dados["localizacao_geografica"].str.extract(
+        r"^\s*(?P<lat>-?\d+(?:\.\d+)?)\s*,\s*(?P<lon>-?\d+(?:\.\d+)?)\s*$"
+    ).astype(float)
+    dados = dados.assign(regiao_norm=normalizar_regiao(dados["regiao"]), **coordenadas)
+    chave = ["regiao_norm", "instituicao"]
+    validos = dados["lat"].between(-90, 90) & dados["lon"].between(-180, 180)
+    return (dados.loc[validos].sort_values("tempo").drop_duplicates(chave, keep="last")
+            [chave + ["lat", "lon"]])
+
+
+def mapa_pontos(dados, valor, rotulo, *, nome, hover=None, aproximar=False):
+    dados = dados.dropna(subset=["lat", "lon"])
+    centro, zoom = {"lat": 39.2, "lon": -8.1}, 4.65
+    if aproximar and not dados.empty:
+        centro = {"lat": (dados["lat"].min() + dados["lat"].max()) / 2,
+                  "lon": (dados["lon"].min() + dados["lon"].max()) / 2}
+        amplitude = max(dados["lon"].max() - dados["lon"].min(),
+                        (dados["lat"].max() - dados["lat"].min()) / np.cos(np.radians(centro["lat"])),
+                        0.075)
+        zoom = min(11, np.log2(360 * 212 / (512 * amplitude)))
+    kwargs = dict(lat="lat", lon="lon", color=valor, hover_name=nome,
+                  custom_data=["regiao_norm"],
                   hover_data={"lat": False, "lon": False, "regiao_norm": False, **(hover or {})},
                   color_continuous_scale=["#A15BD4", "#6B21A8", "#3B0764"],
-                  zoom=5.1, center={"lat": 39.5, "lon": -8},
+                  color_discrete_sequence=["#6B21A8"],
+                  zoom=zoom, center=centro,
                   labels={valor: rotulo, "indice_envelhecimento_medio": "Índice médio",
                           "mediana_envelhecimento": "Índice mediano",
-                          "minimo_y": "Espera mín. (min)", "maximo_y": "Espera máx. (min)"})
+                          "minimo_y": "Espera mín. (min)", "maximo_y": "Espera máx. (min)",
+                          "n_episodios": "Episódios"})
     if hasattr(px, "scatter_map"):
         fig = px.scatter_map(dados, map_style="carto-positron", **kwargs)
+        fig.update_layout(map_domain_y=[0.23, 1] if valor else [0, 1])
     else:
         fig = px.scatter_mapbox(dados, mapbox_style="carto-positron", **kwargs)
-    return fig.update_traces(marker_size=20, marker_opacity=1).update_layout(
-        height=440, margin=dict(t=10, b=70, l=0, r=0),
-        coloraxis_colorbar=dict(orientation="h", x=0.5, xanchor="center", y=-0.08,
-                               len=0.9, thickness=12))
+        fig.update_layout(mapbox_domain_y=[0.23, 1] if valor else [0, 1])
+    return fig.update_traces(marker_size=13 if aproximar else 19, marker_opacity=1).update_layout(
+        height=370, margin=dict(t=0, b=12, l=0, r=0), uirevision=nome,
+        coloraxis_colorbar=dict(orientation="h", x=0.5, xanchor="center", y=0.02,
+                               yanchor="bottom", title_side="top", len=0.86, thickness=9))
 
 
 def demora_agregada(dados, grupos):
@@ -233,12 +263,23 @@ def demora_agregada(dados, grupos):
     return totais
 
 
-def evolucao_cirurgia(dados, mes_limite=MES_CIRURGIA.month):
+def evolucao_cirurgia(dados, mes_limite=MES_CIRURGIA.month, *, anos=None, cores=None):
     comparaveis = dados[dados["data_parsed"].dt.month.le(mes_limite)]
+    if anos is not None:
+        comparaveis = comparaveis[comparaveis["data_parsed"].dt.year.isin(anos)]
     evolucao = demora_agregada(comparaveis, ["data_parsed", "regiao_norm"])
     evolucao["Ano"] = evolucao["data_parsed"].dt.year.astype(str)
     evolucao["Mês"] = evolucao["data_parsed"].dt.month
     fig = px.line(evolucao, x="Mês", y="demora_media", color="regiao_norm", line_dash="Ano",
                   markers=True, template="plotly_white",
+                  color_discrete_map=cores,
+                  line_dash_map={"2025": "solid", "2026": "dot"},
                   labels={"demora_media": "Demora acumulada (dias)", "regiao_norm": "Região"})
-    return fig.update_xaxes(dtick=1)
+    meses = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"]
+    return fig.update_traces(hovertemplate="%{y:.2f} dias").update_xaxes(
+        tickvals=list(range(1, mes_limite + 1)), ticktext=meses[:mes_limite],
+        range=[0.65, max(1.35, mes_limite + 0.35)],
+    ).update_layout(
+        hovermode="x unified", legend=dict(orientation="h", x=0, y=-0.22, title_text=""),
+        margin=dict(t=12, b=80, l=8, r=8), height=440,
+    )

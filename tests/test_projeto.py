@@ -105,9 +105,10 @@ class Transformacoes(unittest.TestCase):
 
 class Dashboard(unittest.TestCase):
     def test_filtros_regioes_tipos_meses_e_instituicoes(self):
-        app = AppTest.from_file(str(RAIZ / "app.py")).run(timeout=60)
+        app = AppTest.from_file(str(RAIZ / "app.py"), default_timeout=60).run()
         self.assertEqual(list(app.exception), [])
         self.assertEqual(len(app.get("plotly_chart")), 9)
+        self.assertEqual(len(app.sidebar.get("selectbox")), 0)
 
         # Intervalo de meses nos fluxos (2 meses -> fallback sem erro; 6 meses; repor 12 meses).
         opcoes_fluxos = app.select_slider(key="intervalo_fluxos").options
@@ -129,20 +130,62 @@ class Dashboard(unittest.TestCase):
         app.radio(key="metrica_demo").set_value("Média").run()
 
         metricas = [m.value for m in app.metric]
-        # Todas as regiões, incluindo a demografia sem dados do Algarve (e apenas 1 instituição cirúrgica).
-        for regiao in app.selectbox[0].options:
-            app.selectbox[0].select(regiao).run()
+        for regiao in app.selectbox(key="regiao_urgencias").options:
+            app.selectbox(key="regiao_urgencias").select(regiao).run()
             self.assertEqual(list(app.exception), [], regiao)
             self.assertEqual([m.value for m in app.metric], metricas)
-        app.selectbox[0].select("Todas").run()
-        for indice in range(len(app.selectbox[2].options)):
-            app.selectbox[2].select_index(indice).run()
+
+        urgencias = pd.read_csv(RAIZ / "data/prepared/urgencias_12m.csv")
+        for regiao in ("Norte", "Centro", "Lisboa e Vale do Tejo", "Alentejo"):
+            app.button_group(key="regiao_demo").set_value(regiao).run()
+            self.assertEqual(list(app.exception), [], regiao)
+            fig = json.loads(app.get("plotly_chart")[4].proto.spec)
+            unidades = urgencias[urgencias["regiao_norm"].eq(regiao)]["instituicao"].nunique()
+            self.assertEqual(len(fig["data"][0]["hovertext"]), unidades)
+            self.assertGreater(fig["layout"]["map"]["zoom"], 5)
+        app.button_group(key="regiao_demo").set_value("Todas").run()
+
+        for indice in range(len(app.selectbox(key="mes_cirurgia").options)):
+            app.selectbox(key="mes_cirurgia").select_index(indice).run()
             self.assertEqual(list(app.exception), [], f"mês {indice}")
-        # Cada instituição deve funcionar também isoladamente (Foco + Contexto).
-        for instituicao in app.selectbox[1].options:
-            app.selectbox[1].select(instituicao).run()
-            self.assertEqual(list(app.exception), [], instituicao)
-        app.selectbox[1].select("Todas").run()
+        cirurgia = pd.read_csv(RAIZ / "data/prepared/cirurgia_periodo.csv")
+        cirurgia = cirurgia[cirurgia["data_parsed"].eq("2026-08-01")]
+        for regiao in app.selectbox(key="regiao_mapa_cirurgia").options[1:]:
+            app.selectbox(key="regiao_mapa_cirurgia").select(regiao).run()
+            self.assertEqual(list(app.exception), [], regiao)
+            fig = json.loads(app.get("plotly_chart")[6].proto.spec)
+            unidades = cirurgia[cirurgia["regiao_norm"].eq(regiao)]["instituicao"].nunique()
+            self.assertEqual(len(fig["data"][0]["hovertext"]), unidades)
+            self.assertGreater(fig["layout"]["map"]["zoom"], 5)
+        app.selectbox(key="regiao_mapa_cirurgia").select("Todas").run()
+
+        for regiao in app.selectbox(key="regiao_evolucao").options[1:]:
+            app.selectbox(key="regiao_evolucao").select(regiao).run()
+            chave = f"evolucao_{regiao}"
+            for instituicao in app.selectbox(key=chave).options[1:]:
+                app.selectbox(key=chave).select(instituicao).run()
+                self.assertEqual(list(app.exception), [], instituicao)
+        app.button_group(key="anos_cirurgia").set_value([2026]).run()
+        fig = json.loads(app.get("plotly_chart")[5].proto.spec)
+        self.assertEqual(len(fig["data"]), 1)
+        self.assertIn("2026", fig["data"][0]["name"])
+        app.button_group(key="anos_cirurgia").set_value([]).run()
+        self.assertEqual(list(app.exception), [])
+        self.assertTrue(any("pelo menos um ano" in aviso.value for aviso in app.info))
+        app.button_group(key="anos_cirurgia").set_value([2025, 2026]).run()
+
+        app.selectbox(key="regiao_ranking").select("Centro").run()
+        app.text_input(key="pesquisa_ranking").set_value("dao lafoes").run()
+        self.assertEqual(list(app.exception), [])
+        pesquisa = app.dataframe[0].value
+        self.assertEqual(pesquisa["Região de saúde"].tolist(), ["Centro"])
+        self.assertIn("Dão-Lafões", pesquisa["Instituição"].iloc[0])
+        app.selectbox(key="regiao_ranking").select("Norte").run()
+        self.assertEqual(list(app.exception), [])
+        self.assertEqual(len(app.dataframe), 0)
+        self.assertTrue(any("Nenhuma instituição encontrada" in aviso.value for aviso in app.info))
+        app.text_input(key="pesquisa_ranking").set_value("").run()
+        app.selectbox(key="regiao_ranking").select("Todas").run()
 
         # Linha de referência, Top N ajustável e ordenação.
         app.checkbox(key="ref_cirurgia").set_value(False).run()
